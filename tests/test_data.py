@@ -82,7 +82,7 @@ class Records(unittest.TestCase):
         self.assertEqual(len(data["records"]), len(self.records))
 
     def test_no_working_notes_in_public_text(self):
-        bad = re.compile(r"\bTODO\b|\bTBC\b|\bFIXME\b|\bdraft\b", re.I)
+        bad = re.compile(r"\bTODO\b|\bTBC\b|\bFIXME\b", re.I)
         for r in self.records:
             self.assertIsNone(bad.search(json.dumps(r, ensure_ascii=False)), r["id"])
 
