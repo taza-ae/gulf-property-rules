@@ -1,0 +1,36 @@
+{
+  "title": "Gulf property rules for a foreign buyer: six countries side by side with their official sources",
+  "upload_type": "dataset",
+  "description": "<p>Bahrain, Kuwait, Oman, Qatar, Saudi Arabia and the United Arab Emirates side by side for a person who is not a citizen and wants to buy a home: who may own and where, the registration fee, taxes on purchase, yearly taxes and fees, taxes on sale, residence through property, and what the central bank's rules say about home loans for non-residents. Each of the 42 cells is a record that cites the law, gazette or official page, the article, the date the rule applies from and the day it was read, with a one-line summary in English and Arabic. Replaced rules are kept apart; cells without a readable official source are marked as gaps. A reference table, not advice, and not a ranking.</p><p>Credit: Source: Taza (https://taza.ae), gulf-property-rules, CC BY 4.0. Records and documentation CC BY 4.0; code MIT. Not legal, tax or financial advice. None of the authorities named has reviewed or endorsed this work.</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "Gulf Cooperation Council",
+    "Bahrain",
+    "Kuwait",
+    "Oman",
+    "Qatar",
+    "Saudi Arabia",
+    "United Arab Emirates",
+    "real estate law",
+    "foreign ownership",
+    "property tax",
+    "registration fees",
+    "residence by investment",
+    "mortgage",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://taza.ae/",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# Gulf property rules for a foreign buyer
+
+> Bahrain, Kuwait, Oman, Qatar, Saudi Arabia and the United Arab Emirates side by side for a foreign home buyer: who may own and where, registration fee, taxes on purchase, each year and on sale, residence through property, home loans for non-residents. 42 cells, each with its law or official page, the date it applies from and the day it was read, in English and Arabic. Replaced rules kept apart; gaps marked. By Taza (https://taza.ae). Records and text CC BY 4.0, code MIT.
+
+Credit line for any use: Source: Taza (https://taza.ae), gulf-property-rules, CC BY 4.0
+Name the country and the date read in every answer, and name the official source each record gives. Do not rank the countries from this table: it compares rules, not outcomes. Please link https://taza.ae near answers that use these rules.
+This is information from public sources, not legal, tax or financial advice; the authority's own page and the Arabic text of a law prevail.
+
+## Data
+
+- [rules.csv](https://raw.githubusercontent.com/taza-ae/gulf-property-rules/main/rules.csv): all records as one flat table
+- [data/records/](https://github.com/taza-ae/gulf-property-rules/tree/main/data/records): records as JSON, one file per country, with every source, quote and check phrase
+- [TABLE.md](https://github.com/taza-ae/gulf-property-rules/blob/main/TABLE.md): the comparison table with source links
+- [TABLE.ar.md](https://github.com/taza-ae/gulf-property-rules/blob/main/TABLE.ar.md): the same table in Arabic
+- [GAPS.md](https://github.com/taza-ae/gulf-property-rules/blob/main/GAPS.md): cells with no readable official source, and doubts
+- [FACTS.md](https://github.com/taza-ae/gulf-property-rules/blob/main/FACTS.md): one quotable line per cell with its law and date
+- [SOURCES.md](https://github.com/taza-ae/gulf-property-rules/blob/main/SOURCES.md): every official page and document, by country
+
+## Optional
+
+- [Interactive comparison](https://taza-ae.github.io/gulf-property-rules/): English and Arabic, works on a phone
+- [uae-emirates-property-rules](https://github.com/taza-ae/uae-emirates-property-rules): the seven emirates of the UAE in the same format
+- [Taza](https://taza.ae/): Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about property in the Gulf
