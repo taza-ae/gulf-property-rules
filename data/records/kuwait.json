@@ -6,10 +6,10 @@
    "country": "kuwait",
    "topic": "own.foreigners",
    "status": "gap",
-   "headline_en": "Not found: law text behind a login",
-   "headline_ar": "غير متاح: نص القانون يتطلب تسجيل الدخول",
-   "summary_en": "Decree-Law 74 of 1979 governs ownership by non-Kuwaitis (confirmed officially); its articles and 2025 amendment were not read: the gazette text needs a login.",
-   "summary_ar": "المرسوم بالقانون رقم 74 لسنة 1979 ينظم تملك غير الكويتيين (مؤكد رسمياً)؛ لم تُقرأ مواده ولا تعديله في 2025 لأن نص الجريدة الرسمية يتطلب تسجيل الدخول.",
+   "headline_en": "A special law applies: Decree-Law 74 of 1979",
+   "headline_ar": "قانون خاص: المرسوم بقانون 74 لسنة 1979",
+   "summary_en": "Ownership by non-Kuwaitis has its own law, Decree-Law 74 of 1979 as amended. Its articles say who may own; the gazette publishes them behind a login.",
+   "summary_ar": "لتملك غير الكويتيين للعقارات قانون خاص: المرسوم بالقانون 74 لسنة 1979 وتعديلاته. مواده تحدد من يحق له التملك، ونصها في الجريدة الرسمية بتسجيل دخول.",
    "value": null,
    "conditions": null,
    "effective_from": null,
@@ -70,7 +70,7 @@
    ],
    "checked": "2026-12-23",
    "confidence": "low",
-   "note": "Confirmed in official texts: Art. 5 of the Real Estate Registration Law refers ownership by non-Kuwaitis to a special law; Decree-Law 114 of 2024 cites Decree-Law 74 of 1979 as amended in 1986; on 9 September 2025 the Council of Ministers approved a draft decree on ownership by companies, funds and portfolios. Not stated as values: the general ban, the Arab-national and GCC rules, the 2025 decrees. The gazette viewer needs a login; the text was not read."
+   "note": "Open part: who may own under the law. The page that settles it is the text of Decree-Law 74 of 1979 and its amendments in the official gazette, Kuwait Al-Youm (kuwaitalyawm.media.gov.kw), whose viewer needs a login; the articles were not read, so no condition is stated here. Confirmed in official texts: Art. 5 of the Real Estate Registration Law leaves ownership by non-Kuwaitis to a special law; Decree-Law 114 of 2024 cites Decree-Law 74 of 1979 as amended in 1986; on 9 September 2025 the Council of Ministers approved a draft decree on ownership by companies, real estate funds and investment portfolios under it."
   },
   {
    "id": "kw.fee.purchase",

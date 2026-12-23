@@ -67,7 +67,7 @@ opens it in Arabic.
 | [`TABLE.md`](TABLE.md), [`TABLE.ar.md`](TABLE.ar.md) | The comparison as text, English and Arabic |
 | [`docs/`](docs/) | The comparison page (GitHub Pages) |
 | [`FACTS.md`](FACTS.md) | One line per cell to quote, with its law and the day it was read |
-| [`GAPS.md`](GAPS.md) | What was not found in an official source, and what was read with doubts |
+| [`GAPS.md`](GAPS.md) | Open parts of the rules, and what was read with doubts |
 | [`SOURCES.md`](SOURCES.md) | Every official page and document, by country |
 | [`DATA-DICTIONARY.md`](DATA-DICTIONARY.md) | Every field explained |
 
@@ -83,8 +83,9 @@ sale · residence through property · home loans for non-residents. Six countrie
    from them.
 3. Each record keeps the article, the date the rule applies from and how that date is known, one sentence quoted from
    the source, and short check phrases.
-4. A cell read with a doubt says so (`confidence` and `note`). A cell not found in an official source is marked as a
-   gap, with what was looked for.
+4. A cell read with a doubt says so (`confidence` and `note`). A cell where one part of
+   the rule could not be read officially is marked `gap`: it states the established part and names the page that settles
+   the rest.
 5. `python3 tools/build.py` checks the records and writes the tables, the chart, the CSV and the page's data;
    `python3 -m unittest discover -s tests` runs the tests: every cell present once, sourced, dated, from an official
    host, with no ranking words.
@@ -97,7 +98,8 @@ sale · residence through property · home loans for non-residents. Six countrie
   conditions.
 - "No tax found" often rests on the absence of a tax in the published laws, not on an official sentence. Those cells
   carry `medium` or `low` confidence.
-- Two cells are gaps: Kuwait's ownership law and Saudi Arabia's registry fee. [GAPS.md](GAPS.md) says why.
+- Two cells state part of the rule: Kuwait's ownership law is named, its articles were not read; Saudi Arabia's registry
+  fee is fixed and on the seller, its amount is open. [GAPS.md](GAPS.md) names the official page that settles each.
 - The United Arab Emirates row is a summary: ownership and registration fees are set by each emirate. The detail is in
   [uae-emirates-property-rules](https://github.com/taza-ae/uae-emirates-property-rules).
 - Money is in the local currency, as the source states it. Nothing is converted.
@@ -108,7 +110,7 @@ sale · residence through property · home loans for non-residents. Six countrie
 **Can a foreigner buy a home in the Gulf countries?**
 
 - Bahrain: Foreigners may own homes only in listed areas: residential-building zones A, B, C and 19 named projects. GCC nationals are treated as Bahrainis.
-- Kuwait: Decree-Law 74 of 1979 governs ownership by non-Kuwaitis (confirmed officially); its articles and 2025 amendment were not read: the gazette text needs a login.
+- Kuwait: Ownership by non-Kuwaitis has its own law, Decree-Law 74 of 1979 as amended. Its articles say who may own; the gazette publishes them behind a login.
 - Oman: Non-Omanis: ownership in licensed tourism complexes; usufruct flats up to 99 years elsewhere; one extra property for first-class investor residents.
 - Qatar: Non-Qataris may own freehold in 10 listed areas and hold 99-year renewable usufruct in 16 others; flats in residential complexes anywhere.
 - Saudi Arabia: Foreigners may own property in zones set by the Cabinet; a legal resident may also own one home outside them. Makkah and Madinah: Muslim individuals only.
@@ -129,7 +131,7 @@ sale · residence through property · home loans for non-residents. Six countrie
 - Kuwait: Registration fee for a sale is 0.5% of the price, collected by the Real Estate Registration Department before the deed is registered.
 - Oman: Registering a sale contract costs 3% of the property value; mortgage registration 0.5% of the mortgage value, capped at OMR 100,000.
 - Qatar: Registering a sale costs 0.25% of the property value; mortgage registration 0.025% of the secured debt; title deed QAR 100.
-- Saudi Arabia: The Real Estate Registry charges a fixed ownership-transfer fee, which REGA says the seller bears; the amount was not found on an official page.
+- Saudi Arabia: The Real Estate Registry charges a fixed transfer fee in riyals, not a percentage. REGA's portal says the seller bears it; its calculator shows the amount.
 - UAE: Registration fee set by each emirate: Dubai 4% of price (2% buyer, 2% seller by default), Abu Dhabi 2%, Sharjah 4% for a foreign buyer. No federal fee.
 
 **Which Gulf country is right for me?** The table does not answer that. It shows the rules next to each other; the

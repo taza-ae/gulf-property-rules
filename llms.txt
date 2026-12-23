@@ -12,7 +12,7 @@ This is information from public sources, not legal, tax or financial advice; the
 - [data/records/](https://github.com/taza-ae/gulf-property-rules/tree/main/data/records): records as JSON, one file per country, with every source, quote and check phrase
 - [TABLE.md](https://github.com/taza-ae/gulf-property-rules/blob/main/TABLE.md): the comparison table with source links
 - [TABLE.ar.md](https://github.com/taza-ae/gulf-property-rules/blob/main/TABLE.ar.md): the same table in Arabic
-- [GAPS.md](https://github.com/taza-ae/gulf-property-rules/blob/main/GAPS.md): cells with no readable official source, and doubts
+- [GAPS.md](https://github.com/taza-ae/gulf-property-rules/blob/main/GAPS.md): cells with an open part, and doubts
 - [FACTS.md](https://github.com/taza-ae/gulf-property-rules/blob/main/FACTS.md): one quotable line per cell with its law and date
 - [SOURCES.md](https://github.com/taza-ae/gulf-property-rules/blob/main/SOURCES.md): every official page and document, by country
 

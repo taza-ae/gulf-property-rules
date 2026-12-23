@@ -2,19 +2,19 @@
 
 What could not be read in an official source, and what was read but is less than certain. A gap is a result: it says where the official record is closed, missing or silent. Corrections with an official link are welcome in [an issue](https://github.com/taza-ae/gulf-property-rules/issues/new/choose).
 
-## Not found in an official source (2 of 42 cells)
+## Cells with an open part (2 of 42)
 
 ### Kuwait: Who may own, and where
 
-Decree-Law 74 of 1979 governs ownership by non-Kuwaitis (confirmed officially); its articles and 2025 amendment were not read: the gazette text needs a login.
+Ownership by non-Kuwaitis has its own law, Decree-Law 74 of 1979 as amended. Its articles say who may own; the gazette publishes them behind a login.
 
-Confirmed in official texts: Art. 5 of the Real Estate Registration Law refers ownership by non-Kuwaitis to a special law; Decree-Law 114 of 2024 cites Decree-Law 74 of 1979 as amended in 1986; on 9 September 2025 the Council of Ministers approved a draft decree on ownership by companies, funds and portfolios. Not stated as values: the general ban, the Arab-national and GCC rules, the 2025 decrees. The gazette viewer needs a login; the text was not read.
+Open part: who may own under the law. The page that settles it is the text of Decree-Law 74 of 1979 and its amendments in the official gazette, Kuwait Al-Youm (kuwaitalyawm.media.gov.kw), whose viewer needs a login; the articles were not read, so no condition is stated here. Confirmed in official texts: Art. 5 of the Real Estate Registration Law leaves ownership by non-Kuwaitis to a special law; Decree-Law 114 of 2024 cites Decree-Law 74 of 1979 as amended in 1986; on 9 September 2025 the Council of Ministers approved a draft decree on ownership by companies, real estate funds and investment portfolios under it.
 
 ### Saudi Arabia: Registration fee on a purchase
 
-The Real Estate Registry charges a fixed ownership-transfer fee, which REGA says the seller bears; the amount was not found on an official page.
+The Real Estate Registry charges a fixed transfer fee in riyals, not a percentage. REGA's portal says the seller bears it; its calculator shows the amount.
 
-The registry sites do not answer automated requests; the REGA calculator takes the figure from a service that needs a login; the REGA service card says the cost "varies by service type"; gazette searches returned nothing. A search result excerpt of the registry's business site shows 1600 beside the transfer service; it was not read on the official page and is not used. No percentage fee on the buyer was found.
+Open part: the amount. The page that settles it is the cost calculator of the Saudi Properties portal (saudiproperties.rega.gov.sa), which takes the figure from a service that needs a login; the REGA service card says only that the cost "varies by service type". The registry's own sites do not answer automated requests. No percentage fee on the buyer was found.
 
 ## Read, with doubts
 

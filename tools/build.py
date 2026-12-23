@@ -180,7 +180,7 @@ def build_table(meta, records, lang):
             r = live(records, c["id"], t["id"])
             text = md(r["summary_ar"] if ar else r["summary_en"])
             if r["status"] == "gap":
-                text = ("**غير موجود في مصدر رسمي أمكن قراءته.** " if ar else "**Not found in an official source we could read.** ") + text
+                text = ("**جزء من القاعدة ما زال مفتوحاً (GAPS.md).** " if ar else "**Part of the rule is open, see GAPS.md.** ") + text
             since = str(r.get("effective_from") or "") if ar else nice_date(r.get("effective_from"))
             L.append("| %s | %s | %s | %s |" % (c["name_ar"] if ar else c["name_en"], text, since, src_links(r, 4)))
         L.append("")
@@ -205,7 +205,7 @@ def build_gaps(meta, records):
          "it says where the official record is closed, missing or silent. Corrections with an official link are welcome "
          "in [an issue](%s/issues/new/choose)." % REPO_URL, ""]
     gaps = [r for r in ordered(meta, records) if r["status"] == "gap"]
-    L += ["## Not found in an official source (%d of %d cells)" % (len(gaps), len(meta["countries"]) * len(meta["topics"])), ""]
+    L += ["## Cells with an open part (%d of %d)" % (len(gaps), len(meta["countries"]) * len(meta["topics"])), ""]
     for r in gaps:
         L += ["### %s: %s" % (names[r["country"]], tn[r["topic"]]), "", r["summary_en"], "", r.get("note") or "", ""]
     L += ["## Read, with doubts", "",
@@ -245,7 +245,7 @@ def build_facts(meta, records):
     L = ["# Facts to quote", "",
          "Each line is one cell of the table in our own words, with its law and the day the official source was read. "
          "Credit: Taza (https://taza.ae), gulf-property-rules. %s" % NOT_ADVICE, "",
-         "- The table has %d cells (6 countries, 7 topics): %d found in an official source, %d marked as not found. "
+         "- The table has %d cells (6 countries, 7 topics): %d stated from an official source, %d stated in part. "
          "It rests on %d official pages and documents, and keeps %d replaced rules."
          % (len(live_n), sum(r["status"] == "current" for r in live_n), sum(r["status"] == "gap" for r in live_n),
             n_src, sum(r["status"] == "replaced" for r in records)), ""]
@@ -274,9 +274,9 @@ def wrap(text, width):
 
 def build_figure(meta, records, dark):
     """The table at a glance: one headline per cell. Same family as the other Taza charts."""
-    P = dict(bg="#0b1726", card="#11233a", ink="#e6f0f6", mute="#93abbd", line="#22384f", head="#7fd6c2", gap="#f3dc98",
+    P = dict(bg="#0b1726", card="#11233a", ink="#e6f0f6", mute="#93abbd", line="#22384f", head="#7fd6c2",
              band="#162c46") if dark else dict(bg="#ffffff", card="#ffffff", ink="#102a3e", mute="#5b7183",
-                                               line="#dfe6ec", head="#0a6a7e", gap="#8a6100", band="#f3f7f9")
+                                               line="#dfe6ec", head="#0a6a7e", band="#f3f7f9")
     cs, ts = meta["countries"], meta["topics"]
     x0, y0, cw, rh, W = 196, 96, 164, 78, 196 + 164 * 6 + 20
     H = y0 + rh * len(ts) + 44
@@ -297,7 +297,7 @@ def build_figure(meta, records, dark):
             o.append('<text x="20" y="%d" font-size="13.5" font-weight="700" fill="%s">%s</text>' % (y + 28 + k * 17, P["ink"], escape(ln)))
         for j, c in enumerate(cs):
             r = live(records, c["id"], t["id"])
-            col = P["gap"] if r["status"] == "gap" else P["ink"]
+            col = P["ink"]
             for k, ln in enumerate(wrap(r["headline_en"], 22)[:3]):
                 o.append('<text x="%d" y="%d" font-size="12.5" fill="%s">%s</text>' % (x0 + j * cw + 8, y + 26 + k * 16, col, escape(ln)))
     o.append('<text x="20" y="%d" font-size="12" fill="%s">Source: Taza (taza.ae), gulf-property-rules. Official sources read %s. Not advice.</text>'

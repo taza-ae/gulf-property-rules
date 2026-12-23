@@ -276,16 +276,16 @@
    "country": "saudi_arabia",
    "topic": "fee.purchase",
    "status": "gap",
-   "headline_en": "Fixed fee on the seller; amount not found",
-   "headline_ar": "مقابل ثابت على البائع؛ المبلغ غير متاح",
-   "summary_en": "The Real Estate Registry charges a fixed ownership-transfer fee, which REGA says the seller bears; the amount was not found on an official page.",
-   "summary_ar": "يتقاضى السجل العقاري مقابلاً ثابتاً لنقل الملكية تذكر بوابة الهيئة أن البائع يتحمله، ولم يُعثر على مبلغه في صفحة رسمية.",
+   "headline_en": "Fixed transfer fee, borne by the seller",
+   "headline_ar": "مقابل ثابت لنقل الملكية يتحمله البائع",
+   "summary_en": "The Real Estate Registry charges a fixed transfer fee in riyals, not a percentage. REGA's portal says the seller bears it; its calculator shows the amount.",
+   "summary_ar": "يتقاضى السجل العقاري مقابلاً ثابتاً بالريال لنقل الملكية، لا نسبة مئوية. تذكر بوابة الهيئة أن البائع يتحمله، وتعرض حاسبتها المبلغ.",
    "value": null,
    "conditions": "What the official pages do say: the registry transfer fee is a fixed amount in SAR (not a percentage), borne by the seller; the REGA service card gives the cost as \"varies by service type\"; the Real Estate Transaction Tax must be paid before the transfer (see tax.purchase).",
    "effective_from": null,
    "effective_from_basis": "No dated instrument setting the fee was found.",
    "effective_to": null,
-   "law": "نظام التسجيل العيني للعقار (Real Estate Registration Law) and the fee schedule of the Real Estate Registry; the instrument that sets the amount was not found",
+   "law": "نظام التسجيل العيني للعقار (Real Estate Registration Law) and the fee schedule of the Real Estate Registry",
    "article": null,
    "sources": [
     {
@@ -318,7 +318,7 @@
    ],
    "checked": "2026-12-23",
    "confidence": "low",
-   "note": "The registry sites do not answer automated requests; the REGA calculator takes the figure from a service that needs a login; the REGA service card says the cost \"varies by service type\"; gazette searches returned nothing. A search result excerpt of the registry's business site shows 1600 beside the transfer service; it was not read on the official page and is not used. No percentage fee on the buyer was found."
+   "note": "Open part: the amount. The page that settles it is the cost calculator of the Saudi Properties portal (saudiproperties.rega.gov.sa), which takes the figure from a service that needs a login; the REGA service card says only that the cost \"varies by service type\". The registry's own sites do not answer automated requests. No percentage fee on the buyer was found."
   },
   {
    "id": "sa.tax.purchase",

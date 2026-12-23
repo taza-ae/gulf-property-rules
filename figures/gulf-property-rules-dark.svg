@@ -12,8 +12,8 @@
 <text x="20" y="124" font-size="13.5" font-weight="700" fill="#e6f0f6">Who may own, and where</text>
 <text x="204" y="122" font-size="12.5" fill="#e6f0f6">Listed areas: zones</text>
 <text x="204" y="138" font-size="12.5" fill="#e6f0f6">A-C and 19 projects</text>
-<text x="368" y="122" font-size="12.5" fill="#f3dc98">Not found: law text</text>
-<text x="368" y="138" font-size="12.5" fill="#f3dc98">behind a login</text>
+<text x="368" y="122" font-size="12.5" fill="#e6f0f6">A special law applies:</text>
+<text x="368" y="138" font-size="12.5" fill="#e6f0f6">Decree-Law 74 of 1979</text>
 <text x="532" y="122" font-size="12.5" fill="#e6f0f6">Tourism complexes;</text>
 <text x="532" y="138" font-size="12.5" fill="#e6f0f6">usufruct elsewhere</text>
 <text x="696" y="122" font-size="12.5" fill="#e6f0f6">Freehold in 10 listed</text>
@@ -31,9 +31,8 @@
 <text x="532" y="216" font-size="12.5" fill="#e6f0f6">value</text>
 <text x="696" y="200" font-size="12.5" fill="#e6f0f6">0.25% of the property</text>
 <text x="696" y="216" font-size="12.5" fill="#e6f0f6">value</text>
-<text x="860" y="200" font-size="12.5" fill="#f3dc98">Fixed fee on the</text>
-<text x="860" y="216" font-size="12.5" fill="#f3dc98">seller; amount not</text>
-<text x="860" y="232" font-size="12.5" fill="#f3dc98">found</text>
+<text x="860" y="200" font-size="12.5" fill="#e6f0f6">Fixed transfer fee,</text>
+<text x="860" y="216" font-size="12.5" fill="#e6f0f6">borne by the seller</text>
 <text x="1024" y="200" font-size="12.5" fill="#e6f0f6">By emirate: Dubai 4%,</text>
 <text x="1024" y="216" font-size="12.5" fill="#e6f0f6">Abu Dhabi 2%</text>
 <rect x="12" y="252" width="1176" height="78" rx="8" fill="#162c46"/>

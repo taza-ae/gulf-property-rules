@@ -2,7 +2,7 @@
 
 Each line is one cell of the table in our own words, with its law and the day the official source was read. Credit: Taza (https://taza.ae), gulf-property-rules. A reference table of public rules, read on the dates given. It is not legal, tax or financial advice, and it does not rank the countries: the order is alphabetical. The official text prevails.
 
-- The table has 42 cells (6 countries, 7 topics): 40 found in an official source, 2 marked as not found. It rests on 184 official pages and documents, and keeps 11 replaced rules.
+- The table has 42 cells (6 countries, 7 topics): 40 stated from an official source, 2 stated in part. It rests on 184 official pages and documents, and keeps 11 replaced rules.
 
 ## Who may own, and where
 

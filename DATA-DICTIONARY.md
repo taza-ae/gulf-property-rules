@@ -8,7 +8,7 @@ the same records as one flat table (written by `tools/build.py`).
 | `id` | yes | `<country code>.<topic>`, for example `sa.own.foreigners`. A replaced rule ends in `.was`, `.was2`. |
 | `country` | yes | `bahrain`, `kuwait`, `oman`, `qatar`, `saudi_arabia`, `uae` |
 | `topic` | yes | One of seven: `own.foreigners`, `fee.purchase`, `tax.purchase`, `tax.holding`, `tax.sale`, `residence.property`, `mortgage.non_resident` (see `data/meta.json` for what each covers) |
-| `status` | yes | `current` (in force when read), `gap` (not found in an official source we could read), `replaced` (an earlier rule, kept for history) |
+| `status` | yes | `current` (in force when read), `gap` (one part of the rule could not be read in an official source; the established part is stated), `replaced` (an earlier rule, kept for history) |
 | `headline_en`, `headline_ar` | English | The cell in at most 44 characters, for tables and charts. Live records only. |
 | `summary_en`, `summary_ar` | yes | The rule in one line, our own words, at most 160 characters in English |
 | `value` | yes, as JSON | The parts of the rule as data: rates, minimums, years, who pays, lists of areas. The shape differs by topic and country; keys are plain English. Money is in the local currency as the source states it; nothing is converted. `null` for a gap. |

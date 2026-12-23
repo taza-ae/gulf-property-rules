@@ -27,7 +27,7 @@ def find(name):
 
 rules = pd.read_csv(find("rules.csv"))
 live = rules[rules.status != "replaced"]
-print(len(rules), "records;", len(live), "cells;", (live.status == "gap").sum(), "marked as not found")
+print(len(rules), "records;", len(live), "cells;", (live.status == "gap").sum(), "with an open part")
 
 # %% [markdown]
 # ## The whole table at a glance
