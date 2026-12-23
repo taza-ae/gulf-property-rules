@@ -1,0 +1,75 @@
+{
+  "name": "gulf-property-rules",
+  "github": "taza-ae/gulf-property-rules",
+  "doi": "",
+  "title": "Gulf Property Rules for a Foreign Buyer",
+  "subtitle": "Six Gulf countries: ownership, fees, taxes, residence and home loans, cited",
+  "pretty_name": "Gulf property rules for a foreign buyer",
+  "licence": {
+    "hf": {
+      "license": "cc-by-4.0"
+    },
+    "kaggle": "CC-BY-4.0",
+    "kaggle_fallback": "other"
+  },
+  "files": [
+    "rules.csv",
+    "data/records/*.json",
+    "data/meta.json",
+    "TABLE.md",
+    "TABLE.ar.md",
+    "GAPS.md",
+    "SOURCES.md",
+    "FACTS.md",
+    "DATA-DICTIONARY.md",
+    "LICENSE.md",
+    "NOTICE",
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "llms.txt"
+  ],
+  "hf_images": [
+    "figures/gulf-property-rules.svg"
+  ],
+  "cover": ".github/social-preview.png",
+  "hf_tags": [
+    "gcc",
+    "saudi-arabia",
+    "uae",
+    "qatar",
+    "bahrain",
+    "oman",
+    "kuwait",
+    "real-estate",
+    "legal",
+    "tax",
+    "arabic",
+    "open-data",
+    "tabular"
+  ],
+  "hf_size": "n<1K",
+  "hf_configs": [
+    {
+      "config_name": "rules",
+      "data_files": "rules.csv",
+      "default": true
+    }
+  ],
+  "kaggle_keywords": [
+    "real estate",
+    "law",
+    "housing",
+    "tabular",
+    "asia"
+  ],
+  "update_frequency": "quarterly",
+  "notebook_title": "Gulf property rules: starter",
+  "sources": "Laws, decrees, regulations and the official pages of the land registries, tax authorities, residency authorities and central banks of Bahrain, Kuwait, Oman, Qatar, Saudi Arabia and the UAE. Every rule links its official source; SOURCES.md lists them all.",
+  "credit_line": "Source: Taza (https://taza.ae), gulf-property-rules",
+  "notebook_tags": [
+    "housing",
+    "asia",
+    "beginner",
+    "pandas"
+  ]
+}

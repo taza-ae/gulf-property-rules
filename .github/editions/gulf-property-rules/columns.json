@@ -1,0 +1,42 @@
+{
+ "rules.csv": {
+  "description": "Every record: one rule of one country on one topic, with its law, dates, confidence and official source links.",
+  "columns": {
+   "id": "Record id: country code, topic, and .was for a replaced rule (for example sa.own.foreigners)",
+   "country": "bahrain, kuwait, oman, qatar, saudi_arabia or uae",
+   "topic": "One of seven topics: own.foreigners, fee.purchase, tax.purchase, tax.holding, tax.sale, residence.property, mortgage.non_resident",
+   "status": "current (in force when read), gap (not found in an official source we could read) or replaced (an earlier rule)",
+   "headline_en": "The cell in at most 44 characters; empty for replaced rules",
+   "summary_en": "The rule in one line, our own words",
+   "summary_ar": "The same line in Arabic (not yet reviewed by a native speaker)",
+   "value": "The parts of the rule as JSON: rates, minimums, years, who pays; local currency as the source states it",
+   "conditions": "Who and what the rule applies to, and exceptions",
+   "effective_from": "Day, month or year the rule applies from in this form, if the source says",
+   "effective_to": "Last day of a replaced rule",
+   "law": "Name and number of the instrument, or the authority's page",
+   "article": "Article, item or section",
+   "confidence": "high, medium or low; the reason for a doubt is in note",
+   "source_urls": "Official sources, separated by spaces",
+   "checked": "Day the sources were read",
+   "note": "Doubts, disagreements between official pages, what was not found"
+  }
+ },
+ "bahrain.json": {"description": "Bahrain's records with every source: title, publisher, where in the text, one quoted sentence and check phrases."},
+ "kuwait.json": {"description": "Kuwait's records with every source."},
+ "oman.json": {"description": "Oman's records with every source."},
+ "qatar.json": {"description": "Qatar's records with every source."},
+ "saudi_arabia.json": {"description": "Saudi Arabia's records with every source."},
+ "uae.json": {"description": "The United Arab Emirates' records with every source."},
+ "meta.json": {"description": "The six countries and seven topics, with names in English and Arabic."},
+ "TABLE.md": {"description": "The comparison as a readable table with source links."},
+ "TABLE.ar.md": {"description": "The comparison table in Arabic."},
+ "GAPS.md": {"description": "Cells not found in an official source, and cells read with doubts."},
+ "SOURCES.md": {"description": "Every official page and document the records rest on, by country."},
+ "FACTS.md": {"description": "One quotable line per cell with its law and the day it was read."},
+ "DATA-DICTIONARY.md": {"description": "Every field explained."},
+ "LICENSE.md": {"description": "Licence: records and documentation CC BY 4.0, code MIT."},
+ "NOTICE": {"description": "Credit line and notices."},
+ "CHANGELOG.md": {"description": "What changed in each release."},
+ "CITATION.cff": {"description": "How to cite this dataset."},
+ "llms.txt": {"description": "A short summary for language models, with the credit line."}
+}
