@@ -1,0 +1,1027 @@
+{
+ "country": "uae",
+ "records": [
+  {
+   "id": "ae.own.foreigners",
+   "country": "uae",
+   "topic": "own.foreigners",
+   "status": "current",
+   "headline_en": "Freehold in areas each emirate designates",
+   "headline_ar": "تملك حر في مناطق تحددها كل إمارة",
+   "summary_en": "Each emirate decides. Foreigners own freehold only in areas the emirate designates (Dubai, Abu Dhabi zones, Sharjah projects); no federal ownership law.",
+   "summary_ar": "تحدد كل إمارة القواعد: يتملك الأجانب ملكية مطلقة في المناطق التي تحددها الإمارة فقط (دبي، المناطق الاستثمارية في أبوظبي، مشاريع الشارقة)، ولا يوجد قانون اتحادي للتملك.",
+   "value": {
+    "level": "emirate (no federal instrument on who may own real estate was found; the federal portal says the laws differ by emirate)",
+    "dubai": {
+     "rule": "non-nationals may be granted, in areas designated by the Ruler, freehold ownership without time limit, or usufruct or lease for up to 99 years; elsewhere ownership is limited to UAE and GCC nationals, companies wholly owned by them and public joint stock companies",
+     "max_usufruct_or_lease_years": 99,
+     "instrument": "Law No. (7) of 2006, Article 4",
+     "in_force_since": "2006-03-13"
+    },
+    "abu_dhabi": {
+     "rule": "non-citizens (natural or legal persons) may own and acquire all original and accessory real rights on property inside the investment zones; outside them ownership is for citizens and the persons listed in Article 3(1)",
+     "instrument": "Law No. (19) of 2005, Article 3 as replaced by Law No. (13) of 2019",
+     "in_force_since": "2019-04-16"
+    },
+    "sharjah": {
+     "rule": "persons who are not UAE or GCC nationals may own all kinds of property freehold in approved real estate development areas and projects; their share may not exceed 50% of the units of an area or project",
+     "max_share_of_units_pct": 50,
+     "instrument": "Law No. (5) of 2010, Article 4 as replaced by Law No. (2) of 2022; Executive Council Resolution No. (30) of 2022",
+     "in_force_since": "2022-11-01"
+    },
+    "ajman": {
+     "rule": "ownership is limited to nationals and those treated as nationals, companies wholly owned by them and public joint stock companies; the areas where non-nationals may own, and for how long, are set by Amiri Decree",
+     "instrument": "Law No. (3) of 2023, Article 4",
+     "in_force_since": "2023-11-17"
+    },
+    "umm_al_quwain": {
+     "rule": "persons who are not UAE or GCC nationals may own floors without the land in investment areas; usufruct up to 99 years or musataha up to 50 years inside investment areas",
+     "max_usufruct_years": 99,
+     "max_musataha_years": 50,
+     "instrument": "Law No. (3) of 2006, Articles 2 and 3"
+    },
+    "ras_al_khaimah": {
+     "rule": "persons who are not UAE or GCC nationals may own only in areas designated by the Ruler (or by inheritance); the municipality lists the freehold areas on its service page",
+     "instrument": "Law No. (11) of 2021, Articles 12 and 13, as amended by Law No. (6) of 2026 (as recorded in taza-ae/uae-emirates-property-rules)"
+    },
+    "fujairah": null,
+    "range": "from freehold of land and buildings in designated areas (Dubai, Abu Dhabi investment zones, Sharjah approved projects, Ras Al Khaimah designated areas) to floors without land (Umm Al Quwain); Fujairah: no official rule text found"
+   },
+   "conditions": "The designated areas are fixed by each emirate's own decisions (Dubai: Regulation No. (3) of 2006 and later decisions; Abu Dhabi: Executive Council resolutions per investment zone). GCC nationals are treated as nationals in every emirate text read.",
+   "effective_from": null,
+   "effective_from_basis": "No single date: each emirate's instrument has its own date in force, given per emirate in the value.",
+   "effective_to": null,
+   "law": "Emirate laws: Dubai Law No. (7) of 2006; Abu Dhabi Law No. (19) of 2005 as amended by Law No. (13) of 2019; Sharjah Law No. (5) of 2010 as amended by Law No. (2) of 2022 and Executive Council Resolution No. (30) of 2022; Ajman Law No. (3) of 2023; Umm Al Quwain Law No. (3) of 2006; Ras Al Khaimah Law No. (11) of 2021",
+   "article": "Dubai Art. 4; Abu Dhabi Art. 3(2); Sharjah Art. 4 and ECR 30/2022 Art. 1; Ajman Art. 4; Umm Al Quwain Arts. 2-3; Ras Al Khaimah Arts. 12-13",
+   "sources": [
+    {
+     "url": "https://u.ae/en/information-and-services/moving-to-the-uae/expatriates-buying-a-property-in-the-uae",
+     "title": "Expatriates buying a property in the UAE",
+     "publisher": "u.ae, the UAE Government portal",
+     "language": "en",
+     "doc_date": "2026-11-02",
+     "where": "opening paragraph; doc_date is the page's \"updated\" date",
+     "quote_en": "Laws concerning property ownership may differ from one emirate to another.",
+     "check": [
+      "Laws concerning property ownership may differ from one emirate to another"
+     ]
+    },
+    {
+     "url": "https://dlp.dubai.gov.ae/Legislation%20Ar%20Reference/2006/%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%20(7)%20%D9%84%D8%B3%D9%86%D8%A9%202006.html",
+     "title": "قانون رقم (7) لسنة 2006 بشأن التسجيل العقاري في إمارة دبي",
+     "publisher": "Dubai Legislation Portal (Supreme Legislation Committee)",
+     "language": "ar",
+     "doc_date": "2006-03-13",
+     "where": "المادة (4)",
+     "quote_ar": "حق الانتفاع بالعقار أو حق استئجاره لمدة لا تجاوز 99 سنة.",
+     "check": [
+      "يقتصر حق تملك العقارات في الإمارة",
+      "حق تملك العقار ملكية مطلقة غير مقيدة بزمن"
+     ]
+    },
+    {
+     "url": "https://assets.u.ae/api/public/content/14d9ac807674417191e10df127c64aa5?v=114ec253",
+     "title": "قانون رقم (13) لسنة 2019 بتعديل بعض أحكام القانون رقم (19) لسنة 2005 في الملكية العقارية (Abu Dhabi)",
+     "publisher": "u.ae (copy of the Abu Dhabi Official Gazette text)",
+     "language": "ar",
+     "doc_date": "2019-04-16",
+     "where": "Article One, new Article 3(2); doc_date is the date in force",
+     "quote_ar": "لغير المواطنين من أشخاص طبيعية أو اعتبارية تملك واكتساب كافة الحقوق العينية الأصلية والتبعية على العقارات الواقعة داخل المناطق الاستثمارية، ولهم إجراء أي تصرف على هذه العقارات.",
+     "check": [
+      "لغير المواطنين من أشخاص طبيعية أو"
+     ]
+    },
+    {
+     "url": "https://og.shj.ae/TashView.aspx?I=1753400",
+     "title": "قرار المجلس التنفيذي رقم (30) لسنة 2022 بشأن تملك العقارات لغير مواطني الدولة ومواطني دول مجلس التعاون (Sharjah)",
+     "publisher": "Sharjah Official Gazette (Legal Department, Ruler's Office)",
+     "language": "ar",
+     "doc_date": "2022-11-01",
+     "where": "المادة 1 and المادة 2; doc_date is the date in force",
+     "quote_ar": "ألا تتجاوز نسبة تملك غير المواطنين والخليجيين في منطقة أو مشروع التطوير العقاري نسبة (50%) من إجمالي الوحدات العقارية في المشروع .",
+     "check": [
+      "يجوز للشخص الطبيعي أو الاعتباري من",
+      "يُستوفى رسم تمليك العقار لغير المواطنين"
+     ]
+    },
+    {
+     "url": "https://og.shj.ae/TashView.aspx?I=1753358",
+     "title": "قانون رقم (2) لسنة 2022 بتعديل القانون رقم (5) لسنة 2010 بشأن التسجيل العقاري (Sharjah)",
+     "publisher": "Sharjah Official Gazette (Legal Department, Ruler's Office)",
+     "language": "ar",
+     "where": "Article 1 (new Article 4, item 4)",
+     "check": [
+      "التمليك في مناطق ومشاريع التطوير العقاري"
+     ]
+    },
+    {
+     "url": "https://ajmanre.gov.ae/wp-content/uploads/2025/08/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%B1%D9%82%D9%85-3-%D9%84%D8%B3%D9%86%D8%A9-2023-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D8%A7%D9%84%D9%82%D8%B9%D8%A7%D8%B1%D9%8A-%D9%81%D9%8A-%D8%A5%D9%85%D8%A7%D8%B1%D8%A9-%D8%B9%D8%AC%D9%85%D8%A7%D9%86.pdf",
+     "title": "قانون رقم (3) لسنة 2023 بشأن التسجيل العقاري في إمارة عجمان",
+     "publisher": "Ajman Department of Land and Real Estate Regulation",
+     "language": "ar",
+     "where": "page 4, Article 4 (scanned PDF)",
+     "quote_ar": "وتُحدد المناطق التي يسمح فيها بالتملك لغير المواطنين ومدّة التملك بموجب مرسوم أميري يصدر عن الحاكم.",
+     "check": [
+      "يقتصر حق تملك العقارات في الإمارة"
+     ]
+    },
+    {
+     "url": "https://ld.uaq.ae/cs/Satellite?blobkey=id&blobwhere=1449653583977&blobheader=application%2Fpdf&blobcol=urldata&blobtable=MungoBlobs",
+     "title": "قانون رقم (3) لسنة 2006 في الملكية العقارية (Umm Al Quwain)",
+     "publisher": "Umm Al Quwain Land and Property Department",
+     "language": "ar",
+     "where": "page 3, Articles 2 and 3 (scanned PDF)",
+     "quote_ar": "لغير المواطنين ومواطني دول مجلس التعاون الخليجي حق تملك الطبقات دون الأرض في المناطق الاستثمارية ولهم ترتيب كافة الحقوق عليها.",
+     "check": [
+      "لغير المواطنين ومواطني دول مجلس التعاون"
+     ]
+    },
+    {
+     "url": "https://sanad.mun.rak.ae/docs/services-card-arabic-temp-28",
+     "title": "ZL13 - تسجيل عقد البيع العقاري (service card and FAQ)",
+     "publisher": "Ras Al Khaimah Municipality (Sanad knowledge base)",
+     "language": "ar",
+     "where": "FAQ on freehold areas; fee table",
+     "check": [
+      "2%"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "medium",
+   "note": "The same figures are in taza-ae/uae-emirates-property-rules; the sources listed were re-read on 23 December 2026. Not re-read: the Ras Al Khaimah law text, the Abu Dhabi gazette issues listing the investment zones (50 zones), Sharjah ECR 26 of 2014, Umm Al Quwain Law 1 of 2009. The federal portal page still describes Abu Dhabi as nine areas and Sharjah as usufruct only; the instruments prevail. Fujairah: not found."
+  },
+  {
+   "id": "ae.fee.purchase",
+   "country": "uae",
+   "topic": "fee.purchase",
+   "status": "current",
+   "headline_en": "By emirate: Dubai 4%, Abu Dhabi 2%",
+   "headline_ar": "حسب الإمارة: دبي 4% وأبوظبي 2%",
+   "summary_en": "Registration fee set by each emirate: Dubai 4% of price (2% buyer, 2% seller by default), Abu Dhabi 2%, Sharjah 4% for a foreign buyer. No federal fee.",
+   "summary_ar": "رسم التسجيل تحدده كل إمارة: دبي 4% من الثمن (2% على المشتري و2% على البائع ما لم يُتفق على غير ذلك)، أبوظبي 2%، الشارقة 4% على المشتري الأجنبي. لا يوجد رسم اتحادي.",
+   "value": {
+    "level": "emirate",
+    "dubai": {
+     "fee_pct_of_sale_value": 4,
+     "default_split": "shared equally by seller and buyer unless agreed otherwise (service page: seller 2%, buyer 2%)",
+     "title_deed_aed": 250,
+     "knowledge_fee_aed": 10,
+     "innovation_fee_aed": 10,
+     "registration_trustee_fee": "AED 4,000 + VAT, or AED 2,000 + VAT (as listed on the Dubai Land Department service page)",
+     "mortgage_registration_pct_of_loan": 0.25
+    },
+    "abu_dhabi": {
+     "fee_pct_of_contract_value": 2,
+     "allowed_range_pct": "1 to 4, set by the Executive Committee",
+     "default_split": "paid in halves by seller and buyer unless they agree otherwise",
+     "e_services_fee_aed": 875
+    },
+    "sharjah": {
+     "seller_pct": 1,
+     "buyer_pct_uae_or_gcc_national": 2,
+     "buyer_pct_other_nationalities": 4,
+     "title_deed_aed": 500,
+     "ownership_fee_pct_for_non_uae_non_gcc": 2
+    },
+    "ajman": {
+     "buyer_pct_uae_or_gcc_national": 2,
+     "minimum_aed_national": 2500,
+     "buyer_pct_other_nationalities": 3,
+     "minimum_aed_other": 3000,
+     "in_force_since": "2025-07-28"
+    },
+    "umm_al_quwain": {
+     "fee_pct_of_contract_value": 2,
+     "paid_by": "seller or buyer",
+     "title_deed_aed": 1000
+    },
+    "ras_al_khaimah": {
+     "buyer_pct": 2,
+     "seller_pct": 2,
+     "plan_fee_aed": 200,
+     "title_deed_aed": 200
+    },
+    "fujairah": null,
+    "range": "buyer's share by default from 1% (Abu Dhabi, half of 2%) to 4% (Sharjah, buyer who is not a UAE or GCC national); whole fee on a sale from 2% (Abu Dhabi, Umm Al Quwain) to 5% (Sharjah: 1% seller plus 4% foreign buyer)"
+   },
+   "conditions": "Percentages apply to the sale value in the contract; several emirates let the registrar use an assessed value if the stated one is too low (Ras Al Khaimah Decision 10/2017 Art. 3). Dubai and Abu Dhabi let the parties agree a different split.",
+   "effective_from": null,
+   "effective_from_basis": "No single date: Dubai schedule issued 18 September 2013; Abu Dhabi Resolution No. (49) of 2018; Sharjah table as replaced in 2015; Ajman decision in force 28 July 2025; Umm Al Quwain decree of 2014; Ras Al Khaimah decisions of 2017.",
+   "effective_to": null,
+   "law": "Dubai Executive Council Resolution No. (30) of 2013; Abu Dhabi Chairman of the Executive Council Resolution No. (49) of 2018; Sharjah Executive Council Resolution No. (29) of 2010 as amended by No. (39) of 2015, and No. (30) of 2022; Ajman Amiri Decision No. (9) of 2025; Umm Al Quwain Decree No. (6) of 2014; Ras Al Khaimah Decisions No. (8) and No. (10) of 2017",
+   "article": "Dubai Art. 3(1) and Schedule item 1; Abu Dhabi Schedule (1) item 1; Sharjah fee table item 1 and ECR 30/2022 Art. 2; Ajman Table 1 item 1; Umm Al Quwain Art. 3 and table item 1; Ras Al Khaimah Decision 10/2017 Art. 1",
+   "sources": [
+    {
+     "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2013/ECR%2030%20of%202013.html",
+     "title": "Executive Council Resolution No. (30) of 2013 Approving Fees of the Land Department",
+     "publisher": "Dubai Legislation Portal (Supreme Legislation Committee)",
+     "language": "en (translation; the Arabic prevails)",
+     "doc_date": "2013-09-18",
+     "where": "Article (3)(1); Schedule, item 1 (\"4% of the value of the sale contract\")",
+     "quote_en": "unless agreed otherwise, the Fee for the sale of Real Property will be shared equally by the seller and purchaser;",
+     "check": [
+      "4% of the value of the sale contract",
+      "shared equally by the seller and purchaser",
+      "0.25% of the"
+     ]
+    },
+    {
+     "url": "https://dubailand.gov.ae/en/eservices/request-for-sale-registration",
+     "title": "Property Sale Registration (e-service)",
+     "publisher": "Dubai Land Department",
+     "language": "en",
+     "where": "section \"Fees\"",
+     "check": [
+      "Seller: 2% of the sale value",
+      "Buyer: 2% of the sale value",
+      "AED 250 Title Deed Certificate Issuance Fee"
+     ]
+    },
+    {
+     "url": "https://adrec.gov.ae/ar-ae/rules_and_regulations/tenancy",
+     "title": "قرار رئيس المجلس التنفيذي رقم (49) لسنة 2018 بشأن رسوم خدمات البلدية بإمارة أبوظبي (text on the rules page)",
+     "publisher": "Abu Dhabi Real Estate Centre (ADREC)",
+     "language": "ar",
+     "where": "Schedule (1), item 1 البيع; Article (4) for the annual municipal fee",
+     "quote_ar": "تحدد اللجنة التنفيذية نسبة الرسم على أن لا يقل عن 1% ولا يزيد على 4% لكل معاملة تدفع مناصفة بين البائع والمشتري ما لم يتفقا على غير ذلك.",
+     "check": [
+      "يحصل رسوم بلدي سنوي من المستأجر",
+      "5% من قيمة عقد الإيجار"
+     ]
+    },
+    {
+     "url": "https://services.dari.ae/consumer-services/registration-of-sale-and-purchase-of-land-and-real-estate/",
+     "title": "Registration of Sale and Purchase of Land and Real Estate",
+     "publisher": "Dari (ADREC, Abu Dhabi)",
+     "language": "en",
+     "where": "section \"Cost\"",
+     "check": [
+      "Real estate registration fees 2% of the contract value",
+      "E-Services Fee = AED 875"
+     ]
+    },
+    {
+     "url": "https://og.shj.ae/TashView.aspx?I=1752301",
+     "title": "قرار المجلس التنفيذي رقم (39) لسنة 2015 بتعديل القرار رقم (29) لسنة 2010 (fee table) (Sharjah)",
+     "publisher": "Sharjah Official Gazette (Legal Department, Ruler's Office)",
+     "language": "ar",
+     "where": "attached fee table, item 1 'البيع'",
+     "quote_ar": "4% من قيمة العقار إذا كان المشتري من غير مواطني الدولة أو دول مجلس التعاون الخليجي + 500 درهم رسوم إصدار سند ملكية.",
+     "check": [
+      "1% من قيمة العقار على البائع",
+      "2% من قيمة العقار إذا كان المشتري من مواطني الدولة"
+     ]
+    },
+    {
+     "url": "https://og.shj.ae/TashView.aspx?I=1753400",
+     "title": "قرار المجلس التنفيذي رقم (30) لسنة 2022 بشأن تملك العقارات لغير مواطني الدولة ومواطني دول مجلس التعاون (Sharjah)",
+     "publisher": "Sharjah Official Gazette (Legal Department, Ruler's Office)",
+     "language": "ar",
+     "doc_date": "2022-11-01",
+     "where": "المادة 1 and المادة 2; doc_date is the date in force",
+     "quote_ar": "ألا تتجاوز نسبة تملك غير المواطنين والخليجيين في منطقة أو مشروع التطوير العقاري نسبة (50%) من إجمالي الوحدات العقارية في المشروع .",
+     "check": [
+      "يجوز للشخص الطبيعي أو الاعتباري من",
+      "يُستوفى رسم تمليك العقار لغير المواطنين"
+     ]
+    },
+    {
+     "url": "https://ajmanre.gov.ae/wp-content/uploads/2025/08/%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%8A-%D8%B1%D9%82%D9%85-9-%D9%84%D8%B3%D9%86%D8%A9-2025-%D8%A8%D8%B4%D8%A3%D9%86-%D8%B1%D8%B3%D9%88%D9%85-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%BA%D8%B1%D8%A7%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B7%D8%A8%D9%82%D8%A9-%D9%84%D8%AF%D9%89-%D8%AF%D8%A7%D8%A6%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A-%D9%88%D8%A7%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A-%D9%81%D9%8A-%D8%A5%D9%85%D8%A7%D8%B1%D8%A9-%D8%B9%D8%AC%D9%85%D8%A7%D9%86.pdf",
+     "title": "القرار الأميري رقم (9) لسنة 2025 بشأن رسوم الخدمات والمخالفات والغرامات المطبقة لدى دائرة الأراضي والتنظيم العقاري في إمارة عجمان",
+     "publisher": "Ajman Department of Land and Real Estate Regulation",
+     "language": "ar",
+     "doc_date": "2025-05-29",
+     "where": "page 3, Table 1, item 1 (scanned PDF; the table cells are not in reading order when read from the scan)",
+     "check": [
+      "تسجيل بيع عقار",
+      "2500",
+      "3000"
+     ]
+    },
+    {
+     "url": "https://ld.uaq.ae/cs/Satellite?blobkey=id&blobwhere=1449653584001&blobheader=application%2Fpdf&blobcol=urldata&blobtable=MungoBlobs",
+     "title": "مرسوم رقم (6) لسنة 2014 بشأن اعتماد الرسوم الخاصة بدائرة الأراضي والأملاك (Umm Al Quwain)",
+     "publisher": "Umm Al Quwain Land and Property Department",
+     "language": "ar",
+     "where": "page 2, Article 3(1); page 6 table item 1 (scanned PDF)",
+     "quote_ar": "يُستوفى الرسم المقرر على بيع العقار من البائع او المشتري .",
+     "check": [
+      "يُستوفى الرسم المقرر على بيع العقار"
+     ]
+    },
+    {
+     "url": "https://mun.rak.ae/wp-content/uploads/2024/09/Decision-No.-10-of-2017-about-fees-of-sale-of-residential-immovable-properties.pdf",
+     "title": "قرار رقم 10 لسنة 2017 بشأن الرسوم الخاصة على بيوع الأموال غير المنقولة السكنية (Ras Al Khaimah)",
+     "publisher": "Ras Al Khaimah Ruler's Court (PDF hosted by RAK Municipality)",
+     "language": "ar",
+     "doc_date": "2017-05-22",
+     "where": "Article (1) (scanned PDF)",
+     "quote_ar": "تستوفي البلدية رسوم على البيوع التي يتم انجازها في قطاع الاراضي والاملاك بشأن معاملات تسجيل الاموال غير منقولة السكنية وذلك بمقدار 2% من المشتري و2% من البائع من قيمة المال غير المنقول.",
+     "check": [
+      "تستوفي البلدية رسوم على البيوع التي"
+     ]
+    },
+    {
+     "url": "https://sanad.mun.rak.ae/docs/services-card-arabic-temp-28",
+     "title": "ZL13 - تسجيل عقد البيع العقاري (service card and FAQ)",
+     "publisher": "Ras Al Khaimah Municipality (Sanad knowledge base)",
+     "language": "ar",
+     "where": "FAQ on freehold areas; fee table",
+     "check": [
+      "2%"
+     ]
+    },
+    {
+     "url": "https://portal.fujmun.gov.ae/OnlineEservices/en/eService/ServicePages/service_information.aspx?serviceId=303",
+     "title": "طلب إصدار ملكية (عقد بيع)",
+     "publisher": "Fujairah Municipality e-services",
+     "language": "ar",
+     "where": "رسوم الخدمة",
+     "check": [
+      "حسب المساحة ونوع النشاط"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "medium",
+   "note": "The same figures are in taza-ae/uae-emirates-property-rules. Sharjah: the table charges a non-GCC buyer 4% and ECR 30 of 2022 adds a 2% ownership fee for non-UAE, non-GCC buyers; the texts do not say whether the two add up. Ajman: the 2% and 3% rates and minimums 2,500 and 3,000 were read from a scanned table whose cells are out of order. Not re-read: Abu Dhabi and Dubai off-plan registration, Ras Al Khaimah Decision 8/2017. Fujairah: not found."
+  },
+  {
+   "id": "ae.tax.purchase",
+   "country": "uae",
+   "topic": "tax.purchase",
+   "status": "current",
+   "headline_en": "VAT: new homes 0%, later sales exempt",
+   "headline_ar": "القيمة المضافة: الجديد 0% واللاحق معفى",
+   "summary_en": "Federal VAT only: a new home's first sale within 3 years of completion is zero-rated, later home sales are exempt; commercial and hotel units bear 5%.",
+   "summary_ar": "ضريبة القيمة المضافة الاتحادية فقط: أول بيع لمسكن جديد خلال 3 سنوات من اكتمال بنائه بنسبة الصفر، والبيوع اللاحقة للمساكن معفاة، والعقار التجاري والشقق الفندقية بنسبة 5%.",
+   "value": {
+    "level": "federal",
+    "vat_standard_rate_pct": 5,
+    "residential_first_supply_within_3_years_of_completion": "zero-rated (0%)",
+    "residential_other_supplies": "exempt",
+    "bare_land": "exempt",
+    "not_residential_so_standard_rate": "hotels, motels, hotel apartments, serviced apartments and the like are outside the definition of residential building; with other commercial property they fall under the standard rate of 5%",
+    "stamp_duty": "none found: no stamp duty or transfer tax appears in the federal tax legislation lists of the Federal Tax Authority and the Ministry of Finance or on the federal portal's taxation pages; no official page read says so in words",
+    "other": "the emirate's registration fee is a fee, not a tax: see fee.purchase"
+   },
+   "conditions": "VAT is charged by a seller who is a taxable person (for example a developer). Zero rate: first supply of a residential building, by sale or lease, within 3 years of completion; converted buildings under Article 45(11) and Executive Regulation Article 39.",
+   "effective_from": "2018-01-01",
+   "effective_from_basis": "Header of the Federal Tax Authority consolidated text: issued 23 Aug 2017, effective from 1 Jan 2018; Article 45 as amended by Federal Decree-Law No. 18 of 2022 (effective 1 Jan 2023).",
+   "effective_to": null,
+   "law": "Federal Decree-Law No. 8 of 2017 on Value Added Tax, as amended (last by Federal Decree-Law No. 16 of 2025); Cabinet Decision No. 52 of 2017 (Executive Regulation), as amended (last by Cabinet Decision No. 149 of 2026)",
+   "article": "Decree-Law Articles 3, 45(9), 45(11), 46(2), 46(3); Executive Regulation Articles 37, 39, 43, 44",
+   "sources": [
+    {
+     "url": "https://tax.gov.ae/datafolder/Files/Legislation/2025/Federal%20Decree-Law%20No.%208%20of%202017%20and%20amendments%20-%20publishing%2028%2011%202025%20-%20Arabic.pdf",
+     "title": "مرسوم بقانون اتحادي رقم (8) لسنة 2017 في شأن ضريبة القيمة المضافة وتعديلاته (consolidated)",
+     "publisher": "Federal Tax Authority (tax.gov.ae)",
+     "language": "ar",
+     "doc_date": "2017-08-23",
+     "where": "المادة (3) p.7; المادة (45) البند 9 p.19; المادة (46) البندان 2 و3 p.20 (read from the page image)",
+     "quote_ar": "التوريد الأول للمباني السكنية الذي يتم خلال (3) ثلاث سنوات من تاريخ انتهاء بناؤها من خلال بيعها أو إيجارها كاملةً أو مجزأة وفقاً للضوابط التي تحددها اللائحة التنفيذية لهذا المرسوم بقانون.",
+     "check": [
+      "توريد الأراضي الفضاء"
+     ]
+    },
+    {
+     "url": "https://tax.gov.ae/datafolder/Files/Legislation/2025/Federal%20Decree-Law%20No.%208%20of%202017%20and%20amendments%20-%20publishing%2028%2011%202025.pdf",
+     "title": "Federal Decree-Law No. 8 of 2017 on Value Added Tax and its amendments (consolidated; \"This is not an official Translation\")",
+     "publisher": "Federal Tax Authority (tax.gov.ae)",
+     "language": "en (translation; the Arabic prevails)",
+     "doc_date": "2017-08-23",
+     "where": "Article 3 (p.8); Article 45(9) (p.22); Article 46(2)-(3) (p.23); header lists amendments up to Federal Decree-Law No. 16 of 2025 (effective 1 Jan 2026)",
+     "quote_en": "Supply of residential buildings through sale or lease, other than that which is zero-rated according to Clauses 9 and 11 of Article 45 of this Decree-Law.",
+     "check": [
+      "a standard rate of 5% Tax shall be imposed on any supply or Import",
+      "The first supply of residential buildings within 3 years of its completion",
+      "Supply of bare land.",
+      "Issued 23 Aug 2017 (Effective from 1 Jan 2018)"
+     ]
+    },
+    {
+     "url": "https://tax.gov.ae/datafolder/Files/Legislation/2026/Law-No-8-of-2017-and-its-amendments--09-2026.pdf",
+     "title": "Cabinet Decision No. 52 of 2017 on the Executive Regulation of Federal Decree-Law No. 8 of 2017 on Value Added Tax and its amendments (consolidated; \"This is not an official translation\")",
+     "publisher": "Federal Tax Authority (tax.gov.ae)",
+     "language": "en (translation; the Arabic prevails)",
+     "doc_date": "2017-11-26",
+     "where": "Article 37 (pp.29-30); Article 43 (pp.34-35); Article 44 (p.35); header lists amendments up to Cabinet Decision No. 149 of 2026",
+     "quote_en": "The supply of residential buildings is exempt, unless it is zero-rated, where the lease is more than 6 six months or the tenant of the property is a holder of an ID card issued by Federal Authority for Identity and Citizenship.",
+     "check": [
+      "A hotel apartment or serviced apartment or the like.",
+      "Any building that is used as a hotel, motel, bed and breakfast establishment",
+      "Issued 26 Nov 2017 (Effective from 1 Jan 2018)"
+     ]
+    },
+    {
+     "url": "https://tax.gov.ae//Datafolder/Files/Legislation/2026/Law-No-8-of-2017-and-its-amendments--09-2026-arabic.pdf",
+     "title": "قرار مجلس الوزراء رقم (52) لسنة 2017 في شأن اللائحة التنفيذية للمرسوم بقانون اتحادي رقم (8) لسنة 2017 وتعديلاته (consolidated)",
+     "publisher": "Federal Tax Authority (tax.gov.ae)",
+     "language": "ar",
+     "doc_date": "2017-11-26",
+     "where": "المادة (43) p.28 (read from the page image)",
+     "quote_ar": "يعفى توريد المباني السكنية من الضريبة باستثناء ما يتم فرض نسبة الصفر عليه إذا كانت مدة عقد الإيجار أكثر من (6) ستة أشهر أو كان الشخص المستأجر حاصل على بطاقة هوية صادرة عن الهيئة الاتحادية للهوية والجنسية."
+    },
+    {
+     "url": "https://u.ae/en/information-and-services/finance-and-investment/taxation",
+     "title": "Taxation",
+     "publisher": "u.ae, the UAE Government portal",
+     "language": "en",
+     "where": "opening paragraph",
+     "quote_en": "However, it levies 5 per cent value added tax on the purchase of goods and services.",
+     "check": [
+      "The UAE does not levy income tax on individuals."
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "high",
+   "note": "Arabic and English texts agree on the points used; the English are Federal Tax Authority translations marked not official. The Arabic PDFs were read from page images. Executive Regulation Article 37 was amended by Cabinet Decision No. 100 of 2024 (effective 15 Nov 2024); the earlier wording was not read. The authority's guide VATGRE1 could not be opened (not-found page). The \"no stamp duty\" statement rests on absence, not on an official sentence."
+  },
+  {
+   "id": "ae.tax.holding",
+   "country": "uae",
+   "topic": "tax.holding",
+   "status": "current",
+   "headline_en": "No federal tax; 5% of rent municipal fee",
+   "headline_ar": "لا ضريبة اتحادية؛ رسم بلدي 5% من الإيجار",
+   "summary_en": "No federal annual property tax or personal income tax on rent; emirates bill a municipal housing fee, 5% of yearly rent in Dubai and Abu Dhabi.",
+   "summary_ar": "لا توجد ضريبة اتحادية سنوية على العقار ولا ضريبة دخل على الأفراد من الإيجار؛ تفرض الإمارات رسماً بلدياً للسكن بنسبة 5% من الإيجار السنوي في دبي وأبوظبي.",
+   "value": {
+    "federal": {
+     "annual_property_tax": "none found in federal tax legislation; no official page read says so in words",
+     "income_tax_on_individuals": "none (\"The UAE does not levy income tax on individuals\")",
+     "rent_of_natural_person_under_corporate_tax": "outside corporate tax whatever the amount, when the letting is not done, and need not be done, under a licence (Real Estate Investment income); applies to resident and non-resident natural persons",
+     "natural_person_business_threshold_aed_per_calendar_year": 1000000,
+     "owner_that_is_a_company": "corporate tax 0% up to the threshold amount and 9% above it; the federal portal gives the threshold as AED 375,000 of taxable income",
+     "withholding_tax_on_non_resident_income_pct": 0,
+     "vat_on_residential_rent": "exempt where the lease is longer than 6 months or the tenant holds an Emirates ID; otherwise standard rate"
+    },
+    "dubai": {
+     "housing_fee_pct_of_yearly_rent": 5,
+     "who": "tenants, per the federal portal; Dubai Municipality speaks of housing fees \"on leased or owned units based on rental value\"",
+     "collected": "added to the monthly electricity and water bills",
+     "owner_occupier_rate": null
+    },
+    "abu_dhabi": {
+     "municipal_fee_pct_of_lease_value": 5,
+     "minimum_aed": 450,
+     "who": "tenant",
+     "villa_on_granted_residential_land_pct": "2.5 to 10",
+     "collected": "by the Department of Energy with the tenant's water and electricity bill over 12 months; the federal portal says 5% of the rental value or the rental index, whichever is higher"
+    },
+    "other_emirates": null
+   },
+   "conditions": "A natural person's rent becomes business income under corporate tax only if the activity is, or must be, carried on under a licence; business turnover is then taxed only above AED 1,000,000 in a calendar year.",
+   "effective_from": null,
+   "effective_from_basis": "Mixed: Cabinet Decision No. 49 of 2023 issued 8 May 2023, effective 1 June 2023; Abu Dhabi Resolution No. (49) of 2018; the Dubai housing fee instrument was not found.",
+   "effective_to": null,
+   "law": "Federal Decree-Law No. 47 of 2022 on the Taxation of Corporations and Businesses, as amended; Cabinet Decision No. 49 of 2023; Cabinet Decision No. 52 of 2017 (VAT Executive Regulation) Article 43; Abu Dhabi Chairman of the Executive Council Resolution No. (49) of 2018, Article 4; Dubai: instrument for the municipality housing fee not found",
+   "article": "Decree-Law 47/2022 Arts. 3(1), 11(6), 13(2)(d), 45(1); Cabinet Decision 49/2023 Arts. 1, 2(1), 2(2)(c), 2(3); Abu Dhabi Res. 49/2018 Art. 4",
+   "sources": [
+    {
+     "url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/other-taxes",
+     "title": "Other taxes",
+     "publisher": "u.ae, the UAE Government portal",
+     "language": "en",
+     "doc_date": "2026-10-28",
+     "where": "section \"Income tax\"; doc_date is the page's \"updated\" date",
+     "quote_en": "The UAE does not levy income tax on individuals."
+    },
+    {
+     "url": "https://tax.gov.ae/DataFolder/Files/Legislation/05-06-2023/3/Cabinet%20Decision%20No.%2049%20of%202023%20-%20for%20publishing.pdf",
+     "title": "Cabinet Decision No. 49 of 2023 on Specifying the Categories of Businesses or Business Activities Conducted by a Resident or Non-Resident Natural Person that are Subject to Corporate Tax (\"not an official translation\")",
+     "publisher": "Federal Tax Authority (tax.gov.ae)",
+     "language": "en (translation; the Arabic prevails)",
+     "doc_date": "2023-05-08",
+     "where": "Article 1, definition of \"Real Estate Investment\" (quoted: the definition cell of the table); Article 2(1)-(3)",
+     "quote_en": "Any investment activity conducted by a natural person related to, directly or indirectly, the sale, leasing, sub-leasing, and renting of land or real estate property in the State that is not conducted, or does not require to be conducted, through a Licence from a Licensing Authority.",
+     "check": [
+      "1,000,000"
+     ]
+    },
+    {
+     "url": "https://mof.gov.ae/wp-content/uploads/2026/01/Federal-Decree-Law-No.-47-of-2022-and-its-amendments-en-v13.1.26.pdf",
+     "title": "Federal Decree-Law No. 47 of 2022 on the Taxation of Corporations and Businesses and its amendments (consolidated; \"This is not an official Translation\")",
+     "publisher": "Ministry of Finance (mof.gov.ae)",
+     "language": "en (translation; the Arabic prevails)",
+     "doc_date": "2022-10-03",
+     "where": "Article 3(1) (rates); Article 11(6) (p.16); Article 13(2)(d); Article 45(1) (p.48)",
+     "quote_en": "The Cabinet shall, upon a suggestion of the Minister and in coordination with the relevant competent authorities, issue a decision specifying the categories of Business or Business Activity conducted by a resident or non-resident natural person that are subject to Corporate Tax under this Decree-Law.",
+     "check": [
+      "Income from movable or immovable property in the State.",
+      "rate of (0%) zero percent in the form of Withholding Tax"
+     ]
+    },
+    {
+     "url": "https://tax.gov.ae/Datafolder/Files/Pdf/2024/Real-Estate-Investment-for-natural-persons-22-10-2024.pdf",
+     "title": "Real Estate Investment for Natural Persons, Corporate Tax Guide CTGREI1 (October 2024)",
+     "publisher": "Federal Tax Authority (tax.gov.ae)",
+     "language": "en",
+     "doc_date": "2024-10-22",
+     "where": "section 4.4 (p.15 of the guide); Example 7 (p.16 of the guide); doc_date from the file name",
+     "quote_en": "Real Estate Investment income is disregarded when determining Turnover and so is not subject to Corporate Tax, regardless of the amount.",
+     "check": [
+      "shall be excluded from the scope of Corporate Tax",
+      "AED 3,400,000"
+     ]
+    },
+    {
+     "url": "https://tax.gov.ae/Datafolder/Files/Guides/CT/Taxation%20of%20natural%20persons%20-%20AR%20-%2031%2001%202024.pdf",
+     "title": "المعاملة الضريبية للأشخاص الطبيعيين بموجب قانون ضريبة الشركات، دليل ضريبة الشركات CTGTNP1",
+     "publisher": "Federal Tax Authority (tax.gov.ae)",
+     "language": "ar",
+     "doc_date": "2024-01-31",
+     "where": "القسم 3.8.3 دخل الاستثمار العقاري (PDF page 22; read from the page image); doc_date from the file name",
+     "quote_ar": "لا يخضع دخل الاستثمار العقاري لضريبة الشركات عند تحقيقه من قبل شخص طبيعي إذا كان يرتبط بشكل مباشر أو غير مباشر بالبيع، أو التأجير، أو التأجير من الباطن للأراضي أو العقارات في الدولة، ولا يُمارس أو لا يتطلب أن يُمارس بموجب ترخيص من قِبَل جهة الترخيص."
+    },
+    {
+     "url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/corporate-tax",
+     "title": "Corporate tax (CT)",
+     "publisher": "u.ae, the UAE Government portal",
+     "language": "en",
+     "doc_date": "2026-10-28",
+     "where": "rates; doc_date is the page's \"updated\" date",
+     "check": [
+      "375,000"
+     ]
+    },
+    {
+     "url": "https://tax.gov.ae/datafolder/Files/Legislation/2026/Law-No-8-of-2017-and-its-amendments--09-2026.pdf",
+     "title": "Cabinet Decision No. 52 of 2017 on the Executive Regulation of Federal Decree-Law No. 8 of 2017 on Value Added Tax and its amendments (consolidated; \"This is not an official translation\")",
+     "publisher": "Federal Tax Authority (tax.gov.ae)",
+     "language": "en (translation; the Arabic prevails)",
+     "doc_date": "2017-11-26",
+     "where": "Article 37 (pp.29-30); Article 43 (pp.34-35); Article 44 (p.35); header lists amendments up to Cabinet Decision No. 149 of 2026",
+     "quote_en": "The supply of residential buildings is exempt, unless it is zero-rated, where the lease is more than 6 six months or the tenant of the property is a holder of an ID card issued by Federal Authority for Identity and Citizenship.",
+     "check": [
+      "A hotel apartment or serviced apartment or the like.",
+      "Any building that is used as a hotel, motel, bed and breakfast establishment",
+      "Issued 26 Nov 2017 (Effective from 1 Jan 2018)"
+     ]
+    },
+    {
+     "url": "https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae",
+     "title": "Leasing a property in the UAE",
+     "publisher": "u.ae, the UAE Government portal",
+     "language": "en",
+     "doc_date": "2026-10-27",
+     "where": "paragraphs on Abu Dhabi and Dubai; doc_date is the page's \"updated\" date",
+     "quote_en": "Tenants must pay housing fees to Dubai Municipality, which is calculated at the rate of 5 per cent of the yearly rental charges.",
+     "check": [
+      "The fee is calculated at 5 per cent based on either the rental value or the rental index, whichever is higher.",
+      "The housing fees are added to the monthly electricity and water bills."
+     ]
+    },
+    {
+     "url": "https://www.dm.gov.ae/dubai-municipality-services/",
+     "title": "Dubai Municipality services (index card \"Adjust Housing Fees\")",
+     "publisher": "Dubai Municipality",
+     "language": "en",
+     "where": "service card \"Adjust Housing Fees\"",
+     "quote_en": "Residents can apply to amend Dubai Municipality housing fees on leased or owned units based on rental value within 3 working days."
+    },
+    {
+     "url": "https://adrec.gov.ae/ar-ae/rules_and_regulations/tenancy",
+     "title": "قرار رئيس المجلس التنفيذي رقم (49) لسنة 2018 بشأن رسوم خدمات البلدية بإمارة أبوظبي (text on the rules page)",
+     "publisher": "Abu Dhabi Real Estate Centre (ADREC)",
+     "language": "ar",
+     "where": "Schedule (1), item 1 البيع; Article (4) for the annual municipal fee",
+     "quote_ar": "تحدد اللجنة التنفيذية نسبة الرسم على أن لا يقل عن 1% ولا يزيد على 4% لكل معاملة تدفع مناصفة بين البائع والمشتري ما لم يتفقا على غير ذلك.",
+     "check": [
+      "يحصل رسوم بلدي سنوي من المستأجر",
+      "5% من قيمة عقد الإيجار"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "medium",
+   "note": "Firm: the corporate tax texts and the Abu Dhabi fee article. Weaker: no official page states \"no property tax\" in words; the Dubai housing fee is from the federal portal and a Dubai Municipality service card, its instrument was not found, and the rate for an owner who lives in the unit is not confirmed; Abu Dhabi Article 4 charges the tenant. Municipal fees of the other five emirates and owners' association charges are not covered."
+  },
+  {
+   "id": "ae.tax.sale",
+   "country": "uae",
+   "topic": "tax.sale",
+   "status": "current",
+   "headline_en": "No tax on an individual's gain",
+   "headline_ar": "لا ضريبة على ربح الفرد من البيع",
+   "summary_en": "No capital gains tax on an individual's sale: the gain is outside corporate tax unless the activity needs a licence. Seller's fee share is set by emirate.",
+   "summary_ar": "لا ضريبة على أرباح بيع العقار للفرد: الربح خارج نطاق ضريبة الشركات ما لم يتطلب النشاط ترخيصاً. حصة البائع من رسم التسجيل تحددها كل إمارة.",
+   "value": {
+    "federal": {
+     "capital_gains_tax_natural_person": "none: income from selling land or real estate by a natural person, not done and not required to be done under a licence, is Real Estate Investment income, outside corporate tax whatever the amount",
+     "company_seller": "gain is part of taxable income under corporate tax (0% up to the threshold, 9% above)",
+     "withholding_tax_pct": 0,
+     "vat_on_resale": "resale of a residential building is exempt (only the first supply within 3 years of completion is zero-rated); commercial property is at the 5% standard rate when the seller is a taxable person"
+    },
+    "seller_share_of_registration_fee": {
+     "dubai": "2% by default (4% shared equally unless agreed otherwise)",
+     "abu_dhabi": "1% by default (2% paid in halves unless agreed otherwise)",
+     "sharjah": "1%",
+     "ajman": "the schedule read charges the buyer",
+     "umm_al_quwain": "2% of contract value collected from seller or buyer",
+     "ras_al_khaimah": "2%",
+     "fujairah": null
+    }
+   },
+   "conditions": "The exclusion covers natural persons, resident or not. A person who sells under a licence, or whose activity requires one, is in business and is taxed on turnover above AED 1,000,000 a calendar year.",
+   "effective_from": "2023-06-01",
+   "effective_from_basis": "Cabinet Decision No. 49 of 2023, issued 8 May 2023 and effective 1 June 2023 (header of the Federal Tax Authority text); before corporate tax there was no federal tax on such gains either.",
+   "effective_to": null,
+   "law": "Federal Decree-Law No. 47 of 2022, Article 11(6); Cabinet Decision No. 49 of 2023; Federal Decree-Law No. 8 of 2017 on VAT, Article 46(2); emirate fee instruments as in fee.purchase",
+   "article": "Cabinet Decision 49/2023 Art. 1 (Real Estate Investment) and Art. 2(2)(c); VAT Decree-Law Art. 46(2); Dubai ECR 30/2013 Art. 3(1)",
+   "sources": [
+    {
+     "url": "https://tax.gov.ae/DataFolder/Files/Legislation/05-06-2023/3/Cabinet%20Decision%20No.%2049%20of%202023%20-%20for%20publishing.pdf",
+     "title": "Cabinet Decision No. 49 of 2023 on Specifying the Categories of Businesses or Business Activities Conducted by a Resident or Non-Resident Natural Person that are Subject to Corporate Tax (\"not an official translation\")",
+     "publisher": "Federal Tax Authority (tax.gov.ae)",
+     "language": "en (translation; the Arabic prevails)",
+     "doc_date": "2023-05-08",
+     "where": "Article 1, definition of \"Real Estate Investment\" (quoted: the definition cell of the table); Article 2(1)-(3)",
+     "quote_en": "Any investment activity conducted by a natural person related to, directly or indirectly, the sale, leasing, sub-leasing, and renting of land or real estate property in the State that is not conducted, or does not require to be conducted, through a Licence from a Licensing Authority.",
+     "check": [
+      "1,000,000"
+     ]
+    },
+    {
+     "url": "https://tax.gov.ae/Datafolder/Files/Pdf/2024/Real-Estate-Investment-for-natural-persons-22-10-2024.pdf",
+     "title": "Real Estate Investment for Natural Persons, Corporate Tax Guide CTGREI1 (October 2024)",
+     "publisher": "Federal Tax Authority (tax.gov.ae)",
+     "language": "en",
+     "doc_date": "2024-10-22",
+     "where": "section 4.4 (p.15 of the guide); Example 7 (p.16 of the guide); doc_date from the file name",
+     "quote_en": "Real Estate Investment income is disregarded when determining Turnover and so is not subject to Corporate Tax, regardless of the amount.",
+     "check": [
+      "shall be excluded from the scope of Corporate Tax",
+      "AED 3,400,000"
+     ]
+    },
+    {
+     "url": "https://tax.gov.ae/Datafolder/Files/Guides/CT/Taxation%20of%20natural%20persons%20-%20AR%20-%2031%2001%202024.pdf",
+     "title": "المعاملة الضريبية للأشخاص الطبيعيين بموجب قانون ضريبة الشركات، دليل ضريبة الشركات CTGTNP1",
+     "publisher": "Federal Tax Authority (tax.gov.ae)",
+     "language": "ar",
+     "doc_date": "2024-01-31",
+     "where": "القسم 3.8.3 دخل الاستثمار العقاري (PDF page 22; read from the page image); doc_date from the file name",
+     "quote_ar": "لا يخضع دخل الاستثمار العقاري لضريبة الشركات عند تحقيقه من قبل شخص طبيعي إذا كان يرتبط بشكل مباشر أو غير مباشر بالبيع، أو التأجير، أو التأجير من الباطن للأراضي أو العقارات في الدولة، ولا يُمارس أو لا يتطلب أن يُمارس بموجب ترخيص من قِبَل جهة الترخيص."
+    },
+    {
+     "url": "https://mof.gov.ae/wp-content/uploads/2026/01/Federal-Decree-Law-No.-47-of-2022-and-its-amendments-en-v13.1.26.pdf",
+     "title": "Federal Decree-Law No. 47 of 2022 on the Taxation of Corporations and Businesses and its amendments (consolidated; \"This is not an official Translation\")",
+     "publisher": "Ministry of Finance (mof.gov.ae)",
+     "language": "en (translation; the Arabic prevails)",
+     "doc_date": "2022-10-03",
+     "where": "Article 3(1) (rates); Article 11(6) (p.16); Article 13(2)(d); Article 45(1) (p.48)",
+     "quote_en": "The Cabinet shall, upon a suggestion of the Minister and in coordination with the relevant competent authorities, issue a decision specifying the categories of Business or Business Activity conducted by a resident or non-resident natural person that are subject to Corporate Tax under this Decree-Law.",
+     "check": [
+      "Income from movable or immovable property in the State.",
+      "rate of (0%) zero percent in the form of Withholding Tax"
+     ]
+    },
+    {
+     "url": "https://www.investindubai.gov.ae/en/-/media/Files/2025/family-businesses-in-the-emirate-of-dubai-guidebook-2025-en.pdf",
+     "title": "Family Businesses in the Emirate of Dubai: A Guidebook (2025)",
+     "publisher": "Dubai Department of Economy and Tourism (investindubai.gov.ae), Government of Dubai",
+     "language": "en",
+     "doc_date": "2025",
+     "where": "section 7 \"Tax Considerations\", 7.1 item b (weak source: a government guidebook, not an instrument)",
+     "quote_en": "The UAE does not impose capital gains tax on individuals (when not conducting 'Business'), which makes it a favourable location for passive investments in assets such as real estate, stocks, and other securities.",
+     "check": [
+      "There is no inheritance tax in the UAE"
+     ]
+    },
+    {
+     "url": "https://tax.gov.ae/datafolder/Files/Legislation/2025/Federal%20Decree-Law%20No.%208%20of%202017%20and%20amendments%20-%20publishing%2028%2011%202025.pdf",
+     "title": "Federal Decree-Law No. 8 of 2017 on Value Added Tax and its amendments (consolidated; \"This is not an official Translation\")",
+     "publisher": "Federal Tax Authority (tax.gov.ae)",
+     "language": "en (translation; the Arabic prevails)",
+     "doc_date": "2017-08-23",
+     "where": "Article 3 (p.8); Article 45(9) (p.22); Article 46(2)-(3) (p.23); header lists amendments up to Federal Decree-Law No. 16 of 2025 (effective 1 Jan 2026)",
+     "quote_en": "Supply of residential buildings through sale or lease, other than that which is zero-rated according to Clauses 9 and 11 of Article 45 of this Decree-Law.",
+     "check": [
+      "a standard rate of 5% Tax shall be imposed on any supply or Import",
+      "The first supply of residential buildings within 3 years of its completion",
+      "Supply of bare land.",
+      "Issued 23 Aug 2017 (Effective from 1 Jan 2018)"
+     ]
+    },
+    {
+     "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2013/ECR%2030%20of%202013.html",
+     "title": "Executive Council Resolution No. (30) of 2013 Approving Fees of the Land Department",
+     "publisher": "Dubai Legislation Portal (Supreme Legislation Committee)",
+     "language": "en (translation; the Arabic prevails)",
+     "doc_date": "2013-09-18",
+     "where": "Article (3)(1); Schedule, item 1 (\"4% of the value of the sale contract\")",
+     "quote_en": "unless agreed otherwise, the Fee for the sale of Real Property will be shared equally by the seller and purchaser;",
+     "check": [
+      "4% of the value of the sale contract",
+      "shared equally by the seller and purchaser",
+      "0.25% of the"
+     ]
+    },
+    {
+     "url": "https://adrec.gov.ae/ar-ae/rules_and_regulations/tenancy",
+     "title": "قرار رئيس المجلس التنفيذي رقم (49) لسنة 2018 بشأن رسوم خدمات البلدية بإمارة أبوظبي (text on the rules page)",
+     "publisher": "Abu Dhabi Real Estate Centre (ADREC)",
+     "language": "ar",
+     "where": "Schedule (1), item 1 البيع; Article (4) for the annual municipal fee",
+     "quote_ar": "تحدد اللجنة التنفيذية نسبة الرسم على أن لا يقل عن 1% ولا يزيد على 4% لكل معاملة تدفع مناصفة بين البائع والمشتري ما لم يتفقا على غير ذلك.",
+     "check": [
+      "يحصل رسوم بلدي سنوي من المستأجر",
+      "5% من قيمة عقد الإيجار"
+     ]
+    },
+    {
+     "url": "https://og.shj.ae/TashView.aspx?I=1752301",
+     "title": "قرار المجلس التنفيذي رقم (39) لسنة 2015 بتعديل القرار رقم (29) لسنة 2010 (fee table) (Sharjah)",
+     "publisher": "Sharjah Official Gazette (Legal Department, Ruler's Office)",
+     "language": "ar",
+     "where": "attached fee table, item 1 'البيع'",
+     "quote_ar": "4% من قيمة العقار إذا كان المشتري من غير مواطني الدولة أو دول مجلس التعاون الخليجي + 500 درهم رسوم إصدار سند ملكية.",
+     "check": [
+      "1% من قيمة العقار على البائع",
+      "2% من قيمة العقار إذا كان المشتري من مواطني الدولة"
+     ]
+    },
+    {
+     "url": "https://mun.rak.ae/wp-content/uploads/2024/09/Decision-No.-10-of-2017-about-fees-of-sale-of-residential-immovable-properties.pdf",
+     "title": "قرار رقم 10 لسنة 2017 بشأن الرسوم الخاصة على بيوع الأموال غير المنقولة السكنية (Ras Al Khaimah)",
+     "publisher": "Ras Al Khaimah Ruler's Court (PDF hosted by RAK Municipality)",
+     "language": "ar",
+     "doc_date": "2017-05-22",
+     "where": "Article (1) (scanned PDF)",
+     "quote_ar": "تستوفي البلدية رسوم على البيوع التي يتم انجازها في قطاع الاراضي والاملاك بشأن معاملات تسجيل الاموال غير منقولة السكنية وذلك بمقدار 2% من المشتري و2% من البائع من قيمة المال غير المنقول.",
+     "check": [
+      "تستوفي البلدية رسوم على البيوع التي"
+     ]
+    },
+    {
+     "url": "https://ld.uaq.ae/cs/Satellite?blobkey=id&blobwhere=1449653584001&blobheader=application%2Fpdf&blobcol=urldata&blobtable=MungoBlobs",
+     "title": "مرسوم رقم (6) لسنة 2014 بشأن اعتماد الرسوم الخاصة بدائرة الأراضي والأملاك (Umm Al Quwain)",
+     "publisher": "Umm Al Quwain Land and Property Department",
+     "language": "ar",
+     "where": "page 2, Article 3(1); page 6 table item 1 (scanned PDF)",
+     "quote_ar": "يُستوفى الرسم المقرر على بيع العقار من البائع او المشتري .",
+     "check": [
+      "يُستوفى الرسم المقرر على بيع العقار"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "high",
+   "note": "The instrument does not use the words \"capital gains tax\": it excludes a natural person's real estate investment income from corporate tax, and the authority's guide gives an example of a home sold at a profit (Example 7). The only official sentence found saying \"no capital gains tax on individuals\" is in a Dubai government guidebook, a weak source. Seller's shares are the same as in taza-ae/uae-emirates-property-rules and were re-read on 23 December 2026."
+  },
+  {
+   "id": "ae.residence.property",
+   "country": "uae",
+   "topic": "residence.property",
+   "status": "current",
+   "headline_en": "10 years from AED 2,000,000",
+   "headline_ar": "10 سنوات ابتداءً من 2,000,000 درهم",
+   "summary_en": "10-year Golden Residency for property worth AED 2,000,000 or more (federal). Two-year owner residence has no minimum value in the federal rule.",
+   "summary_ar": "إقامة ذهبية لمدة 10 سنوات لمن يملك عقاراً بقيمة لا تقل عن 2,000,000 درهم (اتحادي). إقامة مالك العقار لمدة سنتين بلا حد أدنى للقيمة في النص الاتحادي.",
+   "value": {
+    "golden_residency": {
+     "level": "federal (ICP); applications in Dubai go through the Dubai Land Department and GDRFA, in Abu Dhabi through the Abu Dhabi Residents Office",
+     "term_years": 10,
+     "minimum_property_value_aed": 2000000,
+     "more_than_one_property": "allowed, total value counts",
+     "mortgage": "allowed if the loan is from an approved local bank (ICP guide)",
+     "off_plan": "allowed: off-plan units worth at least AED 2,000,000 in total, bought from an approved local developer (ICP guide)",
+     "health_insurance": "required for the investor and family",
+     "dubai": {
+      "value_basis": "purchase value of AED 2 million or more at the time of purchase",
+      "mortgaged": "bank letter showing AED 2 million paid",
+      "total_fees_aed": 9884.75
+     },
+     "abu_dhabi": {
+      "value_basis": "minimum total value AED 2,000,000 outside a mortgage",
+      "mortgaged": "allowed through national banks if the investor's own capital in the property is at least AED 2,000,000",
+      "off_plan": "at least AED 2,000,000 paid to the developer so far"
+     }
+    },
+    "property_owner_residence": {
+     "level": "federal rule, emirate procedures",
+     "term_years": 2,
+     "minimum_property_value_aed": null,
+     "federal_conditions": "completed building (not vacant land), ownership certificate from the land registry, wholly owned by the applicant, fit to live in, monthly income of at least AED 10,000 or proof of solvency",
+     "dubai_taskeen": {
+      "sole_owner": "regardless of the property value",
+      "co_owner_minimum_share_aed": 400000,
+      "investor_visa_2_years_fee_aed": 10212.5
+     },
+     "abu_dhabi": "two years on the same conditions; nominations for this category are currently not available through the Abu Dhabi Residents Office"
+    },
+    "retiree_residence_with_property": {
+     "minimum_property_value_aed": 1000000,
+     "who": "aged 55 or with 15 years of service",
+     "alternatives": "deposit of AED 1,000,000 or fixed annual income of AED 240,000"
+    },
+    "aed_750000_threshold": "not in any rule in force that was read; it appears only on the Dubai Land Department FAQ page (a three-year residency), which contradicts the department's own service pages"
+   },
+   "conditions": "Golden Residency by property: full ownership registered in the investor's name (ICP). Property owner residence: no sponsor needed; family members may be sponsored for the same term.",
+   "effective_from": "2022-10-03",
+   "effective_from_basis": "UAE Legislation portal header for Cabinet Resolution No. (65) of 2022: issued 12 July 2022, in force 03 October 2022; text shown as last updated 03 June 2026",
+   "effective_to": null,
+   "law": "Federal Decree-Law No. (29) of 2021 on the Entry and Residence of Foreigners; Cabinet Resolution No. (65) of 2022 issuing its Executive Regulation, as amended, with its annex on the Golden Residence",
+   "article": "Cabinet Resolution 65/2022 Articles 38(1), 52, 53, 77 and annex",
+   "sources": [
+    {
+     "url": "https://uaelegislation.gov.ae/ar/legislations/1601",
+     "title": "قرار مجلس الوزراء رقم (65) لسنة 2022 بإصدار اللائحة التنفيذية للمرسوم بقانون اتحادي رقم (29) لسنة 2021 في شأن دخول وإقامة الأجانب",
+     "publisher": "UAE Legislation portal (uaelegislation.gov.ae), UAE Cabinet",
+     "language": "ar",
+     "doc_date": "2022-07-12",
+     "where": "المادة (38) البند 1; المادة (53); المادة (52); المادة (77). Portal header: issued 12 July 2022, in force 03 October 2022, status ساري, text as last updated 03 June 2026. The portal does not answer automated requests; the text was read from a rendered copy made on 22 December 2026",
+     "quote_ar": "يُشترط لإصدار تصريح إقامة للأجنبي مالك العقار بدون ضامن/ مستضيف استيفاء الشروط الآتية:",
+     "check": [
+      "أن يكون العقار مملوكاً بالكامل لمقدم الطلب.",
+      "يُخول تصريح الإقامة لصاحبه حق الإقامة في الدولة لمدة (2) سنتين",
+      "تسري على الإقامة الذهبية الأحكام الواردة في الملحق المرفق بهذا القرار.",
+      "03 أكتوبر 2022"
+     ]
+    },
+    {
+     "url": "https://icp.gov.ae/services/uae-residency-system-guide/uae-golden-residency/",
+     "title": "الإقامة الذهبية (دليل نظام الإقامة في دولة الإمارات)",
+     "publisher": "Federal Authority for Identity, Citizenship, Customs and Port Security (ICP)",
+     "language": "ar",
+     "where": "الاستثمارات العقارية",
+     "quote_ar": "أن يمتلك المستثمر عقارًا أو أكثر داخل الدولة، بقيمة إجمالية لا تقل عن 2,000,000 درهم إماراتي، على أن تكون ملكية العقار مسجلة باسم المستثمر بالكامل.",
+     "check": [
+      "10 سنوات للمستثمرين في القطاع العقاري داخل الدولة.",
+      "ويجوز أن يكون العقار ممولًا عن طريق قرض، شريطة أن يكون التمويل صادرًا عن أحد المصارف المحلية المعتمدة."
+     ]
+    },
+    {
+     "url": "https://icp.gov.ae/en/services/uae-residency-system-guide/uae-golden-residency/",
+     "title": "UAE Golden Residency (UAE Residency System Guide)",
+     "publisher": "Federal Authority for Identity, Citizenship, Customs and Port Security (ICP)",
+     "language": "en",
+     "where": "sections \"Target Categories\" and \"Key Documents and Requirements: Real Estate Investments\"",
+     "quote_en": "The investor must own one or more properties in the UAE with a total value of at least AED 2,000,000, with full ownership of the property registered in the investor's name.",
+     "check": [
+      "10 years for investors in the UAE's real estate sector.",
+      "The property may be financed through a loan, provided that the financing is obtained from an approved local bank.",
+      "off-plan property units with a total value of at least AED 2,000,000"
+     ]
+    },
+    {
+     "url": "https://icp.gov.ae/en/services-details/?serviceid=68e34eea5ae59b00117383d5",
+     "title": "Entry permit for real estate investors (Golden Residency) (service card)",
+     "publisher": "Federal Authority for Identity, Citizenship, Customs and Port Security (ICP)",
+     "language": "en",
+     "where": "service description and required documents",
+     "check": [
+      "The property must be fully owned by the investor"
+     ]
+    },
+    {
+     "url": "https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e64",
+     "title": "Issuing Residency Permit (service card; category \"Resident – Property Owner\")",
+     "publisher": "Federal Authority for Identity, Citizenship, Customs and Port Security (ICP)",
+     "language": "en",
+     "where": "list of categories and their conditions",
+     "check": [
+      "Resident – Property Owner"
+     ]
+    },
+    {
+     "url": "https://dubailand.gov.ae/en/eservices/request-for-golden-visa-investor/",
+     "title": "Golden Visa Application - Investor (e-service)",
+     "publisher": "Dubai Land Department",
+     "language": "en",
+     "where": "Description; Fees",
+     "quote_en": "This request allows the real estate investor owning a property the purchase value of which is equal to or more than 2 million AED at the time of purchase, to apply for a 10-years renewable residence permit.",
+     "check": [
+      "9,884.75"
+     ]
+    },
+    {
+     "url": "https://gdrfad.gov.ae/en/node/13914",
+     "title": "Golden Residence for investors (service)",
+     "publisher": "General Directorate of Identity and Foreigners Affairs - Dubai (GDRFA)",
+     "language": "en",
+     "where": "service description",
+     "quote_en": "The residence permit is valid for 10 years and can be extended if the same conditions are met."
+    },
+    {
+     "url": "https://dubailand.gov.ae/en/eservices/request-for-investor-visa/",
+     "title": "Investor Residence Application (Taskeen) (e-service)",
+     "publisher": "Dubai Land Department",
+     "language": "en",
+     "where": "Terms: Eligibility Criteria; Fees",
+     "quote_en": "1- Individual Ownership: The property owner is allowed to apply for the issuance of a license and residency visa, regardless of the property value.",
+     "check": [
+      "provided that their share value is not less than AED 400,000",
+      "10212.50"
+     ]
+    },
+    {
+     "url": "https://adro.gov.ae/Visas/Types-of-Visas/Abu-Dhabi-Golden-Visa/Investors",
+     "title": "Abu Dhabi Golden Visa for Investors",
+     "publisher": "Abu Dhabi Residents Office (Abu Dhabi Government)",
+     "language": "en",
+     "where": "section \"Abu Dhabi Golden Visa for Real Estate Investors\"",
+     "quote_en": "Must own real estate which is/are purchased with a minimum total value of AED 2,000,000 outside a mortgage.",
+     "check": [
+      "Mortgages through national banks are permitted for real estate properties worth more than AED 2,000,000."
+     ]
+    },
+    {
+     "url": "https://adro.gov.ae/ar-AE/Visas/Types-of-Visas/Abu-Dhabi-Golden-Visa/Investors",
+     "title": "الإقامة الذهبية في أبوظبي للمستثمرين",
+     "publisher": "Abu Dhabi Residents Office (Abu Dhabi Government)",
+     "language": "ar",
+     "where": "الوثائق اللازمة لفئة المستثمر العقاري: للعقارات على الخارطة",
+     "quote_ar": "إثبات على ألّا تقل القيمة المدفوعة إلى الآن لمطور العقار عن مليوني (2,000,000) درهم إماراتي."
+    },
+    {
+     "url": "https://adro.gov.ae/Visas/Types-of-Visas/Abu-Dhabi-Non-Working-Visa/RealEstateOwners",
+     "title": "Real Estate Owner Visa",
+     "publisher": "Abu Dhabi Residents Office (Abu Dhabi Government)",
+     "language": "en",
+     "where": "Duration; Criteria; How to Apply",
+     "quote_en": "Applicant shall have a monthly income of not less than ten thousand dirhams (AED 10,000) or its equivalent in foreign currencies, or shall prove his financial solvency throughout his stay in the state",
+     "check": [
+      "Duration 2 years",
+      "Property shall be wholly owned by the applicant",
+      "Submitting a nomination request for this category is currently unavailable through Abu Dhabi Residents Office."
+     ]
+    },
+    {
+     "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa",
+     "title": "Golden visa",
+     "publisher": "u.ae, the UAE Government portal",
+     "language": "en",
+     "doc_date": "2026-07-28",
+     "where": "table of categories, row \"Investors (in public investments or real estate)\"; doc_date is the page's \"updated\" date",
+     "check": [
+      "5 years (real estate investments)",
+      "Minimum capital of AED 2 million"
+     ]
+    },
+    {
+     "url": "https://dubailand.gov.ae/en/frequently-asked-questions/",
+     "title": "Frequently asked questions",
+     "publisher": "Dubai Land Department",
+     "language": "en",
+     "where": "questions on real estate residency (text that contradicts the Taskeen and Golden Visa service pages)",
+     "quote_en": "There are two types of real estate residencies: a three-year residency on a property whose value is AED 750,000 or more and a five-year residency on a property whose value exceeds AED 2 million."
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "medium",
+   "note": "Golden Residency figures are from the federal authority's guide; the annex to the Cabinet Resolution was not read. Official pages disagree: u.ae still shows 5 years while ICP, Dubai and Abu Dhabi say 10; an ICP service card says \"fully owned\" while its guide allows a bank loan; the Dubai Land Department FAQ still describes three years from AED 750,000. The two-year term comes from Article 38(1). The same figures are in taza-ae/uae-emirates-property-rules."
+  },
+  {
+   "id": "ae.mortgage.non_resident",
+   "country": "uae",
+   "topic": "mortgage.non_resident",
+   "status": "current",
+   "headline_en": "Expatriates: up to 80% of value",
+   "headline_ar": "الوافدون: حتى 80% من القيمة",
+   "summary_en": "Central Bank rule (federal): expatriates may borrow up to 80% of a first home under AED 5 million; the text has no band for non-residents.",
+   "summary_ar": "قاعدة المصرف المركزي (اتحادية): تمويل الوافدين حتى 80% من قيمة المسكن الأول دون 5 ملايين درهم؛ لا يتضمن النص فئة لغير المقيمين.",
+   "value": {
+    "level": "federal (Central Bank of the UAE); banks set their own terms for non-residents within these limits",
+    "non_resident_band": null,
+    "expatriate": {
+     "ltv_first_home_value_under_aed_5m_pct": 80,
+     "ltv_first_home_value_above_aed_5m_pct": 70,
+     "ltv_further_homes_pct": 60,
+     "max_loan_years_of_income": 7
+    },
+    "uae_national": {
+     "ltv_first_home_value_under_aed_5m_pct": 85,
+     "ltv_first_home_value_above_aed_5m_pct": 75,
+     "ltv_further_homes_pct": 65,
+     "max_loan_years_of_income": 8
+    },
+    "ltv_off_plan_pct": 50,
+    "max_term_years": 25,
+    "max_debt_burden_pct_of_gross_income": 50,
+    "stress_test_points": "2 to 4"
+   },
+   "conditions": "The regulation names UAE nationals and expatriates only. Whether, and on what terms, a bank lends to a buyer who does not live in the UAE is not set in the text.",
+   "effective_from": null,
+   "effective_from_basis": null,
+   "effective_to": null,
+   "law": "Central Bank of the UAE, Regulations Regarding Mortgage Loans",
+   "article": null,
+   "sources": [
+    {
+     "url": "https://rulebook.centralbank.ae/en/rulebook/regulations-regarding-mortgage-loans",
+     "title": "Regulations Regarding Mortgage Loans",
+     "publisher": "Central Bank of the UAE (Rulebook)",
+     "language": "en",
+     "where": "whole regulation (LTV, term, debt burden and income-multiple articles); read in a browser on 23 December 2026"
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "medium",
+   "note": "The Central Bank's Rulebook does not answer automated requests; the regulation was read in a browser on 23 December 2026 (status in force). The text names UAE nationals and expatriates only, with no band for non-residents. The treatment of a property worth exactly AED 5,000,000 is open. The same figures are in taza-ae/uae-emirates-property-rules."
+  }
+ ]
+}

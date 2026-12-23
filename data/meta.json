@@ -1,0 +1,29 @@
+{
+ "title": "Gulf property rules for a foreign buyer",
+ "checked": "2026-12-23",
+ "note": "Countries are listed in English alphabetical order. The order is not a ranking.",
+ "countries": [
+  {"id": "bahrain", "code": "bh", "name_en": "Bahrain", "name_ar": "البحرين", "currency": "BHD"},
+  {"id": "kuwait", "code": "kw", "name_en": "Kuwait", "name_ar": "الكويت", "currency": "KWD"},
+  {"id": "oman", "code": "om", "name_en": "Oman", "name_ar": "عُمان", "currency": "OMR"},
+  {"id": "qatar", "code": "qa", "name_en": "Qatar", "name_ar": "قطر", "currency": "QAR"},
+  {"id": "saudi_arabia", "code": "sa", "name_en": "Saudi Arabia", "name_ar": "السعودية", "currency": "SAR"},
+  {"id": "uae", "code": "ae", "name_en": "United Arab Emirates", "name_ar": "الإمارات", "currency": "AED"}
+ ],
+ "topics": [
+  {"id": "own.foreigners", "name_en": "Who may own, and where", "name_ar": "من يحق له التملك وأين",
+   "what_en": "Whether a person who is not a citizen may own a home, in which areas, in what form of right and with what limits."},
+  {"id": "fee.purchase", "name_en": "Registration fee on a purchase", "name_ar": "رسم تسجيل الشراء",
+   "what_en": "What the land registry or the state charges to register a purchase."},
+  {"id": "tax.purchase", "name_en": "Taxes on a purchase", "name_ar": "الضرائب عند الشراء",
+   "what_en": "VAT on homes, transaction tax or stamp duty, apart from the registry fee."},
+  {"id": "tax.holding", "name_en": "Yearly taxes and fees", "name_ar": "الضرائب والرسوم السنوية",
+   "what_en": "What the state charges an owner each year: property tax, municipal fee, tax on rent."},
+  {"id": "tax.sale", "name_en": "Taxes on a sale", "name_ar": "الضرائب عند البيع",
+   "what_en": "What the state charges when the home is sold later: tax on the gain, fees on the seller."},
+  {"id": "residence.property", "name_en": "Residence through property", "name_ar": "الإقامة عن طريق العقار",
+   "what_en": "Residence permits a foreign owner can obtain by owning property: minimum value, term, conditions."},
+  {"id": "mortgage.non_resident", "name_en": "Home loans for non-residents", "name_ar": "القروض العقارية لغير المقيمين",
+   "what_en": "What the central bank's rules say about home loans as they apply to a foreigner."}
+ ]
+}

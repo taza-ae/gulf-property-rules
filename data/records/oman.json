@@ -1,0 +1,895 @@
+{
+ "country": "oman",
+ "records": [
+  {
+   "id": "om.own.foreigners",
+   "country": "oman",
+   "topic": "own.foreigners",
+   "status": "current",
+   "headline_en": "Tourism complexes; usufruct elsewhere",
+   "headline_ar": "المجمعات السياحية؛ وحق انتفاع خارجها",
+   "summary_en": "Non-Omanis: ownership in licensed tourism complexes; usufruct flats up to 99 years elsewhere; one extra property for first-class investor residents.",
+   "summary_ar": "غير العمانيين: تملك في المجمعات السياحية المتكاملة المرخصة، وحق انتفاع بشقق حتى 99 سنة خارجها، وعقار واحد إضافي لحامل إقامة مستثمر من الفئة الأولى.",
+   "value": {
+    "routes": [
+     {
+      "route": "integrated_tourism_complex",
+      "right": "ownership of land or built units, for residence or investment",
+      "who": "non-Omani natural or legal persons",
+      "conditions": "only in complexes licensed by the competent authorities; a plot must be built within 4 years (extendable by 2); in complexes in Musandam governorate a non-Omani may only buy built units under usufruct of up to 99 years",
+      "instrument": "RD 12/2006 Art 1; MD 109/2022"
+     },
+     {
+      "route": "usufruct_of_residential_unit",
+      "right": "usufruct (registered right of use), not ownership",
+      "who": "non-Omani natural person, for own residence",
+      "min_age_years": 23,
+      "min_prior_residence_in_oman_years": 2,
+      "units_allowed": 1,
+      "max_term_years": 50,
+      "renewable": true,
+      "max_total_term_years": 99,
+      "min_unit_price_omr": {
+       "muscat_governorate": 45000,
+       "other_governorates": 35000
+      },
+      "max_share_of_units_in_building_pct": 40,
+      "max_share_per_nationality_pct_of_that_share": 20,
+      "building": "multi-storey residential-commercial building, at least 4 residential floors, not older than 4 years from completion certificate, unit of at least 2 rooms",
+      "locations": "areas defined by the Ministry of Housing and Urban Planning (list not found)",
+      "resale": "allowed after 4 years from registration, with exceptions by the minister",
+      "instrument": "MD 357/2020"
+     },
+     {
+      "route": "first_class_investor_resident",
+      "right": "ownership of one property (residential, commercial or industrial) outside the places licensed for non-Omani ownership",
+      "who": "non-Omani investor holding a first-class residence card",
+      "limit": "one property; not in the places barred by RD 29/2018",
+      "instrument": "MD 58/2022 Art 2"
+     }
+    ],
+    "barred_places_for_non_omanis": [
+     "governorates of Dhofar (except Wilayat Salalah), Musandam, Al Buraimi, Al Dhahirah, Al Wusta",
+     "wilayats of Liwa, Shinas, Masirah",
+     "Jabal Akhdar, Jabal Shams and other mountains of strategic importance",
+     "islands",
+     "sites near palaces and security or military sites",
+     "heritage and old quarters",
+     "agricultural land in all governorates"
+    ],
+    "barred_places_note": "the ban does not apply to integrated tourism complexes (RD 29/2018 Art 1 opening words; MD 292/2020 Art 3)",
+    "registration": "registration in the name of non-Omanis is allowed under the laws that regulate it (RD 56/2026 Art 12)"
+   },
+   "conditions": "Each route has its own conditions (see value). Nationals of other GCC states are governed by a separate decree (RD 21/2004), whose text was not found on the official portal.",
+   "effective_from": "2022-03-14",
+   "effective_from_basis": "MD 58/2022, the newest route, applies from the day after publication, which the portal shows as 13 March 2022 (Official Gazette 1433); the older routes date from 2006, 2018 and 2020.",
+   "effective_to": null,
+   "law": "Royal Decree 12/2006; Royal Decree 29/2018; Ministerial Decision 357/2020; Ministerial Decision 58/2022; Ministerial Decision 109/2022; Royal Decree 56/2026",
+   "article": "RD 12/2006 Art 1; RD 29/2018 Arts 1-2; MD 357/2020 annex Art 1; MD 58/2022 Art 2; MD 109/2022 Art 1; RD 56/2026 Art 12",
+   "sources": [
+    {
+     "url": "https://www.mjla.gov.om/images/laws/file/Book849401.pdf",
+     "title": "Royal Decree 12/2006: system of ownership of real estate in integrated tourism complexes (consolidated text)",
+     "publisher": "Ministry of Justice and Legal Affairs (official legislation portal)",
+     "language": "ar",
+     "doc_date": "2006-02-19 (issue date; consolidated with RD 65/2007 and RD 76/2010)",
+     "where": "Article 1; also Articles 3, 4, 7, 8",
+     "quote_ar": "يسمح للعمانيين وغير العمانيين من الأشخاص الطبيعيين أو الاعتباريين بتملك الأراضي أو الوحدات المبنية ، في المجمعات السياحية المتكاملة المرخص لها من الجهات المختصة بالدولة ، وذلك بغرض السكن أو الاستثمار، وبإحدى طرق التملك المقررة قانونا .",
+     "check": [
+      "المجمعات السياحية المتكاملة",
+      "غير العمانيين"
+     ]
+    },
+    {
+     "url": "https://www.mjla.gov.om/images/decrees/file/Book739651.pdf",
+     "title": "Royal Decree 29/2018: law banning ownership by non-Omanis of land and real estate in certain places",
+     "publisher": "Ministry of Justice and Legal Affairs (official legislation portal)",
+     "language": "ar",
+     "doc_date": "2018-11-11 (issue date); Official Gazette 1268",
+     "where": "Article 1 (list of places), Article 2 (agricultural land), Articles 5, 6, 9",
+     "quote_ar": "يحظر على غير العمانيين - بعد العمل بأحكامه - تملك الأراضي والعقارات المخصصة للاستعمال الزراعي في جميع محافظات السلطنة .",
+     "check": [
+      "يحظر على غير العمانيين",
+      "ظفار عدا ولاية صلالة"
+     ]
+    },
+    {
+     "url": "https://www.mjla.gov.om/images/decisions/file/Book819377.pdf",
+     "title": "Ministerial Decision 357/2020: rules for selling residential units under usufruct to non-Omanis in multi-storey residential-commercial buildings",
+     "publisher": "Ministry of Justice and Legal Affairs (official legislation portal)",
+     "language": "ar",
+     "doc_date": "2020-10-15 (issue date); Official Gazette 1362",
+     "where": "Annex Article 1 items 1 to 9; Articles 4, 5, 7",
+     "quote_ar": "يجب على بائع الوحدة العقارية بنظام حق الانتفاع سداد رسم بنسبة (٣ ٪) ثلاثة بالمائة من قيمة الوحدة العقارية السكنية عند طلب تسجيل حق الانتفاع في أمانة السجل العقاري .",
+     "check": [
+      "حق الانتفاع لغير العمانيين",
+      "٤٥٠٠٠",
+      "٣٥٠٠٠"
+     ]
+    },
+    {
+     "url": "https://www.mjla.gov.om/images/decisions/file/Book113289.pdf",
+     "title": "Ministerial Decision 58/2022: benefits for non-Omani investors in owning certain real estate",
+     "publisher": "Ministry of Justice and Legal Affairs (official legislation portal)",
+     "language": "ar",
+     "doc_date": "2022-03-03 (issue date); Official Gazette 1433",
+     "where": "Articles 1 and 2",
+     "quote_ar": "يحق للمستثمر غير العماني الحاصل على بطاقة إقامة من الفئة الأولى تملك عقار واحد للاستعمال السكني أو التجاري أو الصناعي خارج الأماكن المرخص بتملكها لغير العمانيين شريطة ألا يكون تملك العقار في الأماكن المنصوص عليها في قانون حظر تملك غير العمانيين للأراضي والعقارات في بعض الأماكن المشار إليه.",
+     "check": [
+      "بطاقة إقامة من الفئة الأولى",
+      "٥٠٠,٠٠٠",
+      "٢٥٠,٠٠٠"
+     ]
+    },
+    {
+     "url": "https://www.mjla.gov.om/images/decisions/file/Book329327.pdf",
+     "title": "Ministerial Decision 109/2022 amending the executive regulation of ownership in integrated tourism complexes",
+     "publisher": "Ministry of Justice and Legal Affairs (official legislation portal)",
+     "language": "ar",
+     "doc_date": "2022-05-18 (issue date); Official Gazette 1443",
+     "where": "Article 1 (new Article 2 of the regulation)",
+     "check": [
+      "محافظة مسندم",
+      "(٩٩) تسعا وتسعين سنة"
+     ]
+    },
+    {
+     "url": "https://www.mjla.gov.om/images/laws/file/Book592643.pdf",
+     "title": "Royal Decree 56/2026: Real Estate Registry Law",
+     "publisher": "Ministry of Justice and Legal Affairs (official legislation portal)",
+     "language": "ar",
+     "doc_date": "2026-05-13 (issue date); portal publication date 2026-05-17",
+     "where": "Law Article 12; Article 8 (fees); decree Article 2 (old regulations continue)",
+     "quote_ar": "يجوز التسجيل باسم غير العمانيين أو الأشخاص الاعتبارية وفقا للقوانين المنظمة لذلك.",
+     "check": [
+      "قانون السجل العقاري",
+      "غير العمانيين"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "medium",
+   "note": "All values were read in the Arabic instruments. Not found officially: the list of areas where usufruct sales under MD 357/2020 are allowed; the text of RD 21/2004 on GCC nationals; any 2024-2026 instrument opening new places. RD 79/2025 and RD 56/2026 repealed the 1989 flats system and the 1998 land registry system but keep existing regulations until new ones are issued; those are not yet on the portal, so whether MD 357/2020 will be re-issued is open."
+  },
+  {
+   "id": "om.fee.purchase",
+   "country": "oman",
+   "topic": "fee.purchase",
+   "status": "current",
+   "headline_en": "3% of the property value",
+   "headline_ar": "3% من قيمة العقار",
+   "summary_en": "Registering a sale contract costs 3% of the property value; mortgage registration 0.5% of the mortgage value, capped at OMR 100,000.",
+   "summary_ar": "رسم تسجيل عقد البيع 3% من قيمة العقار، ورسم تسجيل الرهن 0.5% من قيمة الرهن بحد أقصى 100,000 ريال عماني.",
+   "value": {
+    "sale_registration_fee_pct_of_property_value": 3,
+    "who_pays": "not stated in the regulation",
+    "mortgage_registration_fee_pct_of_mortgage_value": 0.5,
+    "mortgage_registration_fee_cap_omr": 100000,
+    "title_deed_issue_fee_omr": 10,
+    "application_form_for_non_omani_ownership_omr": 25,
+    "assignment_of_usufruct_fee_pct": 3,
+    "usufruct_units_under_md_357_2020": {
+     "seller_fee_pct_of_unit_value": 3,
+     "usufructuary_fee_pct_of_unit_value": 5,
+     "when": "on registering the usufruct in the Real Estate Registry"
+    },
+    "related_developer_fee": "OMR 2 per square metre per year for off-plan units offered to non-Omanis (Annex 9 item 8)"
+   },
+   "conditions": "The 3% line covers sale contracts and gifts from non-relatives or relatives beyond the first degree. Other transfers have their own lines (exchange 2%, first sale by an Islamic bank to its customer 0.5%).",
+   "effective_from": "2025-01-27",
+   "effective_from_basis": "MD 570/2025: in force the day after publication in Official Gazette 1581, dated 26 January 2025 in the portal gazette list.",
+   "effective_to": null,
+   "law": "Ministerial Decision 570/2025 (regulation of values, fees and prices collected by the Ministry of Housing and Urban Planning), as amended by Ministerial Decision 36/2026; Ministerial Decision 357/2020 for usufruct units",
+   "article": "MD 570/2025 Annex 7 items 1, 6, 13; Annex 11 item 3; Annex 13; MD 357/2020 Arts 4-5",
+   "sources": [
+    {
+     "url": "https://www.mjla.gov.om/images/decisions/file/Book713313.pdf",
+     "title": "Ministerial Decision 570/2025: regulation of values, fees and prices collected by the Ministry of Housing and Urban Planning",
+     "publisher": "Ministry of Justice and Legal Affairs (official legislation portal)",
+     "language": "ar",
+     "doc_date": "2025-01-19 (issue date); Official Gazette 1581 of 2025-01-26",
+     "where": "Annex 7 item 1 (sale registration), item 13 (mortgage registration); Annex 11 item 3; Annex 13 (PDF pages 20-21)",
+     "quote_ar": "ثلاثة بالمائة من قيمة العقار",
+     "check": [
+      "ثلاثة بالمائة من قيمة العقار",
+      "نصف بالمائة"
+     ]
+    },
+    {
+     "url": "https://www.mjla.gov.om/images/decisions/file/Book676767.pdf",
+     "title": "Ministerial Decision 36/2026 amending the fees regulation",
+     "publisher": "Ministry of Justice and Legal Affairs (official legislation portal)",
+     "language": "ar",
+     "doc_date": "2026-04-22 (issue date); Official Gazette 1645 of 2026-04-26",
+     "where": "Article 1 (Annex 7 item 2; exemptions)",
+     "check": [
+      "بتعديل بعض أحكام لائحة القيم والرسوم"
+     ]
+    },
+    {
+     "url": "https://www.mjla.gov.om/images/decisions/file/Book819377.pdf",
+     "title": "Ministerial Decision 357/2020: rules for selling residential units under usufruct to non-Omanis in multi-storey residential-commercial buildings",
+     "publisher": "Ministry of Justice and Legal Affairs (official legislation portal)",
+     "language": "ar",
+     "doc_date": "2020-10-15 (issue date); Official Gazette 1362",
+     "where": "Annex Article 1 items 1 to 9; Articles 4, 5, 7",
+     "quote_ar": "يجب على بائع الوحدة العقارية بنظام حق الانتفاع سداد رسم بنسبة (٣ ٪) ثلاثة بالمائة من قيمة الوحدة العقارية السكنية عند طلب تسجيل حق الانتفاع في أمانة السجل العقاري .",
+     "check": [
+      "حق الانتفاع لغير العمانيين",
+      "٤٥٠٠٠",
+      "٣٥٠٠٠"
+     ]
+    },
+    {
+     "url": "https://gov.om/ar/w/register-a-property-purchase-contract-for-real-estate-development",
+     "title": "Unified government portal service page: register a purchase contract for real estate development",
+     "publisher": "gov.om (unified government services portal); service of the Ministry of Housing and Urban Planning",
+     "language": "ar",
+     "doc_date": "page shows: updated 2026-12-23",
+     "where": "section \"رسوم الخدمة\"",
+     "quote_ar": "3% من قيمة العقار",
+     "check": [
+      "رسوم التسجيل",
+      "3% من قيمة العقار"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "high",
+   "note": "The 3% line was checked on the page image of the annex. The regulation does not say whether buyer or seller pays. MD 357/2020 charges 3% from the seller plus 5% from the usufructuary for usufruct units; how that interacts with the general 3% after MD 570/2025 is unclear. RD 56/2026 Art 8 leaves fees to a ministerial decision; old decisions stay until replaced and no newer one is on the portal."
+  },
+  {
+   "id": "om.fee.purchase.was",
+   "country": "oman",
+   "topic": "fee.purchase",
+   "status": "replaced",
+   "summary_en": "Before 27 January 2025 the sale registration fee was set by MD 92/2016: 5% of the value at first, 3% from 3 November 2020.",
+   "summary_ar": "قبل 27 يناير 2025 كان رسم تسجيل البيع محددا بالقرار الوزاري 92/2016: 5% من القيمة أولا ثم 3% اعتبارا من 3 نوفمبر 2020.",
+   "value": {
+    "sale_registration_fee_pct_of_value": 3,
+    "since": "2020-11-03",
+    "earlier_rate_pct": 5,
+    "earlier_rate_from": "2016-10 (MD 92/2016 as issued)"
+   },
+   "conditions": "Rate for sale contracts and gifts from non-relatives or relatives beyond the first degree.",
+   "effective_from": "2020-11-03",
+   "effective_from_basis": "MD 370/2020 Art 2 states it applies from 3 November 2020.",
+   "effective_to": "2025-01-26",
+   "law": "Ministerial Decision 92/2016 as amended by Ministerial Decision 370/2020; repealed by Ministerial Decision 570/2025",
+   "article": "MD 92/2016 Annex 6 item 1; MD 370/2020 Art 1; MD 570/2025 (repeal clause)",
+   "sources": [
+    {
+     "url": "https://www.mjla.gov.om/images/decisions/file/Book517362.pdf",
+     "title": "Ministerial Decision 370/2020 amending the fees regulation (sale registration fee)",
+     "publisher": "Ministry of Justice and Legal Affairs (official legislation portal)",
+     "language": "ar",
+     "doc_date": "2020-11-05 (issue date); Official Gazette 1365 of 2020-11-08",
+     "where": "Article 1 (new item 1 of Annex 6); Article 2 (in force from 3 November 2020)",
+     "quote_ar": "ينشر هذا القرار في الجريدة الرسمية ، ويعمل به من تاريخ ٢٠٢٠/١١/٣م .",
+     "check": [
+      "(٣٪) ثلاثة في المائة من القيمة",
+      "٢٠٢٠/٣٧٠"
+     ]
+    },
+    {
+     "url": "https://www.mjla.gov.om/images/decisions/file/Book142221.pdf",
+     "title": "Ministerial Decision 92/2016: regulation of values, fees and prices collected by the Ministry of Housing (repealed)",
+     "publisher": "Ministry of Justice and Legal Affairs (official legislation portal)",
+     "language": "ar",
+     "doc_date": "2016-10-10 (issue date); Official Gazette 1166",
+     "where": "Annex 6 item 1 (as issued: 5% of the value)",
+     "check": [
+      "لائحة القيم والرسوم والأثمان"
+     ]
+    },
+    {
+     "url": "https://www.mjla.gov.om/images/decisions/file/Book713313.pdf",
+     "title": "Ministerial Decision 570/2025: regulation of values, fees and prices collected by the Ministry of Housing and Urban Planning",
+     "publisher": "Ministry of Justice and Legal Affairs (official legislation portal)",
+     "language": "ar",
+     "doc_date": "2025-01-19 (issue date); Official Gazette 1581 of 2025-01-26",
+     "where": "Annex 7 item 1 (sale registration), item 13 (mortgage registration); Annex 11 item 3; Annex 13 (PDF pages 20-21)",
+     "quote_ar": "ثلاثة بالمائة من قيمة العقار",
+     "check": [
+      "ثلاثة بالمائة من قيمة العقار",
+      "نصف بالمائة"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "high",
+   "note": "The replacement kept the rate at 3%; what changed is the instrument. Other amendments of MD 92/2016, including two of 2019, were not read in full."
+  },
+  {
+   "id": "om.tax.purchase",
+   "country": "oman",
+   "topic": "tax.purchase",
+   "status": "current",
+   "headline_en": "VAT 5% on a new home; resale exempt",
+   "headline_ar": "قيمة مضافة 5% للمسكن الجديد؛ واللاحق معفى",
+   "summary_en": "VAT 5%: first supply of a residential property is taxed; resale of residential property and undeveloped land are exempt. No other purchase tax found.",
+   "summary_ar": "ضريبة القيمة المضافة 5%: التوريد الأول للعقار السكني خاضع، وإعادة بيع العقارات السكنية والأراضي غير المطورة معفاة. لم يعثر على ضريبة شراء أخرى.",
+   "value": {
+    "vat_standard_rate_pct": 5,
+    "first_supply_of_residential_property": "taxable at 5% (Tax Authority guide)",
+    "resale_of_residential_property": "exempt",
+    "undeveloped_land": "exempt",
+    "commercial_property_sale": "taxable at 5% (Tax Authority guide)",
+    "other_purchase_tax": "none found; the registration fee is recorded under fee.purchase"
+   },
+   "conditions": "VAT is charged by a supplier registered for VAT (for example a developer). Exemptions apply under conditions set by the executive regulation.",
+   "effective_from": "2021-04-16",
+   "effective_from_basis": "Decree Art 4: in force 180 days after publication; the portal shows 18 October 2020 as the publication date; 180 days later is 16 April 2021 (computed).",
+   "effective_to": null,
+   "law": "Value Added Tax Law, Royal Decree 121/2020",
+   "article": "Arts 36 and 47 items 4 and 5",
+   "sources": [
+    {
+     "url": "https://www.mjla.gov.om/images/laws/file/Book535783.pdf",
+     "title": "Royal Decree 121/2020: Value Added Tax Law",
+     "publisher": "Ministry of Justice and Legal Affairs (official legislation portal)",
+     "language": "ar",
+     "doc_date": "2020-10-12 (issue date); portal publication date 2020-10-18",
+     "where": "Law Article 36 (rate), Article 47 items 4, 5, 7 (exemptions); decree Article 4 (start)",
+     "quote_ar": "تفرض الضريبة على استيراد وتوريد السلع أو الخدمات الخاضعة للضريبة بواقع (٥٪) خمسة بالمائة من القيمة الخاضعة للضريبة .",
+     "check": [
+      "إعادة بيع العقارات السكنية",
+      "الأراضي غير المطورة",
+      "تأجير العقارات للأغراض السكنية"
+     ]
+    },
+    {
+     "url": "https://tms.taxoman.gov.om/portal/documents/20126/1414820/Taxpayer+Manual+Guide+of+Real+Estate.pdf/06ee6dc8-2732-aceb-3ce7-9f8954c44b81?t=1733169611885",
+     "title": "VAT Taxpayer Guide: Real Estate, Version 1",
+     "publisher": "Tax Authority of Oman",
+     "language": "en",
+     "doc_date": "2021-08 (version date on the cover)",
+     "where": "section 3.1 table (PDF page 9); section 5.2 (PDF page 13)",
+     "quote_en": "The resale of a residential property is exempt from VAT.",
+     "check": [
+      "First Supply of a residential property",
+      "Resale of residential property",
+      "Undeveloped land"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "medium",
+   "note": "Rate and exemptions were read in the Arabic law. The 5% treatment of the first supply of a residential property comes from the Tax Authority guide (English, August 2021, which says it is not binding); the law lists only the exemptions. Tax Authority decisions of 2023, 2025 and 2026 amended the VAT executive regulation and were not read. The start date is computed from the publication date."
+  },
+  {
+   "id": "om.tax.holding",
+   "country": "oman",
+   "topic": "tax.holding",
+   "status": "current",
+   "headline_en": "No yearly tax found; lease fee 3%",
+   "headline_ar": "لا ضريبة سنوية؛ رسم تسجيل الإيجار 3%",
+   "summary_en": "No annual property tax found. Lease registration fee 3% of rent on service pages; residential letting VAT-exempt; income tax on rent from 2028.",
+   "summary_ar": "لم يعثر على ضريبة سنوية على العقار. رسم تسجيل عقد الإيجار 3% من الأجرة بحسب صفحات الخدمة، وتأجير السكن معفى من القيمة المضافة، وضريبة دخل على الإيجار من 2028.",
+   "value": {
+    "annual_property_tax": "no instrument found",
+    "lease_registration_fee": {
+     "rate_pct_of_rent": 3,
+     "basis": "service pages of Muscat and Dhofar governorates on gov.om, updated 2 July 2026",
+     "earlier_instrument": "Muscat Municipality Decision 20/2016: 5% of the total contract value, from 1 February 2016",
+     "who_pays": "the landlord, or the tenant if agreed (Decision 20/2016)",
+     "late_registration": "fine of three times the fee (RD 6/89)"
+    },
+    "vat_on_residential_letting": "exempt",
+    "income_tax_on_rent_today": "no tax on individuals as such found; the Income Tax Law taxes establishments, Omani companies and permanent establishments",
+    "income_tax_on_rent_from_2028_01_01": {
+     "rate_pct": 5,
+     "threshold_omr_gross_income_per_year": 42000,
+     "deemed_costs_pct_of_rent": 15,
+     "or": "actual expenses",
+     "non_resident": "taxed on income realised in Oman",
+     "tax_resident_test_days": 183
+    }
+   },
+   "conditions": "The lease fee applies when a lease is registered with the municipality. The personal income tax applies to natural persons from 1 January 2028.",
+   "effective_from": null,
+   "effective_from_basis": "Mixed dates: VAT law in force 16 April 2021 (computed); Muscat lease fee decision in force 1 February 2016 (its Art 3); date of the change to 3% not found; Personal Income Tax Law in force 1 January 2028 (decree Art 4).",
+   "effective_to": null,
+   "law": "Value Added Tax Law (RD 121/2020); Royal Decree 6/89 and Muscat Municipality Decision 20/2016; Personal Income Tax Law (RD 56/2025); Income Tax Law (RD 28/2009)",
+   "article": "RD 121/2020 Art 47 item 7; Muscat Municipality Decision 20/2016 Art 1; RD 56/2025 decree Art 4 and law Arts 1, 6, 7, 8, 12, 13; RD 28/2009 Art 1 item 22",
+   "sources": [
+    {
+     "url": "https://gov.om/ar/w/register-a-lease-contract",
+     "title": "Unified government portal service page: register a lease contract (Muscat Governorate)",
+     "publisher": "gov.om (unified government services portal); service of Muscat Governorate",
+     "language": "ar",
+     "doc_date": "page shows: updated 2026-07-02",
+     "where": "section \"رسوم الخدمة\"",
+     "quote_ar": "الرسوم اللازم دفعها لتسجيل عقد الإيجار، وهي 3% من القيمة الايجارية الشهرية.",
+     "check": [
+      "سجل عقد الإيجار",
+      "محافظة مسقط",
+      "3%"
+     ]
+    },
+    {
+     "url": "https://gov.om/ar/w/document-a-lease-contract-residential-commercial-industrial-or-professional-",
+     "title": "Unified government portal service page: document a lease contract (Dhofar Governorate)",
+     "publisher": "gov.om (unified government services portal); service of Dhofar Governorate",
+     "language": "ar",
+     "doc_date": "page shows: updated 2026-07-02",
+     "where": "section \"رسوم الخدمة\"",
+     "quote_ar": "الرسوم اللازم دفعها لتوثيق عقد الإيجار تبلغ 3% من القيمة الإيجارية.",
+     "check": [
+      "وثّق عقد الإيجار",
+      "محافظة ظفار"
+     ]
+    },
+    {
+     "url": "https://www.mjla.gov.om/images/decisions/file/Book167467.pdf",
+     "title": "Muscat Municipality Decision 20/2016 setting the fees for registering lease contracts",
+     "publisher": "Ministry of Justice and Legal Affairs (official legislation portal)",
+     "language": "ar",
+     "doc_date": "2016-01-28 (issue date); Official Gazette 1133; in force 2016-02-01",
+     "where": "Articles 1 and 3",
+     "quote_ar": "يلتزم مؤجر أي عقار أو جزء منه أو المستأجر إذا تم الاتفاق على قيامه بالتسجيل بدفع رسوم قدرها (٥٪) خمسة بالمائة من القيمة الإجمالية للعقد طبقا للمدة المحددة فيه .",
+     "check": [
+      "رسوم تسجيل عقود الإيجار",
+      "٢٠١٦/ ٢٠"
+     ]
+    },
+    {
+     "url": "https://www.mjla.gov.om/images/laws/file/Book436958.pdf",
+     "title": "Royal Decree 6/89 on the relationship between landlords and tenants and registration of lease contracts (consolidated text)",
+     "publisher": "Ministry of Justice and Legal Affairs (official legislation portal)",
+     "language": "ar",
+     "doc_date": "1989 (decree year)",
+     "where": "articles on registration of the lease with the municipality and the fine for late registration",
+     "check": [
+      "تسجيل عقد الإيجار لدى البلدية المختصة",
+      "ثلاثة أضعاف الرسم المقرر"
+     ]
+    },
+    {
+     "url": "https://www.mjla.gov.om/images/laws/file/Book535783.pdf",
+     "title": "Royal Decree 121/2020: Value Added Tax Law",
+     "publisher": "Ministry of Justice and Legal Affairs (official legislation portal)",
+     "language": "ar",
+     "doc_date": "2020-10-12 (issue date); portal publication date 2020-10-18",
+     "where": "Law Article 36 (rate), Article 47 items 4, 5, 7 (exemptions); decree Article 4 (start)",
+     "quote_ar": "تفرض الضريبة على استيراد وتوريد السلع أو الخدمات الخاضعة للضريبة بواقع (٥٪) خمسة بالمائة من القيمة الخاضعة للضريبة .",
+     "check": [
+      "إعادة بيع العقارات السكنية",
+      "الأراضي غير المطورة",
+      "تأجير العقارات للأغراض السكنية"
+     ]
+    },
+    {
+     "url": "https://www.mjla.gov.om/images/decrees/file/Book200179.pdf",
+     "title": "Royal Decree 56/2025: Personal Income Tax Law",
+     "publisher": "Ministry of Justice and Legal Affairs (official legislation portal)",
+     "language": "ar",
+     "doc_date": "2025-06-22 (issue date); Official Gazette 1602 of 2025-06-30",
+     "where": "decree Article 4 (start date); law Articles 1, 6, 7, 8, 12, 13, 18, 19, 20, 25 items 8 and 9, 44",
+     "quote_ar": "ينشر هذا المرسوم في الجريدة الرسمية، ويعمل به من الأول من يناير ٢٠٢٨م.",
+     "check": [
+      "قانون الضريبة على دخل الأفراد",
+      "٤٢,٠٠٠",
+      "عوائد التصرف في الأصول العقارية"
+     ]
+    },
+    {
+     "url": "https://www.mjla.gov.om/images/laws/file/Book996678.pdf",
+     "title": "Royal Decree 28/2009: Income Tax Law (consolidated text)",
+     "publisher": "Ministry of Justice and Legal Affairs (official legislation portal)",
+     "language": "ar",
+     "doc_date": "2009-05 (decree of 2009; consolidated text notes the 2025 change)",
+     "where": "Article 1 items 22 and 27 bis (who is taxable); Articles 35, 37, 40, 52",
+     "quote_ar": "المنشأة أو المؤسسة أو الشركة العمانية أو المنشأة المستقرة .",
+     "check": [
+      "الخاضع للضريبة",
+      "المنشأة المستقرة"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "medium",
+   "note": "No official statement says there is no annual property tax; none was found on the portal. Sources disagree on the lease fee: the only instrument found says 5% (Muscat, 2016) while the service pages say 3% (Muscat: of the monthly rental value; Dhofar: of the rental value); the instrument that changed it was not found. Whether an individual landlord is an establishment under RD 28/2009 is not stated. No executive regulation of the Personal Income Tax Law was found."
+  },
+  {
+   "id": "om.tax.sale",
+   "country": "oman",
+   "topic": "tax.sale",
+   "status": "current",
+   "headline_en": "None found now; 5% on gains from 2028",
+   "headline_ar": "لا ضريبة حالياً؛ 5% على الأرباح من 2028",
+   "summary_en": "No tax on an individual's sale gain found today. From 1 January 2028 real estate gains count as income taxed at 5% above OMR 42,000 a year.",
+   "summary_ar": "لم يعثر اليوم على ضريبة على ربح الفرد من البيع. اعتبارا من 1 يناير 2028 تدخل عوائد التصرف في العقار في دخل يخضع لضريبة 5% على ما زاد على 42,000 ريال سنويا.",
+   "value": {
+    "today": "no tax on individuals as such found; resale of residential property is exempt from VAT; the registration fee on the transfer is under fee.purchase",
+    "from_2028_01_01": {
+     "rate_pct": 5,
+     "threshold_omr_gross_income_per_year": 42000,
+     "gain": "difference between the value at acquisition and the value at disposal; the value is the one on which registration fees were paid",
+     "covers": "disposal of ownership or usufruct",
+     "deductible": "unavoidable acquisition costs and actual spending on additions or improvements (Art 19)",
+     "not_a_disposal": "inheritance, will, or gift between spouses or first-degree relatives",
+     "exempt": "gain on the primary home if sold 2 years or more after notifying the Tax Authority of the choice; gain on a secondary home once in a lifetime; both only for a home in Oman owned by a tax resident",
+     "non_resident": "taxed on income realised in Oman; a legal person paying the income must withhold the full tax due"
+    }
+   },
+   "conditions": "The 2028 rules apply to natural persons. A tax resident is a person present in Oman more than 183 days in the tax year.",
+   "effective_from": null,
+   "effective_from_basis": "Today: Income Tax Law RD 28/2009 as consolidated on the portal. Future rule: RD 56/2025 decree Art 4 gives 1 January 2028.",
+   "effective_to": null,
+   "law": "Income Tax Law (RD 28/2009); Personal Income Tax Law (RD 56/2025); Value Added Tax Law (RD 121/2020)",
+   "article": "RD 28/2009 Art 1 item 22; RD 56/2025 Arts 6, 7 item 7, 8, 18, 19, 20, 25 items 8-9, 44; RD 121/2020 Art 47 item 5",
+   "sources": [
+    {
+     "url": "https://www.mjla.gov.om/images/decrees/file/Book200179.pdf",
+     "title": "Royal Decree 56/2025: Personal Income Tax Law",
+     "publisher": "Ministry of Justice and Legal Affairs (official legislation portal)",
+     "language": "ar",
+     "doc_date": "2025-06-22 (issue date); Official Gazette 1602 of 2025-06-30",
+     "where": "decree Article 4 (start date); law Articles 1, 6, 7, 8, 12, 13, 18, 19, 20, 25 items 8 and 9, 44",
+     "quote_ar": "ينشر هذا المرسوم في الجريدة الرسمية، ويعمل به من الأول من يناير ٢٠٢٨م.",
+     "check": [
+      "قانون الضريبة على دخل الأفراد",
+      "٤٢,٠٠٠",
+      "عوائد التصرف في الأصول العقارية"
+     ]
+    },
+    {
+     "url": "https://www.mjla.gov.om/images/laws/file/Book996678.pdf",
+     "title": "Royal Decree 28/2009: Income Tax Law (consolidated text)",
+     "publisher": "Ministry of Justice and Legal Affairs (official legislation portal)",
+     "language": "ar",
+     "doc_date": "2009-05 (decree of 2009; consolidated text notes the 2025 change)",
+     "where": "Article 1 items 22 and 27 bis (who is taxable); Articles 35, 37, 40, 52",
+     "quote_ar": "المنشأة أو المؤسسة أو الشركة العمانية أو المنشأة المستقرة .",
+     "check": [
+      "الخاضع للضريبة",
+      "المنشأة المستقرة"
+     ]
+    },
+    {
+     "url": "https://www.mjla.gov.om/images/laws/file/Book535783.pdf",
+     "title": "Royal Decree 121/2020: Value Added Tax Law",
+     "publisher": "Ministry of Justice and Legal Affairs (official legislation portal)",
+     "language": "ar",
+     "doc_date": "2020-10-12 (issue date); portal publication date 2020-10-18",
+     "where": "Law Article 36 (rate), Article 47 items 4, 5, 7 (exemptions); decree Article 4 (start)",
+     "quote_ar": "تفرض الضريبة على استيراد وتوريد السلع أو الخدمات الخاضعة للضريبة بواقع (٥٪) خمسة بالمائة من القيمة الخاضعة للضريبة .",
+     "check": [
+      "إعادة بيع العقارات السكنية",
+      "الأراضي غير المطورة",
+      "تأجير العقارات للأغراض السكنية"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "medium",
+   "note": "That no tax applies today is a reading of who is taxable under RD 28/2009 (establishments, Omani companies, permanent establishments); the law does not say in terms that individuals are outside it. The home exemptions of RD 56/2025 are worded for tax residents, so a non-resident seller would not have them. Details may change with the executive regulation, which was not found."
+  },
+  {
+   "id": "om.residence.property",
+   "country": "oman",
+   "topic": "residence.property",
+   "status": "current",
+   "headline_en": "Owner residence; no minimum value stated",
+   "headline_ar": "إقامة مالك؛ دون حد أدنى محدد للقيمة",
+   "summary_en": "A foreign owner of a real estate unit may get owner residence without a sponsor; units worth OMR 250,000 or 500,000 support investor residence.",
+   "summary_ar": "يجوز منح الأجنبي مالك الوحدة العقارية إقامة مالك دون كفيل، وشراء وحدات بقيمة 250,000 أو 500,000 ريال عماني يسند طلب إقامة المستثمر.",
+   "value": {
+    "owner_residence": {
+     "who": "foreigner who owns a registered real estate unit, or a unit whose registration is not yet complete, on a certificate from the competent authority",
+     "sponsor": "none",
+     "family": "spouse and first-degree relatives",
+     "ends": "when ownership of the unit is transferred",
+     "min_value": "none stated",
+     "term": "not stated in the amendment",
+     "instrument": "ROP Decision 87/2026"
+    },
+    "tourism_complex_owner": {
+     "term_years": 2,
+     "renewal": "automatic, two years at a time, for six years, without application",
+     "family": "first-degree relatives",
+     "visa_fee_omr": 50,
+     "instrument": "RD 12/2006 Art 8; MD 191/2007 Art 25; gov.om service page"
+    },
+    "investor_residence_by_property": {
+     "first_class_card_min_total_value_omr": 500000,
+     "second_class_card_min_value_omr": 250000,
+     "units": "residential units in places licensed for non-Omani ownership, shown by a Real Estate Registry certificate",
+     "visa_terms_years": [
+      10,
+      5
+     ],
+     "visa_fee_omr": {
+      "ten_year": 500,
+      "five_year": 300
+     },
+     "renewal_fee": "same amounts every 3 years",
+     "instrument": "MD 58/2022 Art 1; ROP Decision 234/2021"
+    },
+    "golden_residency": {
+     "min_investment_omr": 200000,
+     "term_years": 10,
+     "renewable": true,
+     "property_track": true,
+     "basis": "ministry statement of 13 September 2025; instrument not found"
+    }
+   },
+   "conditions": "Residence is granted by the Royal Oman Police; investor residence is applied for through the Ministry of Commerce, Industry and Investment Promotion after meeting its investment conditions.",
+   "effective_from": "2026-06-22",
+   "effective_from_basis": "ROP Decision 87/2026: in force the day after publication in Official Gazette 1653 of 21 June 2026; the older parts date from 14 March 2022 (MD 58/2022) and October 2021 (ROP Decision 234/2021).",
+   "effective_to": null,
+   "law": "Executive regulation of the Foreigners Residence Law as amended by Royal Oman Police Decisions 234/2021 and 87/2026; Ministerial Decision 58/2022; Royal Decree 12/2006 and Ministerial Decision 191/2007",
+   "article": "ROP Decision 87/2026 Arts 2, 4, 5; ROP Decision 234/2021 Arts 1, 4, 5; MD 58/2022 Art 1; RD 12/2006 Art 8; MD 191/2007 Art 25",
+   "sources": [
+    {
+     "url": "https://www.mjla.gov.om/images/decisions/file/Book412752.pdf",
+     "title": "Royal Oman Police Decision 87/2026 amending the executive regulation of the Foreigners Residence Law",
+     "publisher": "Ministry of Justice and Legal Affairs (official legislation portal)",
+     "language": "ar",
+     "doc_date": "2026-06-21 (issue date); Official Gazette 1653 of 2026-06-21",
+     "where": "Articles 2, 4 and 5 of the amendments (owner visa, owner residence, end of residence)",
+     "quote_ar": "تمنحها السلطة المختصة دون كفيل للأجنبي الذي يمتلك وحدة عقارية مسجلة أو وحدة عقارية لم يستكمل إجراءات تسجيلها، بناء على شهادة صادرة عن الجهة المختصة، كما تمنح للممثلين القانونيين للشخص الاعتباري مالك الوحدة العقارية.",
+     "check": [
+      "إقامة مالك",
+      "تأشيرة مالك"
+     ]
+    },
+    {
+     "url": "https://www.mjla.gov.om/images/decisions/file/Book113289.pdf",
+     "title": "Ministerial Decision 58/2022: benefits for non-Omani investors in owning certain real estate",
+     "publisher": "Ministry of Justice and Legal Affairs (official legislation portal)",
+     "language": "ar",
+     "doc_date": "2022-03-03 (issue date); Official Gazette 1433",
+     "where": "Articles 1 and 2",
+     "quote_ar": "يحق للمستثمر غير العماني الحاصل على بطاقة إقامة من الفئة الأولى تملك عقار واحد للاستعمال السكني أو التجاري أو الصناعي خارج الأماكن المرخص بتملكها لغير العمانيين شريطة ألا يكون تملك العقار في الأماكن المنصوص عليها في قانون حظر تملك غير العمانيين للأراضي والعقارات في بعض الأماكن المشار إليه.",
+     "check": [
+      "بطاقة إقامة من الفئة الأولى",
+      "٥٠٠,٠٠٠",
+      "٢٥٠,٠٠٠"
+     ]
+    },
+    {
+     "url": "https://www.mjla.gov.om/images/decisions/file/Book803738.pdf",
+     "title": "Royal Oman Police Decision 234/2021 amending the executive regulation of the Foreigners Residence Law",
+     "publisher": "Ministry of Justice and Legal Affairs (official legislation portal)",
+     "language": "ar",
+     "doc_date": "2021-10-21 (issue date); Official Gazette 1413; portal date 2021-10-24",
+     "where": "Articles 1, 3, 4, 5, 7 of the amendments (investor visa; fees table on PDF page 3)",
+     "quote_ar": "تأشيرة مستثمر: تمنح للأجنبي الذي يرغب في استثمار أمواله في البلاد، بناء على شهادة صادرة من الجهة المختصة تفيد ذلك، وتستخدم التأشيرة خلال سنة واحدة من تاريخ إصدارها",
+     "check": [
+      "تأشيرة مستثمر لمدة عشر سنوات",
+      "تأشيرة مستثمر لمدة خمس سنوات"
+     ]
+    },
+    {
+     "url": "https://www.mjla.gov.om/images/laws/file/Book849401.pdf",
+     "title": "Royal Decree 12/2006: system of ownership of real estate in integrated tourism complexes (consolidated text)",
+     "publisher": "Ministry of Justice and Legal Affairs (official legislation portal)",
+     "language": "ar",
+     "doc_date": "2006-02-19 (issue date; consolidated with RD 65/2007 and RD 76/2010)",
+     "where": "Article 1; also Articles 3, 4, 7, 8",
+     "quote_ar": "يسمح للعمانيين وغير العمانيين من الأشخاص الطبيعيين أو الاعتباريين بتملك الأراضي أو الوحدات المبنية ، في المجمعات السياحية المتكاملة المرخص لها من الجهات المختصة بالدولة ، وذلك بغرض السكن أو الاستثمار، وبإحدى طرق التملك المقررة قانونا .",
+     "check": [
+      "المجمعات السياحية المتكاملة",
+      "غير العمانيين"
+     ]
+    },
+    {
+     "url": "https://mht.gov.om/ar/%D8%B9%D9%86/%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1/%D8%A7%D9%84%D8%AA%D8%B4%D8%B1%D9%8A%D8%B9%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%82%D9%88%D8%A7%D9%86%D9%8A%D9%86/",
+     "title": "Ministerial Decision 191/2007: executive regulation of ownership of real estate in integrated tourism complexes (PDF linked from the ministry legislation page; exact file address in urls.tsv)",
+     "publisher": "Ministry of Heritage and Tourism",
+     "language": "ar",
+     "doc_date": "2007-09-19 (issue date); Official Gazette 848 of 2007-10-01",
+     "where": "Articles 24 and 25",
+     "quote_ar": "تكون الإقامة لمن يملك وحدة مبنية ولأقاربه من الدرجة الأولى لمدة سنتين وتجدد تلقائيا لمدة ست سنوات بواقع سنتين لكل مرة دون التقدم بطلب",
+     "check": [
+      "المادة (٢٥)",
+      "تكون الإقامة لمن يملك وحدة مبنية"
+     ]
+    },
+    {
+     "url": "https://gov.om/w/get-residence-visa-for-property-owner",
+     "title": "Unified government portal service page: residence visa for the owner of a residential unit",
+     "publisher": "gov.om (unified government services portal); service of the Royal Oman Police",
+     "language": "ar",
+     "doc_date": "page shows: updated 2025-08-05",
+     "where": "service description and fee section",
+     "quote_ar": "تمكّن هذه الخدمة مالكي الوحدات السكنية المبنية ضمن أحد المجمعات السياحية المتكاملة في سلطنة عُمان الحصول على تأشيرة إقامة صالحة لمدة سنتين.",
+     "check": [
+      "تأشيرة إقامة لمالك وحدة سكنية",
+      "صالحة لمدة سنتين"
+     ]
+    },
+    {
+     "url": "https://gov.om/w/get-investor-visa",
+     "title": "Unified government portal service page: investor visa",
+     "publisher": "gov.om (unified government services portal); service of the Royal Oman Police",
+     "language": "ar",
+     "doc_date": "page shows: updated 2025-08-10",
+     "where": "fee section and service conditions",
+     "quote_ar": "تقديم الطلب عن طريق وزارة التجارة والصناعة وترويج الاستثمار بعد استيفاء شروط الاستثمار.",
+     "check": [
+      "احصل على تأشيرة مستثمر",
+      "رسوم إصدار التأشيرة (10 سنوات)"
+     ]
+    },
+    {
+     "url": "https://www.tejarah.gov.om/ar",
+     "title": "Ministry of Commerce, Industry and Investment Promotion: home page, investor residence platform",
+     "publisher": "Ministry of Commerce, Industry and Investment Promotion",
+     "language": "ar",
+     "doc_date": "not dated (read 2026-12-23)",
+     "where": "block \"منصة إقامة مستثمر\"",
+     "quote_ar": "يتيح البرنامج للمستثمرين امتلاك عقارات خارج المشاريع السياحية المتكاملة وإصدار تأشيرات لأفراد الأسرة.",
+     "check": [
+      "منصة إقامة مستثمر",
+      "5 أو 10 سنوات"
+     ]
+    },
+    {
+     "url": "https://tejarah.gov.om/ar/media/news/m4peoqcsjjn94obkfvjym0mg",
+     "title": "Ministry statement on the Golden Residency programme",
+     "publisher": "Ministry of Commerce, Industry and Investment Promotion",
+     "language": "ar",
+     "doc_date": "2025-09-13 (date on the page)",
+     "where": "body of the statement",
+     "check": [
+      "الإقامة الذهبية",
+      "200 ألف ريال عُماني",
+      "لعشر سنوات"
+     ]
+    },
+    {
+     "url": "https://omanresidence.gov.om/ar-om/",
+     "title": "Golden Residency platform",
+     "publisher": "Ministry of Commerce, Industry and Investment Promotion (omanresidence.gov.om)",
+     "language": "ar",
+     "doc_date": "not dated (read 2026-12-23)",
+     "where": "eligibility list on the home page",
+     "check": [
+      "تملّكت عقارًا في مجمع سياحي متكامل"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "medium",
+   "note": "No instrument says in terms that the first-class card is the 10-year residence and the second-class the 5-year one. Pages disagree: gov.om shows OMR 250 for the 5-year investor visa, ROP Decision 234/2021 says OMR 300; the gov.om owner visa page still describes owners in tourism complexes only. The Golden Residency figures (OMR 200,000, 10 years) come from a ministry statement; no decision was found, and omanresidence.gov.om lists only property in a tourism complex."
+  },
+  {
+   "id": "om.residence.property.was",
+   "country": "oman",
+   "topic": "residence.property",
+   "status": "replaced",
+   "summary_en": "Until 21 June 2026 the residence regulation tied owner residence to a unit in an integrated tourism complex.",
+   "summary_ar": "حتى 21 يونيو 2026 كانت اللائحة تربط إقامة المالك بتملك وحدة عقارية في مجمع سياحي متكامل.",
+   "value": {
+    "owner_residence_tied_to": "a real estate unit in an integrated tourism complex",
+    "ends": "on any legal disposal transferring ownership of the unit; residence of the accompanying family ends with it"
+   },
+   "conditions": "Wording of the last paragraph of Article 26 of the executive regulation as set in 2021.",
+   "effective_from": "2021-10-25",
+   "effective_from_basis": "ROP Decision 234/2021: in force the day after publication; the portal shows 24 October 2021 (Official Gazette 1413).",
+   "effective_to": "2026-06-21",
+   "law": "Executive regulation of the Foreigners Residence Law as amended by Royal Oman Police Decision 234/2021; replaced by Royal Oman Police Decision 87/2026",
+   "article": "ROP Decision 234/2021 Art 3 (last paragraph of Art 26 of the regulation); ROP Decision 87/2026 Art 5",
+   "sources": [
+    {
+     "url": "https://www.mjla.gov.om/images/decisions/file/Book803738.pdf",
+     "title": "Royal Oman Police Decision 234/2021 amending the executive regulation of the Foreigners Residence Law",
+     "publisher": "Ministry of Justice and Legal Affairs (official legislation portal)",
+     "language": "ar",
+     "doc_date": "2021-10-21 (issue date); Official Gazette 1413; portal date 2021-10-24",
+     "where": "Articles 1, 3, 4, 5, 7 of the amendments (investor visa; fees table on PDF page 3)",
+     "quote_ar": "تأشيرة مستثمر: تمنح للأجنبي الذي يرغب في استثمار أمواله في البلاد، بناء على شهادة صادرة من الجهة المختصة تفيد ذلك، وتستخدم التأشيرة خلال سنة واحدة من تاريخ إصدارها",
+     "check": [
+      "تأشيرة مستثمر لمدة عشر سنوات",
+      "تأشيرة مستثمر لمدة خمس سنوات"
+     ]
+    },
+    {
+     "url": "https://www.mjla.gov.om/images/decisions/file/Book412752.pdf",
+     "title": "Royal Oman Police Decision 87/2026 amending the executive regulation of the Foreigners Residence Law",
+     "publisher": "Ministry of Justice and Legal Affairs (official legislation portal)",
+     "language": "ar",
+     "doc_date": "2026-06-21 (issue date); Official Gazette 1653 of 2026-06-21",
+     "where": "Articles 2, 4 and 5 of the amendments (owner visa, owner residence, end of residence)",
+     "quote_ar": "تمنحها السلطة المختصة دون كفيل للأجنبي الذي يمتلك وحدة عقارية مسجلة أو وحدة عقارية لم يستكمل إجراءات تسجيلها، بناء على شهادة صادرة عن الجهة المختصة، كما تمنح للممثلين القانونيين للشخص الاعتباري مالك الوحدة العقارية.",
+     "check": [
+      "إقامة مالك",
+      "تأشيرة مالك"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "medium",
+   "note": "Only the 2021 wording of Article 26 was read; the earlier texts of item 15 of Article 10 and item 6 of Article 19, which Decision 87/2026 also replaced, were not found, so their old scope is inferred from Article 26 and from the gov.om service page."
+  },
+  {
+   "id": "om.mortgage.non_resident",
+   "country": "oman",
+   "topic": "mortgage.non_resident",
+   "status": "current",
+   "headline_en": "No rial loans to non-residents",
+   "headline_ar": "لا إقراض بالريال لغير المقيمين",
+   "summary_en": "Banks may not lend in Omani rials to non-residents; housing loans need a 20% margin; summary page gives 25 years and 60% debt service caps.",
+   "summary_ar": "لا يجوز للمصارف الإقراض بالريال العماني لغير المقيمين، ويشترط هامش 20% في القروض السكنية، وتذكر صفحة الملخص حدي 25 سنة و60% لخدمة الدين.",
+   "value": {
+    "lending_in_omr_to_non_residents": "prohibited for licensed banks",
+    "housing_loan_min_margin_pct": 20,
+    "implied_max_loan_to_value_pct": 80,
+    "max_tenor_years": "10 and 25 for the two personal loan classes (page wording unclear on which is housing)",
+    "debt_service_ratio_cap_pct": "50 and 60 for the two classes",
+    "bank_housing_loans_cap_pct_of_total_credit": 15,
+    "expatriates_or_non_residents_named_in_housing_loan_rules": "not in the texts found",
+    "usufruct_unit": "a non-Omani usufructuary may mortgage the unit to finance that unit (MD 357/2020 Art 7)",
+    "mortgage_registration_fee": "0.5% of the mortgage value, cap OMR 100,000 (see fee.purchase)"
+   },
+   "conditions": "Rules bind licensed banks. Embassies, consulates and persons of diplomatic status in Oman are not treated as non-residents for the rial lending ban.",
+   "effective_from": "2006-02-28",
+   "effective_from_basis": "Date of Circular BM 997 (rial lending ban) as printed; Circular BM 1001 (20% margin) is dated 16 April 2006, and later changes could not be checked.",
+   "effective_to": null,
+   "law": "Central Bank of Oman Circular BM 997 of 28 February 2006 (Master Circular on Lendings to Non-Residents); Circular BM 1001 of 16 April 2006; Central Bank regulatory framework summary page",
+   "article": "BM 997 paragraph 3.2; BM 1001 paragraph 3; regulatory framework page, requirements for banks",
+   "sources": [
+    {
+     "url": "https://cbo.gov.om/ar/Pages/RegulatoryFramework.aspx",
+     "title": "Central Bank of Oman: regulatory framework (summary page)",
+     "publisher": "Central Bank of Oman",
+     "language": "ar",
+     "doc_date": "not dated (read 2026-12-23; the English version cites figures as of 31 December 2016)",
+     "where": "list of prudential requirements for banks",
+     "quote_ar": "يحظر الإقراض لغير المقيمين بالريال العماني.",
+     "check": [
+      "يحظر الإقراض لغير المقيمين",
+      "نسبة خدمة الدين"
+     ]
+    },
+    {
+     "url": "https://cbo.gov.om/Pages/RegulatoryFramework.aspx",
+     "title": "Central Bank of Oman: Regulatory Framework (summary page)",
+     "publisher": "Central Bank of Oman",
+     "language": "en",
+     "doc_date": "not dated (read 2026-12-23; cites figures as of 31 December 2016)",
+     "where": "list of institution-specific requirements for banks",
+     "quote_en": "Debt Service Ratio cannot exceed 50% and 60%.",
+     "check": [
+      "Lending to non-residents in Omani Rials prohibited",
+      "Housing Loans of a bank are restricted to 15%"
+     ]
+    },
+    {
+     "url": "https://cbo.gov.om/sites/assets/Documents/English/Circulars/Booklet/CircularBooklet.pdf",
+     "title": "Central Bank of Oman circulars booklet: Circular BM 997 of 28 February 2006 (PDF pages 654-656) and Circular BM 1001 of 16 April 2006 (PDF pages 667-668)",
+     "publisher": "Central Bank of Oman",
+     "language": "en",
+     "doc_date": "2006-02-28 and 2006-04-16 (circular dates); file last modified 2018-05-30",
+     "where": "BM 997 paragraph 3.2; BM 1001 paragraph 3",
+     "quote_en": "Licensed banks are not allowed to grant loans or advances denominated in Rial Omani to non-resident companies, individuals or other legal entities.",
+     "check": [
+      "CIRCULAR BM 1001",
+      "minimum of 20% margin",
+      "Master Circular on Lendings to Non-Residents"
+     ]
+    },
+    {
+     "url": "https://www.mjla.gov.om/images/decisions/file/Book819377.pdf",
+     "title": "Ministerial Decision 357/2020: rules for selling residential units under usufruct to non-Omanis in multi-storey residential-commercial buildings",
+     "publisher": "Ministry of Justice and Legal Affairs (official legislation portal)",
+     "language": "ar",
+     "doc_date": "2020-10-15 (issue date); Official Gazette 1362",
+     "where": "Annex Article 1 items 1 to 9; Articles 4, 5, 7",
+     "quote_ar": "يجب على بائع الوحدة العقارية بنظام حق الانتفاع سداد رسم بنسبة (٣ ٪) ثلاثة بالمائة من قيمة الوحدة العقارية السكنية عند طلب تسجيل حق الانتفاع في أمانة السجل العقاري .",
+     "check": [
+      "حق الانتفاع لغير العمانيين",
+      "٤٥٠٠٠",
+      "٣٥٠٠٠"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "low",
+   "note": "The circular that set the 25-year tenor and the 60% debt service ratio was not found: the circulars page shows only 2026 and the booklet stops in early 2009. The undated summary page disagrees with itself: Arabic gives 10 and 25 years \"for housing loans and non-housing personal loans respectively\", English \"for non-housing personal loans and non-housing loans respectively\". Whether later circulars or a new Banking Law changed the 2006 rules was not checked."
+  }
+ ]
+}

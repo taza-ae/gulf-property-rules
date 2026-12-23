@@ -1,0 +1,858 @@
+{
+ "country": "saudi_arabia",
+ "records": [
+  {
+   "id": "sa.own.foreigners",
+   "country": "saudi_arabia",
+   "topic": "own.foreigners",
+   "status": "current",
+   "headline_en": "Cabinet-set zones; one home for residents",
+   "headline_ar": "نطاقات محددة؛ ومسكن واحد للمقيم خارجها",
+   "summary_en": "Foreigners may own property in zones set by the Cabinet; a legal resident may also own one home outside them. Makkah and Madinah: Muslim individuals only.",
+   "summary_ar": "يجوز لغير السعودي التملك في نطاقات يحددها مجلس الوزراء، وللمقيم نظامياً مسكن واحد خارجها. في مكة المكرمة والمدينة المنورة يقتصر الحق على الفرد المسلم.",
+   "value": {
+    "allowed": true,
+    "scope": "designated_zones",
+    "who_is_non_saudi": [
+     "natural person without Saudi nationality",
+     "non-Saudi company",
+     "non-Saudi non-profit entity",
+     "other legal person named by Cabinet decision"
+    ],
+    "zones_set_by": "Cabinet decision on a proposal of the REGA board, with approval of the Council of Economic and Development Affairs (Law Art. 2(2)); the same decision sets right types, maximum ownership shares and the maximum usufruct term",
+    "zones_approved": "2026-06-23",
+    "zone_groups_on_portal": [
+     {
+      "group": "Riyadh City",
+      "sub_zones_shown": 9,
+      "sub_zones_listed": 13
+     },
+     {
+      "group": "Jeddah Governorate",
+      "sub_zones_shown": 57,
+      "sub_zones_listed": 65
+     },
+     {
+      "group": "Makkah City",
+      "sub_zones_shown": 12,
+      "sub_zones_listed": 14
+     },
+     {
+      "group": "Al Madinah Al Munawwarah",
+      "sub_zones_shown": 10,
+      "sub_zones_listed": 12
+     },
+     {
+      "group": "Al-Ula Governorate",
+      "sub_zones_shown": 17,
+      "sub_zones_listed": 17
+     },
+     {
+      "group": "Giga Projects",
+      "sub_zones_shown": 5
+     },
+     {
+      "group": "Economic Cities and Special Zones",
+      "sub_zones_shown": 4
+     },
+     {
+      "group": "Kingdom Regions (13 regions)",
+      "sub_zones_shown": 917
+     }
+    ],
+    "terms_in_sampled_zones": {
+     "sampled_sub_zones": 10,
+     "max_ownership_percent": 100,
+     "usufruct_max_years": 99,
+     "uses": "all listed uses (residential, commercial, mixed, industrial, agricultural, land) in 9 of 10; the Madinah sample allows residential and residential/commercial only"
+    },
+    "resident_one_home_outside_zones": {
+     "allowed": true,
+     "who": "non-Saudi natural person legally resident in the Kingdom",
+     "limit": "one property for own residence",
+     "excluded_cities": [
+      "Makkah",
+      "Madinah"
+     ],
+     "family_rule": "spouse and descendants count as dependants and may not own a separate home, unless the marriage ends or the descendant reaches 25 (Regulations Art. 7)"
+    },
+    "makkah_madinah": {
+     "individuals": "Muslim natural persons only (Law Art. 2(4))",
+     "use": "residential only, per the REGA guide; the portal data of two sampled Makkah zones lists all uses"
+    },
+    "non_resident_individual_must_first": [
+     "obtain a Digital ID",
+     "open a bank account in the Kingdom in own name",
+     "obtain a Saudi contact number linked to the Digital ID"
+    ],
+    "ownership_valid_when": "registered in the Real Estate Registry (Law Art. 8(2))",
+    "unaffected_regimes": [
+     "Premium Residency Law",
+     "GCC nationals ownership arrangement",
+     "other laws giving a non-Saudi better rights"
+    ],
+    "penalty_for_breach": "warning or fine up to 5% of the value of the right, at most SAR 10,000,000; forced sale where false information was given (Law Art. 10 to 12)"
+   },
+   "conditions": "Purchase runs through the REGA \"Saudi Properties\" portal linked to the Real Estate Registry; payments by electronic means only. Non-Saudi companies and non-profit entities must register before owning. Each zone carries its own terms on the portal.",
+   "effective_from": "2026-01-22",
+   "effective_from_basis": "REGA announced entry into force on 22 January 2026; the law says 180 days after gazette publication (25 July 2025), and the Regulations and zones were approved on 23 June 2026.",
+   "effective_to": null,
+   "law": "نظام تملك غير السعوديين للعقار (Law of Real Estate Ownership by Non-Saudis), Royal Decree M/14 of 19/1/1447 AH; Executive Regulations approved by Cabinet Decision 43 of 08/01/1448 AH",
+   "article": "Law Art. 1, 2, 5, 8, 15; Regulations Art. 2, 6, 7",
+   "sources": [
+    {
+     "url": "https://www.uqn.gov.sa/details?p=27293",
+     "title": "نظام تملك غير السعوديين للعقار",
+     "publisher": "Umm Al-Qura (official gazette of Saudi Arabia)",
+     "language": "ar",
+     "doc_date": "2025-07-25",
+     "where": "Article 2(1); also Articles 1, 2(2) to 2(4), 5, 8, 15",
+     "quote_ar": "لغير السعودي تملك العقار أو اكتساب الحقوق العينية الأخرى على العقار في المملكة، وذلك في النطاق الجغرافي الذي يحدده مجلس الوزراء بموجب الفقرة (2) من هذه المادة.",
+     "check": [
+      "نظام تملك غير السعوديين للعقار",
+      "25-07-2025",
+      "المادة الخامسة عشرة"
+     ]
+    },
+    {
+     "url": "https://rega.gov.sa/media-center/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA/%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1-%D8%AA%D8%B9%D9%84%D9%86-%D8%A8%D8%AF%D8%A1-%D9%86%D9%81%D8%A7%D8%B0-%D9%86%D8%B8%D8%A7%D9%85-%D8%AA%D9%85%D9%84-%D9%83-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D9%8A%D9%86-%D9%84%D9%84%D8%B9%D9%82%D8%A7%D8%B1-%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1-%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D9%8A%D9%88%D9%85/",
+     "title": "هيئة العقار تعلن بدء نفاذ نظام تملّك غير السعوديين للعقار اعتبارًا من اليوم",
+     "publisher": "Real Estate General Authority (REGA)",
+     "language": "ar",
+     "doc_date": "2026-01-22",
+     "where": "first paragraph of the announcement (published 22 January 2026)",
+     "quote_ar": "أعلنت الهيئة العامة للعقار عن دخول نظام تملّك غير السعوديين للعقار حيز النفاذ، وبدء تطبيق أحكامه ضمن منظومة التشريعات العقارية المنظمة للسوق العقاري في المملكة، وذلك اعتبارًا من اليوم الخميس 3 شعبان 1447هـ الموافق 22 يناير 2026م",
+     "check": [
+      "نشرت في: 22 يناير 2026",
+      "3 شعبان 1447هـ"
+     ]
+    },
+    {
+     "url": "https://www.uqn.gov.sa/decisions-and-regulations/4001281",
+     "title": "اللائحة التنفيذية لنظام تملك غير السعوديين للعقار",
+     "publisher": "Umm Al-Qura (official gazette of Saudi Arabia)",
+     "language": "ar",
+     "doc_date": "2026-07-03",
+     "where": "Article 2 (non-resident individuals); Article 7 (dependants)",
+     "quote_ar": "يجب على غير السعودي ذي الصفة الطبيعية غير المقيم في المملكة قبل تملك العقار أو اكتساب الحقوق العينية الأخرى عليه، أن:",
+     "check": [
+      "اللائحة التنفيذية لنظام تملك غير السعوديين للعقار",
+      "المادة التاسعة",
+      "محافظة جدة"
+     ]
+    },
+    {
+     "url": "https://www.uqn.gov.sa/decisions-and-regulations/4001280",
+     "title": "قرار رقم (43) وتاريخ 08/01/1448هـ: الموافقة على اللائحة التنفيذية لنظام تملك غير السعوديين للعقار",
+     "publisher": "Umm Al-Qura (official gazette of Saudi Arabia)",
+     "language": "ar",
+     "doc_date": "2026-07-03",
+     "where": "operative part of the Cabinet decision (\"يقرر\")",
+     "quote_ar": "الموافقة على اللائحة التنفيذية لنظام تملك غير السعوديين للعقار، الصادر بالمرسوم الملكي رقم (م/14) وتاريخ 19/1/1447هـ، بالصيغة المرافقة.",
+     "check": [
+      "قرار رقم (43)",
+      "(م/14)"
+     ]
+    },
+    {
+     "url": "https://www.uqn.gov.sa/news/council-of-ministers/4001222",
+     "title": "الموافقة على اللائحة التنفيذية لنظام تملك غير السعوديين للعقار (Cabinet session of 8 Muharram 1448 / 23 June 2026)",
+     "publisher": "Umm Al-Qura (official gazette of Saudi Arabia), carrying the state news agency report of the Cabinet session",
+     "language": "ar",
+     "doc_date": "2026-06-23",
+     "where": "list of Cabinet decisions at the end of the session report",
+     "quote_ar": "الموافقة على النطاقات الجغرافية التي يجوز لغير السعوديين التملك فيها.",
+     "check": [
+      "23 يونيو 2026م",
+      "الموافقة على النطاقات الجغرافية"
+     ]
+    },
+    {
+     "url": "https://rega.gov.sa/rega-services/platforms/non-saudi-real-estate-ownership-in-saudi-arabia/",
+     "title": "تملُّك غير السعوديين للعقار (programme page)",
+     "publisher": "Real Estate General Authority (REGA)",
+     "language": "ar",
+     "doc_date": "2026-07-07",
+     "where": "programme description; the page sends the reader to the zones page of the Saudi Properties portal (page last modified 2026/07/07)",
+     "check": [
+      "saudiproperties.rega.gov.sa/zones"
+     ]
+    },
+    {
+     "url": "https://saudipropertiesApi.rega.gov.sa/api/lookups/main-zone-categories/GetCategorizedZones",
+     "title": "Saudi Properties portal: zone categories shown on the zones page (public data behind saudiproperties.rega.gov.sa/zones)",
+     "publisher": "Real Estate General Authority (REGA), Saudi Properties portal",
+     "language": "ar",
+     "where": "JSON: data.gigaProjects.subZones (5), data.citiesAndZones.subZones (4), data.regions (13 regions with subZonesCount)",
+     "check": [
+      "gigaProjects",
+      "subZonesCount",
+      "citiesAndZones"
+     ]
+    },
+    {
+     "url": "https://saudipropertiesApi.rega.gov.sa/api/lookups/General/GetPropertyOwnershipRule?encodedSubZoneCategoryId=3OWA0L4AqGj",
+     "title": "Saudi Properties portal: ownership rule of one Makkah City zone (public data)",
+     "publisher": "Real Estate General Authority (REGA), Saudi Properties portal",
+     "language": "ar",
+     "where": "JSON: data.ownershipPercentage, data.usufructMaxYears, data.otherOwnershipRegulationsAr",
+     "quote_ar": "يقتصر حق التملك واكتساب الحقوق العينية الأخرى على العقار على الشخص ذي الصفة الطبيعية المسلم",
+     "check": [
+      "ownershipPercentage",
+      "usufructMaxYears"
+     ]
+    },
+    {
+     "url": "https://rega.gov.sa/media/knwm1qvp/guide-to-real-estate-ownership-by-non-saudis-en.pdf",
+     "title": "Guide to Real Estate Ownership by Non-Saudis (updated version dated June 23, 2026)",
+     "publisher": "Real Estate General Authority (REGA)",
+     "language": "en",
+     "doc_date": "2026-06-23",
+     "where": "section \"The Holy Cities of Makkah and Madinah\"",
+     "quote_en": "Property ownership in Makkah and Madinah is limited to residential properties and is restricted to Muslim individuals from within and outside the Kingdom, as well as Saudi companies, in accordance with applicable regulations.",
+     "check": [
+      "The Holy Cities of Makkah and Madinah"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "high",
+   "note": "The law, its Regulations and the dates were read in the gazette. The Cabinet decision listing the zones was not found there; zone groups and counts are from the REGA portal's public data on 23 December 2026 and may change, with terms sampled in 10 sub-zones. The REGA guide says Makkah and Madinah are residential only, while portal data for two Makkah zones lists all uses. REGA gives 22 January 2026; 180 days from 25 July 2025 gives 21 January."
+  },
+  {
+   "id": "sa.own.foreigners.was",
+   "country": "saudi_arabia",
+   "topic": "own.foreigners",
+   "status": "replaced",
+   "summary_en": "Until 21 January 2026 the 2000 Law of Real Estate Ownership and Investment by Non-Saudis (Royal Decree M/15 of 17/4/1421) applied.",
+   "summary_ar": "حتى 21 يناير 2026 كان يُعمل بنظام تملك غير السعوديين للعقار واستثماره الصادر بالمرسوم الملكي رقم (م/15) وتاريخ 17/4/1421هـ.",
+   "value": {
+    "instrument": "نظام تملك غير السعوديين للعقار واستثماره",
+    "royal_decree": "M/15 of 17/4/1421 AH",
+    "replaced_by": "Law of Real Estate Ownership by Non-Saudis, Royal Decree M/14 of 19/1/1447 AH (Art. 14)",
+    "old_rules": null
+   },
+   "conditions": "The text of the old law was not read: the Bureau of Experts site that hosts it could not be opened.",
+   "effective_from": "2000",
+   "effective_from_basis": "Year of Royal Decree date 17/4/1421 AH as cited in Article 14 of the new law (converted from the Hijri year); the exact start date was not read.",
+   "effective_to": "2026-01-21",
+   "law": "نظام تملك غير السعوديين للعقار واستثماره, Royal Decree M/15 of 17/4/1421 AH",
+   "article": "whole law; replaced by Art. 14 of the new law",
+   "sources": [
+    {
+     "url": "https://www.uqn.gov.sa/details?p=27293",
+     "title": "نظام تملك غير السعوديين للعقار",
+     "publisher": "Umm Al-Qura (official gazette of Saudi Arabia)",
+     "language": "ar",
+     "doc_date": "2025-07-25",
+     "where": "Article 14",
+     "quote_ar": "يحل هذا النظام محل نظام تملك غير السعوديين للعقار واستثماره، الصادر بالمرسوم الملكي رقم (م/15) وتاريخ 1421/4/17هـ، ويلغي ما يتعارض معه من أحكام.",
+     "check": [
+      "نظام تملك غير السعوديين للعقار",
+      "25-07-2025",
+      "المادة الخامسة عشرة"
+     ]
+    },
+    {
+     "url": "https://rega.gov.sa/media-center/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA/%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1-%D8%AA%D8%B9%D9%84%D9%86-%D8%A8%D8%AF%D8%A1-%D9%86%D9%81%D8%A7%D8%B0-%D9%86%D8%B8%D8%A7%D9%85-%D8%AA%D9%85%D9%84-%D9%83-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D9%8A%D9%86-%D9%84%D9%84%D8%B9%D9%82%D8%A7%D8%B1-%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1-%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D9%8A%D9%88%D9%85/",
+     "title": "هيئة العقار تعلن بدء نفاذ نظام تملّك غير السعوديين للعقار اعتبارًا من اليوم",
+     "publisher": "Real Estate General Authority (REGA)",
+     "language": "ar",
+     "doc_date": "2026-01-22",
+     "where": "first paragraph of the announcement (published 22 January 2026)",
+     "quote_ar": "أعلنت الهيئة العامة للعقار عن دخول نظام تملّك غير السعوديين للعقار حيز النفاذ، وبدء تطبيق أحكامه ضمن منظومة التشريعات العقارية المنظمة للسوق العقاري في المملكة، وذلك اعتبارًا من اليوم الخميس 3 شعبان 1447هـ الموافق 22 يناير 2026م",
+     "check": [
+      "نشرت في: 22 يناير 2026",
+      "3 شعبان 1447هـ"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "medium",
+   "note": "Only the replacement and the identity of the old law are sourced; its rules were not read and are left empty. The end date is the day before the date REGA announced for the new law (22 January 2026)."
+  },
+  {
+   "id": "sa.fee.purchase",
+   "country": "saudi_arabia",
+   "topic": "fee.purchase",
+   "status": "gap",
+   "headline_en": "Fixed fee on the seller; amount not found",
+   "headline_ar": "مقابل ثابت على البائع؛ المبلغ غير متاح",
+   "summary_en": "The Real Estate Registry charges a fixed ownership-transfer fee, which REGA says the seller bears; the amount was not found on an official page.",
+   "summary_ar": "يتقاضى السجل العقاري مقابلاً ثابتاً لنقل الملكية تذكر بوابة الهيئة أن البائع يتحمله، ولم يُعثر على مبلغه في صفحة رسمية.",
+   "value": null,
+   "conditions": "What the official pages do say: the registry transfer fee is a fixed amount in SAR (not a percentage), borne by the seller; the REGA service card gives the cost as \"varies by service type\"; the Real Estate Transaction Tax must be paid before the transfer (see tax.purchase).",
+   "effective_from": null,
+   "effective_from_basis": "No dated instrument setting the fee was found.",
+   "effective_to": null,
+   "law": "نظام التسجيل العيني للعقار (Real Estate Registration Law) and the fee schedule of the Real Estate Registry; the instrument that sets the amount was not found",
+   "article": null,
+   "sources": [
+    {
+     "url": "https://saudiproperties.rega.gov.sa/assets/i18n/ar.json",
+     "title": "Saudi Properties portal: interface texts of the cost calculator (Arabic)",
+     "publisher": "Real Estate General Authority (REGA), Saudi Properties portal",
+     "language": "ar",
+     "where": "JSON key propertyCalculator.costInfo.description; the amount itself is in propertyCalculator.service.terms.item4 as the placeholder {{fee}}",
+     "quote_ar": "تختلف مسؤولية سداد التكاليف وفقًا للأنظمة المعمول بها والاتفاق بين الأطراف، مع تحمّل البائع رسوم نقل الملكية للسجل العقاري.",
+     "quote_en": "Responsibility for paying the costs varies according to the applicable regulations and the agreement between the parties, with the seller bearing the Real Estate Registry ownership transfer fee.",
+     "check": [
+      "رسوم نقل الملكية للسجل العقاري",
+      "بمبلغ ثابت قدره {{fee}} ريال سعودي"
+     ]
+    },
+    {
+     "url": "https://rega.gov.sa/rega-services/eservices/%D9%86%D9%82%D9%84-%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%D8%A9-%D9%84%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D9%84%D8%A9-%D8%B9%D9%8A%D9%86%D9%8A%D8%A7/",
+     "title": "نقل الملكية (service card: ownership transfer of registered property)",
+     "publisher": "Real Estate General Authority (REGA)",
+     "language": "ar",
+     "doc_date": "2026-09-14",
+     "where": "service card, requirements list; the field \"تكلفة الخدمة\" (service cost) reads \"متغير بحسب نوع الخدمة\" (page last modified 2026/09/14)",
+     "quote_ar": "دفع ضريبة التصرفات العقارية إن وجدت واستخراج الرقم المرجعي",
+     "check": [
+      "تكلفة الخدمة",
+      "متغير بحسب نوع الخدمة",
+      "دفع المقابل المالي"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "low",
+   "note": "The registry sites do not answer automated requests; the REGA calculator takes the figure from a service that needs a login; the REGA service card says the cost \"varies by service type\"; gazette searches returned nothing. A search result excerpt of the registry's business site shows 1600 beside the transfer service; it was not read on the official page and is not used. No percentage fee on the buyer was found."
+  },
+  {
+   "id": "sa.tax.purchase",
+   "country": "saudi_arabia",
+   "topic": "tax.purchase",
+   "status": "current",
+   "headline_en": "5% transaction tax, paid by the seller",
+   "headline_ar": "ضريبة تصرفات 5% يسددها البائع",
+   "summary_en": "Real Estate Transaction Tax of 5% of the sale value on every property transfer; by law the seller pays it. Transfers under this tax are exempt from VAT.",
+   "summary_ar": "ضريبة التصرفات العقارية 5% من قيمة التصرف على كل نقل لملكية عقار، والمسؤول عن سدادها نظاماً هو المتصرف (البائع). وما يخضع لها معفى من ضريبة القيمة المضافة.",
+   "value": {
+    "tax": "Real Estate Transaction Tax (RETT)",
+    "rate_percent": 5,
+    "base": "total value of the disposal agreed by the parties, where it is within fair market value on the disposal date; the cost of finance from licensed lenders is left out (Art. 2(2))",
+    "covers": "any real estate disposal, whatever the state, form or use of the property: finished, under construction or off-plan, whole or part, documented or not",
+    "legally_liable": "the disposer (seller)",
+    "buyer_liability": "jointly liable only where ZATCA finds the buyer caused the non-payment (Art. 7(2))",
+    "vat": "supplies subject to RETT are exempt from VAT",
+    "collector": "ZATCA",
+    "documentation": "no transfer may be documented while the tax due is unpaid (Art. 19(2))",
+    "full_exemptions_examples": [
+     "division of an estate",
+     "documented gift to a spouse or to relatives up to the third degree",
+     "documented will",
+     "expropriation"
+    ],
+    "nationality": "no distinction by nationality found in the law text"
+   },
+   "conditions": "Who bears the 5% in the price is a matter of the contract; the law puts the duty to pay on the seller.",
+   "effective_from": "2025-04-10",
+   "effective_from_basis": "ZATCA states the earlier regulation stopped on 10 April 2025 because the law took effect; the law says 180 days after gazette publication, which was on 11 October 2024.",
+   "effective_to": null,
+   "law": "نظام ضريبة التصرفات العقارية (Real Estate Transaction Tax Law), Royal Decree M/84 of 19/03/1446 AH; Implementing Regulations by ZATCA board decision 01-03-25 of 24/09/1446 AH (24 March 2025)",
+   "article": "Law Art. 2, 3, 7, 19, 20; Royal Decree item 6",
+   "sources": [
+    {
+     "url": "https://www.uqn.gov.sa/details?p=26600",
+     "title": "نظام ضريبة التصرفات العقارية",
+     "publisher": "Umm Al-Qura (official gazette of Saudi Arabia)",
+     "language": "ar",
+     "doc_date": "2024-10-11",
+     "where": "Article 2(1); also Articles 2(2), 3, 7, 19(2), 20(2)",
+     "quote_ar": "تفرض الضريبة بنسبة قدرها (5%) خمسة بالمائة على التصرف العقاري؛ أياً كانت حالة العقار المتصرف فيه أو شكله أو استخدامه في وقت التصرف، وسواءٌ أكان التصرف شاملاً للعقار كاملاً أم لجزء منه، مفرزاً أم مشاعاً، وسواءٌ أكان العقار المتصرف فيه منجزاً أم قيد الإنجاز أم على الخارطة أم غير ذلك، وسواءٌ تم التوثيق أم لم يتم.",
+     "check": [
+      "نظام ضريبة التصرفات العقارية",
+      "11-10-2024",
+      "(5%) خمسة بالمائة"
+     ]
+    },
+    {
+     "url": "https://www.uqn.gov.sa/details?p=26599",
+     "title": "مرسوم ملكي رقم (م/84) وتاريخ 19/03/1446هـ بالموافقة على نظام ضريبة التصرفات العقارية",
+     "publisher": "Umm Al-Qura (official gazette of Saudi Arabia)",
+     "language": "ar",
+     "doc_date": "2024-10-11",
+     "where": "item 6 (سادساً) of the Royal Decree",
+     "quote_ar": "سادساً: التأكيد على أن التوريدات العقارية التي تخضع لضريبة التصرفات العقارية معفاة من ضريبة القيمة المضافة.",
+     "check": [
+      "سادساً",
+      "معفاة من ضريبة القيمة المضافة"
+     ]
+    },
+    {
+     "url": "https://zatca.gov.sa/ar/RulesRegulations/Taxes/Pages/RETT.aspx",
+     "title": "اللائحة التنفيذية لضريبة التصرفات العقارية (page of the earlier regulation)",
+     "publisher": "Zakat, Tax and Customs Authority (ZATCA)",
+     "language": "ar",
+     "doc_date": "2026-09-10",
+     "where": "notice at the end of the page body (page last updated 10 September 2026)",
+     "quote_ar": "تم وقف العمل بأحكام هذه اللائحة اعتبارًا من تاريخ 10 أبريل 2025م الموافق 12 شوال 1446هـ، وذلك بسريان نظام ضريبة التصرفات العقارية الصادر بالمرسوم الملكي رقم (م/84) وتاريخ 19/03/1446 هـ، ولائحته التنفيذية الصادرة بقرار مجلس إدارة الهيئة رقم (01-03-25) وتاريخ 24/09/1446هـ الموافق 24/03/2025م",
+     "check": [
+      "(أ/84)",
+      "4 أكتوبر",
+      "10 أبريل 2025م"
+     ]
+    },
+    {
+     "url": "https://zatca.gov.sa/ar/RulesRegulations/Taxes/Pages/New-RETT.aspx",
+     "title": "اللائحة التنفيذية لنظام ضريبة التصرفات العقارية",
+     "publisher": "Zakat, Tax and Customs Authority (ZATCA)",
+     "language": "ar",
+     "doc_date": "2026-08-31",
+     "where": "page body (page last updated 31 August 2026)",
+     "quote_ar": "صدر قرار مجلس إدارة الهيئة رقم (01-03-25) وتاريخ 24/09/1446هـ الموافق 24/03/2025م القاضي بالموافقة على اللائحة التنفيذية لنظام ضريبة التصرفات العقارية",
+     "check": [
+      "(01-03-25)",
+      "24/03/2025م"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "high",
+   "note": "The relief for a citizen's first home (the State bearing the tax up to SAR 1,000,000) is stated on the ZATCA page of the earlier regime, concerns citizens only and was not re-checked under the 2025 law. The text of the Implementing Regulations could not be read reliably, so the values come from the law."
+  },
+  {
+   "id": "sa.tax.purchase.was",
+   "country": "saudi_arabia",
+   "topic": "tax.purchase",
+   "status": "replaced",
+   "summary_en": "From 4 October 2020 to 9 April 2025 the same 5% tax applied under Royal Order A/84 of 14/2/1442 and its regulation; property sales left the 15% VAT.",
+   "summary_ar": "من 4 أكتوبر 2020 إلى 9 أبريل 2025 طُبقت الضريبة نفسها 5% بموجب الأمر الملكي (أ/84) وتاريخ 14/2/1442هـ، وأُعفيت المبيعات العقارية من ضريبة القيمة المضافة.",
+   "value": {
+    "tax": "Real Estate Transaction Tax (RETT)",
+    "rate_percent": 5,
+    "instrument": "Royal Order A/84 of 14/2/1442 AH and the RETT Implementing Regulation issued under it",
+    "vat": "real estate sales exempted from the 15% VAT from the same date",
+    "citizen_first_home": "State support for the tax on a citizen's first home raised from SAR 850,000 to SAR 1,000,000",
+    "replaced_by": "RETT Law, Royal Decree M/84 of 19/03/1446 AH"
+   },
+   "conditions": "The rate did not change in 2025; the legal basis moved from a Royal Order and regulation to a law.",
+   "effective_from": "2020-10-04",
+   "effective_from_basis": "Start of application stated on the ZATCA page: Sunday 4 October 2020.",
+   "effective_to": "2025-04-09",
+   "law": "Royal Order A/84 of 14/2/1442 AH; اللائحة التنفيذية لضريبة التصرفات العقارية (earlier regulation)",
+   "article": null,
+   "sources": [
+    {
+     "url": "https://zatca.gov.sa/ar/RulesRegulations/Taxes/Pages/RETT.aspx",
+     "title": "اللائحة التنفيذية لضريبة التصرفات العقارية (page of the earlier regulation)",
+     "publisher": "Zakat, Tax and Customs Authority (ZATCA)",
+     "language": "ar",
+     "doc_date": "2026-09-10",
+     "where": "page body, paragraph on the start of the tax",
+     "quote_ar": "تم البدء منذ يوم الأحد الموافق 4 أكتوبر من عام 2020م بالعمل بموجب القرار الذي كذلك سيعفي المبيعات العقارية من ضريبة القيمة المضافة بنسبة 15%, وسيتم رفع دعم الدولة عن ضريبة المسكن الأول للمواطن من 850 ألف ريال، حتى مليون ريال.",
+     "check": [
+      "(أ/84)",
+      "4 أكتوبر",
+      "10 أبريل 2025م"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "medium",
+   "note": "Read on the ZATCA page only; the Royal Order and the old regulation text were not read. The end date is the day before the date ZATCA gives for the stop of the old regulation (10 April 2025)."
+  },
+  {
+   "id": "sa.tax.holding",
+   "country": "saudi_arabia",
+   "topic": "tax.holding",
+   "status": "current",
+   "headline_en": "No yearly tax on an occupied home found",
+   "headline_ar": "لم يُعثر على ضريبة سنوية للمسكن المشغول",
+   "summary_en": "No general yearly tax on an occupied home was found. Yearly fees exist for vacant buildings (up to 5% of building value) and idle urban land (2.5% to 10%).",
+   "summary_ar": "لم نجد ضريبة سنوية عامة على المسكن المشغول. توجد رسوم سنوية على العقارات الشاغرة (حتى 5% من قيمة المبنى) وعلى الأراضي البيضاء (من 2.5% إلى 10%).",
+   "value": {
+    "general_annual_property_tax": null,
+    "vacant_property_fee": {
+     "rate": "a share of the fair rent, capped at 5% of the building value per year",
+     "vacant_means": "not used for six months, continuous or separate, within the reference year",
+     "applies_where": "only inside geographic scopes announced for a city by decision of the Minister of Municipalities and Housing; the decision also sets the uses and the minimum number of vacant properties per owner",
+     "announced_scopes_found": null,
+     "payer": "the building owner",
+     "regulations_published": "2026-05-15"
+    },
+    "white_land_fee": {
+     "rates_percent_of_land_value_per_year": {
+      "tier_1": 10,
+      "tier_2": 7.5,
+      "tier_3": 5,
+      "tier_4": 2.5,
+      "tier_5": 0
+     },
+     "minimum_area_sqm": 5000,
+     "minimum_area_rule": "the plot, or all white land of one owner inside the city scope, is at least 5,000 square metres",
+     "applies_where": "undeveloped land inside announced scopes of a city",
+     "regulations_published": "2025-08-22",
+     "transfer_block": "no transfer of land under the law is documented until the fees due are paid (Cabinet Decision 263, published 2026-09-04)"
+    },
+    "rent_paid_to_non_resident_owner": {
+     "withholding_tax_percent": 5,
+     "when": "rent for immovable property in the Kingdom paid by a resident of the Kingdom to a non-resident"
+    }
+   },
+   "conditions": "The vacant-property and white-land fees fall on any owner inside an announced scope, Saudi or not. An ordinary occupied flat or villa is outside both.",
+   "effective_from": null,
+   "effective_from_basis": "Several instruments: White Land Fee Regulations published 22 August 2025; Vacant Properties Fee Regulations in force from gazette publication on 15 May 2026; the law behind both amended by Royal Decree M/244 of 7/11/1446 AH.",
+   "effective_to": null,
+   "law": "نظام رسوم الأراضي البيضاء والعقارات الشاغرة (White Land and Vacant Properties Fees Law), Royal Decree M/4 of 12/2/1437 AH as amended by Royal Decree M/244 of 7/11/1446 AH; اللائحة التنفيذية لرسوم العقارات الشاغرة (Minister decision 4700822503/1 of 26/11/1447 AH); اللائحة التنفيذية لرسوم الأراضي البيضاء (Minister decision 4700121073/1 of 19/2/1447 AH); Income Tax Law and its Implementing Regulations (withholding)",
+   "article": "Vacant Properties Regs Art. 6, 7; White Land Regs Art. 6(2), 7(4); Income Tax Implementing Regs Art. 63",
+   "sources": [
+    {
+     "url": "https://www.uqn.gov.sa/decisions-and-regulations/4000950",
+     "title": "اللائحة التنفيذية لرسوم العقارات الشاغرة",
+     "publisher": "Umm Al-Qura (official gazette of Saudi Arabia)",
+     "language": "ar",
+     "doc_date": "2026-05-15",
+     "where": "Article 6(1)(a); vacancy test in Article 7",
+     "quote_ar": "أ- الرسم السنوي على العقارات الشاغرة بنسبة من أجرة المثل، وبما لا يزيد على 5٪ من قيمة المبنى.",
+     "check": [
+      "اللائحة التنفيذية لرسوم العقارات الشاغرة",
+      "15-05-2026",
+      "(ستة) أشهر"
+     ]
+    },
+    {
+     "url": "https://www.uqn.gov.sa/decisions-and-regulations/4000949",
+     "title": "قرار وزير البلديات والإسكان رقم (4700822503/1) وتاريخ 1447/11/26هـ (adoption of the Vacant Properties Fee Regulations)",
+     "publisher": "Umm Al-Qura (official gazette of Saudi Arabia)",
+     "language": "ar",
+     "doc_date": "2026-05-15",
+     "where": "item 1 (أولاً) of the decision",
+     "quote_ar": "أولاً: اعتماد اللائحة التنفيذية لرسوم العقارات الشاغرة بالصيغة المرافقة لهذا القرار.",
+     "check": [
+      "(م/244)",
+      "4700822503"
+     ]
+    },
+    {
+     "url": "https://www.uqn.gov.sa/details?p=27369",
+     "title": "اللائحة التنفيذية لرسوم الأراضي البيضاء",
+     "publisher": "Umm Al-Qura (official gazette of Saudi Arabia)",
+     "language": "ar",
+     "doc_date": "2025-08-22",
+     "where": "Article 6(2) (five tiers); minimum area in Article 7(4)",
+     "quote_ar": "- الشريحة الأولى (ذات الأولوية القصوى): يُفرض رسم سنوي بنسبة (10٪) من القيمة.",
+     "check": [
+      "22-08-2025",
+      "الشريحة الرابعة",
+      "خمسة آلاف متر مربع"
+     ]
+    },
+    {
+     "url": "https://www.uqn.gov.sa/decisions-and-regulations/4001765",
+     "title": "قرار رقم (263) وتاريخ 1448/03/12هـ (no transfer of land under the White Land law is documented before the fees are paid)",
+     "publisher": "Umm Al-Qura (official gazette of Saudi Arabia)",
+     "language": "ar",
+     "doc_date": "2026-09-04",
+     "where": "item 1 (أولًا) of the Cabinet decision",
+     "quote_ar": "أولًا: لا يوثق أي تصرف عقاري ناقل لملكية الأرض الخاضعة لأحكام نظام رسوم الأراضي البيضاء والعقارات الشاغرة، الصادر بالمرسوم الملكي رقم (م/4) وتاريخ 1437/2/12هـ، إلا بعد التحقق من سداد الرسوم المستحقة عليها.",
+     "check": [
+      "قرار رقم (263)",
+      "04-09-2026"
+     ]
+    },
+    {
+     "url": "https://zatca.gov.sa/ar/HelpCenter/guidelines/Documents/General-Guideline-for-Withholding-Tax-In-accordance-with-the-provisions-of-the-Income-Tax-Law-and-its-Implementing-Regulations.pdf",
+     "title": "الدليل الإرشادي العام لاستقطاع الضريبة (second edition, May 2026)",
+     "publisher": "Zakat, Tax and Customs Authority (ZATCA)",
+     "language": "ar",
+     "where": "page 23 (scope of withholding); rate table on page 32 lists \"الإيجار\" at 5%",
+     "quote_ar": "ومع ذلك، فالدخل المتحقق من إيجار الممتلكات غير المنقولة الموجودة في المملكة، والذي يدفعه مقيم في المملكة إلى غير مقيم، يقع ضمن نطاق استقطاع الضريبة.",
+     "check": [
+      "أسعار استقطاع الضريبة",
+      "الإصدار الثاني | مايو 2026م"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "medium",
+   "note": "No official statement says there is no general annual property tax; none was found. No Minister decision announcing a city scope for the vacant-property fee was found in the gazette, so whether it is billed anywhere yet is open. The amended fees law (M/244) was not found in the gazette and is cited from the two regulations. Municipal charges, owners' association dues and zakat are not covered. The 5% withholding rate is from ZATCA guidance."
+  },
+  {
+   "id": "sa.tax.sale",
+   "country": "saudi_arabia",
+   "topic": "tax.sale",
+   "status": "current",
+   "headline_en": "5% tax; non-Saudi seller 2% in 4 cities",
+   "headline_ar": "ضريبة 5%؛ و2% على غير السعودي في 4 مدن",
+   "summary_en": "Seller pays 5% transaction tax. A non-Saudi seller also pays REGA a 2% fee on property in Riyadh, Jeddah, Makkah or Madinah (0% elsewhere; cap in law 5%).",
+   "summary_ar": "يسدد البائع ضريبة التصرفات العقارية 5%. ويدفع البائع غير السعودي رسماً 2% عن عقار في الرياض أو جدة أو مكة المكرمة أو المدينة المنورة (صفر في غيرها).",
+   "value": {
+    "rett": {
+     "rate_percent": 5,
+     "payer_by_law": "the disposer (seller)",
+     "see": "tax.purchase"
+    },
+    "non_saudi_disposal_fee": {
+     "rate_percent": 2,
+     "base": "value of the disposal of the in-rem right by the non-Saudi",
+     "areas": [
+      "Riyadh City",
+      "Makkah City",
+      "Madinah City",
+      "Jeddah Governorate"
+     ],
+     "right_types": "all in-rem rights",
+     "uses": "all uses",
+     "statutory_cap_percent": 5,
+     "collector": "REGA",
+     "zero_rate_cases": [
+      "property anywhere else in the Kingdom",
+      "division of an estate",
+      "final court judgment or order",
+      "expropriation for public benefit",
+      "gift to a waqf or a public legal person",
+      "return to the previous non-Saudi owner within 180 days",
+      "division of common property",
+      "diplomatic missions, on reciprocity",
+      "transfer by an individual to a Saudi company or fund he wholly owns",
+      "sale of units built by the non-Saudi on land he owned, within the licence period and up to one year after it"
+     ],
+     "in_addition_to": "any other fee or tax (Law Art. 9)"
+    },
+    "capital_gains": {
+     "withholding": "none: capital gains are not subject to withholding tax",
+     "income_tax": "ZATCA guidance says such gains are declared within income subject to income tax, and that a gain from disposing of immovable property in the Kingdom is Saudi-source income",
+     "private_individual_seller": null
+    }
+   },
+   "conditions": "The 2% fee looks at the seller: it is charged when the person disposing is non-Saudi. A buyer meets it only later, on resale.",
+   "effective_from": "2026-07-03",
+   "effective_from_basis": "Gazette publication date of the Executive Regulations whose Article 9 sets the 2% fee; Art. 13 of the law says they apply from the date the law takes effect (22 January 2026), and the 5% tax dates from 10 April 2025 under the law.",
+   "effective_to": null,
+   "law": "نظام تملك غير السعوديين للعقار, Royal Decree M/14 of 19/1/1447 AH, Art. 9; its Executive Regulations (Cabinet Decision 43 of 08/01/1448 AH), Art. 9 and 10; نظام ضريبة التصرفات العقارية, Royal Decree M/84 of 19/03/1446 AH, Art. 7",
+   "article": "Ownership Law Art. 9; Regulations Art. 9, 10; RETT Law Art. 2, 7",
+   "sources": [
+    {
+     "url": "https://www.uqn.gov.sa/decisions-and-regulations/4001281",
+     "title": "اللائحة التنفيذية لنظام تملك غير السعوديين للعقار",
+     "publisher": "Umm Al-Qura (official gazette of Saudi Arabia)",
+     "language": "ar",
+     "doc_date": "2026-07-03",
+     "where": "Article 9 (fee table: four areas, all right types, all uses, 2%); zero-rate cases in Article 10",
+     "quote_ar": "يكون مقدار الرسم -المشار إليه في المادة (التاسعة) من النظام- الذي تستوفيه الهيئة على قيمة تصرف غير السعودي بالحقوق العينية على العقار في المملكة؛ وفقًا للآتي:",
+     "check": [
+      "اللائحة التنفيذية لنظام تملك غير السعوديين للعقار",
+      "المادة التاسعة",
+      "محافظة جدة"
+     ]
+    },
+    {
+     "url": "https://www.uqn.gov.sa/details?p=27293",
+     "title": "نظام تملك غير السعوديين للعقار",
+     "publisher": "Umm Al-Qura (official gazette of Saudi Arabia)",
+     "language": "ar",
+     "doc_date": "2025-07-25",
+     "where": "Article 9",
+     "quote_ar": "دون إخلال بأي رسوم أو ضرائب مقررة نظاماً، يُفرض رسم تستوفيه الهيئة على قيمة تصرف غير السعودي بالحقوق العينية على العقار في المملكة لا يزيد قدره على (5%) من تلك القيمة.",
+     "check": [
+      "نظام تملك غير السعوديين للعقار",
+      "25-07-2025",
+      "المادة الخامسة عشرة"
+     ]
+    },
+    {
+     "url": "https://saudiproperties.rega.gov.sa/assets/i18n/ar.json",
+     "title": "Saudi Properties portal: interface texts (Arabic)",
+     "publisher": "Real Estate General Authority (REGA), Saudi Properties portal",
+     "language": "ar",
+     "where": "JSON key taxFeeService.selectProperty.outOfScope",
+     "quote_ar": "العقار لا يقع في مدينة خاضعة لرسوم تصرف غير السعودي على العقار بنسبة 2%.",
+     "quote_en": "Property is not located in a city subject to the 2% real estate disposition fee.",
+     "check": [
+      "taxFeeService",
+      "رسوم تصرف غير السعودي على العقار (2%)"
+     ]
+    },
+    {
+     "url": "https://www.uqn.gov.sa/details?p=26600",
+     "title": "نظام ضريبة التصرفات العقارية",
+     "publisher": "Umm Al-Qura (official gazette of Saudi Arabia)",
+     "language": "ar",
+     "doc_date": "2024-10-11",
+     "where": "Article 7(1)",
+     "quote_ar": "يكون المتصرِّف مسؤولاً عن الضريبة المستحقة وعليه سدادها للهيئة؛ وفقاً للإجراءات وفي المواعيد التي تحددها اللائحة، وذلك دون إخلال بحكم المادة (الخامسة) من النظام.",
+     "check": [
+      "نظام ضريبة التصرفات العقارية",
+      "11-10-2024",
+      "(5%) خمسة بالمائة"
+     ]
+    },
+    {
+     "url": "https://zatca.gov.sa/ar/HelpCenter/guidelines/Documents/General-Guideline-for-Withholding-Tax-In-accordance-with-the-provisions-of-the-Income-Tax-Law-and-its-Implementing-Regulations.pdf",
+     "title": "الدليل الإرشادي العام لاستقطاع الضريبة (second edition, May 2026)",
+     "publisher": "Zakat, Tax and Customs Authority (ZATCA)",
+     "language": "ar",
+     "where": "page 23, part on income from immovable property",
+     "quote_ar": "لا تخضع الأرباح الرأسمالية لاستقطاع الضريبة ، حيث يتم الإقرار عنها ضمن الدخل الخاضع لضريبة الدخل.",
+     "check": [
+      "الأرباح الرأسمالية",
+      "الإصدار الثاني | مايو 2026م"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "medium",
+   "note": "The 5% tax and the 2% REGA fee are from the law and the gazette. On capital gains the only official text found is a ZATCA withholding guideline written for businesses; nothing official says how, or whether, a non-resident individual declares the gain on a home, nor that individuals pay no income tax on it. Whether the 2% fee applies to disposals between 22 January and 3 July 2026 was not checked."
+  },
+  {
+   "id": "sa.residence.property",
+   "country": "saudi_arabia",
+   "topic": "residence.property",
+   "status": "current",
+   "headline_en": "While held, from SAR 4,000,000",
+   "headline_ar": "ما دامت الملكية، من 4,000,000 ريال",
+   "summary_en": "Premium Residency \"Real Estate Owner\": residential property worth at least SAR 4,000,000, not mortgaged; residency lasts while the property is held.",
+   "summary_ar": "إقامة مميزة لمالك عقار: عقار سكني لا تقل قيمته عن 4,000,000 ريال وغير مرهون، وتستمر الإقامة ما دامت الملكية أو الانتفاع قائماً.",
+   "value": {
+    "programme": "Premium Residency, product \"Real Estate Owner Residency\"",
+    "minimum_property_value_sar": 4000000,
+    "category_1_existing_property": {
+     "right": "ownership or usufruct",
+     "conditions": [
+      "residential",
+      "existing property, not a land plot",
+      "not mortgaged and must not be mortgaged later"
+     ],
+     "duration": "linked to continued ownership or usufruct of the unit"
+    },
+    "category_2_off_plan": {
+     "conditions": [
+      "one residential unit bought off-plan",
+      "paid at least SAR 1,000,000 or 10% of the value, whichever is higher",
+      "developer approved by REGA",
+      "not bought with mortgage finance and not mortgaged later"
+     ],
+     "duration": "linked to keeping the purchase contract and transferring ownership within at most five years from purchase"
+    },
+    "one_time_fee_sar": 4000,
+    "family": "parents, spouses and children under 25 may be included, per the product page"
+   },
+   "conditions": "The product page ends its requirements with \"All conditions are subject to change\". Residency type is fixed-term in substance: it ends when the holding ends.",
+   "effective_from": null,
+   "effective_from_basis": "The product page carries no date; the decision of the Council of Economic and Development Affairs that issued the product was not found.",
+   "effective_to": null,
+   "law": "نظام الإقامة المميزة (Premium Residency Law), Royal Decree M/106 of 10/9/1440 AH, as amended (amendment published 10 January 2024): products and their fees are proposed by the Center's board and issued by decision of the Council of Economic and Development Affairs",
+   "article": "Premium Residency Law Art. 3 (as amended)",
+   "sources": [
+    {
+     "url": "https://pr.gov.sa/pr?id=pr_product_details_real_estate_owner",
+     "title": "Real Estate Owner Residency (product page)",
+     "publisher": "Premium Residency Center",
+     "language": "en",
+     "where": "section \"Requirements\", Category 1, item 1 (English interface; the page is built by scripts and the Arabic interface was not read)",
+     "quote_en": "Ownership or usufruct of real estate in Saudi Arabia with a value of not less than SAR 4,000,000.",
+     "check": [
+      "Real Estate Owner Residency",
+      "4,000 SAR",
+      "All conditions are subject to change"
+     ]
+    },
+    {
+     "url": "https://www.uqn.gov.sa/details?p=24355",
+     "title": "تعديل نظام الإقامة المميزة",
+     "publisher": "Umm Al-Qura (official gazette of Saudi Arabia)",
+     "language": "ar",
+     "doc_date": "2024-01-10",
+     "where": "item 4 (رابعاً): new text of Article 3(2) of the Premium Residency Law",
+     "quote_ar": "2- يكون لأنواع الإقامة المميزة المشار إليها في الفقرة (1) من هذه المادة منتجات، يقترحها المجلس، بما في ذلك المقابل المالي الذي يرى استحصاله عنها؛ وتصدر بقرار من مجلس الشؤون الاقتصادية والتنمية.",
+     "check": [
+      "(م/106)",
+      "10-01-2024"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "medium",
+   "note": "The values come from the Premium Residency Center product page, which is built by scripts; it was read in a browser rendering in English, and the Arabic page was not read. The family line is from the benefits list of the same page. The instrument that sets the SAR 4,000,000 threshold was not found, so the page is the only source."
+  },
+  {
+   "id": "sa.mortgage.non_resident",
+   "country": "saudi_arabia",
+   "topic": "mortgage.non_resident",
+   "status": "current",
+   "headline_en": "70% banks, 85% finance companies",
+   "headline_ar": "70% للبنوك و85% لشركات التمويل",
+   "summary_en": "SAMA rules do not name non-residents. Caps for any borrower: banks lend up to 70% of the home value, finance companies 85%; 90% only for a citizen's first home.",
+   "summary_ar": "لا تذكر قواعد البنك المركزي غير المقيمين. الحد لأي مستفيد: 70% من قيمة المسكن لدى البنوك و85% لدى شركات التمويل العقاري، ونسبة 90% للمسكن الأول للمواطن فقط.",
+   "value": {
+    "non_residents_named_in_rules": false,
+    "max_ltv_percent": {
+     "banks": 70,
+     "real_estate_finance_companies": 85,
+     "citizens_first_home": 90
+    },
+    "debt_burden_limits": {
+     "monthly_income_up_to_sar_15000": {
+      "salary_deduction_max_percent": 33.33,
+      "salary_deduction_retirees_max_percent": 25,
+      "non_mortgage_obligations_max_percent": 45,
+      "total_obligations_max_percent": 55,
+      "total_for_state_housing_beneficiaries_max_percent": 65
+     },
+     "monthly_income_above_15000_below_25000": {
+      "salary_deduction_max_percent": 33.33,
+      "total_obligations_max_percent": 65
+     },
+     "monthly_income_25000_and_above": "set by the lender's credit policy; salary deduction limit of 33.33% still applies"
+    },
+    "max_term_years": null,
+    "lending_to_non_residents": null
+   },
+   "conditions": "A property used for the Real Estate Owner Residency must not be mortgaged (see residence.property). Whether a lender finances a non-resident foreigner at all is left to its own policy; no official rule on it was found.",
+   "effective_from": "2018-01-14",
+   "effective_from_basis": "Issue date of SAMA circular 391000048362 (27/4/1439 AH), the latest change to the loan-to-value caps shown in the Rulebook; the 70% base rule dates from 20 February 2013.",
+   "effective_to": null,
+   "law": "اللائحة التنفيذية لنظام التمويل العقاري (Implementing Regulation of the Real Estate Finance Law), Art. 11, with SAMA circulars 371000064087 of 6/6/1437 AH and 391000048362 of 27/4/1439 AH; مبادئ التمويل المسؤول للأفراد (Responsible Lending Principles for Individual Customers), chapter 4",
+   "article": "Implementing Regulation Art. 11; Responsible Lending Principles paras. 15 to 18",
+   "sources": [
+    {
+     "url": "https://rulebook.sama.gov.sa/ar/%D8%A7%D9%84%D9%85%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%AD%D8%A7%D8%AF%D9%8A%D8%A9-%D8%B9%D8%B4%D8%B1%D8%A9-21",
+     "title": "اللائحة التنفيذية لنظام التمويل العقاري، المادة الحادية عشرة",
+     "publisher": "Saudi Central Bank (SAMA), Rulebook",
+     "language": "ar",
+     "doc_date": "2013-02-20",
+     "where": "Article 11 and its two footnotes (status shown: نافذ)",
+     "quote_ar": "لا يجوز للممول العقاري منح ائتمان بأي صيغة من صيغ التمويل بما يزيد عن (70%) من قيمة المسكن محل عقد التمويل العقاري.",
+     "check": [
+      "371000064087",
+      "391000048362",
+      "ولكافة المستفيدين"
+     ]
+    },
+    {
+     "url": "https://rulebook.sama.gov.sa/ar/%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%AD%D8%AF-%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D9%89-%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A-%D9%84%D9%84%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%8A%D9%86-%D9%84%D8%AA%D9%85%D9%84%D9%83-%D8%A7%D9%84%D9%85%D8%B3%D9%83%D9%86-%D8%A7%D9%84%D8%A3%D9%88%D9%84",
+     "title": "زيادة الحد الأقصى للتمويل العقاري للمواطنين لتملك المسكن الأول (circular 391000048362)",
+     "publisher": "Saudi Central Bank (SAMA), Rulebook",
+     "language": "ar",
+     "doc_date": "2018-01-14",
+     "where": "body of the circular (status shown: نافذ)",
+     "quote_ar": "أود الإفادة أن البنك المركزي قرر زيادة الحد الأقصى لنسبة مبلغ التمويل إلى قيمة المسكن الواردة في المادة الحادية عشرة من اللائحة التنفيذية لنظام التمويل العقاري والمعدلة بالتعاميم المشار إليها أعلاه من (85%) إلى (90%) من قيمة المسكن الأول للمواطنين فقط، مع استمرار البنوك والمصارف بمنح التمويل العقاري عند (70%) وشركات التمويل العقاري عند (85%) من قيمة المسكن الثاني فأكثر ولكافة المستفيدين.",
+     "check": [
+      "391000048362",
+      "للمواطنين فقط"
+     ]
+    },
+    {
+     "url": "https://rulebook.sama.gov.sa/ar/%D8%A7%D9%84%D9%81%D8%B5%D9%84-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%AF%D8%A6-%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9-%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D8%B3%D8%A4%D9%88%D9%84",
+     "title": "مبادئ التمويل المسؤول للأفراد، الفصل الرابع: المبادئ الكمية للتمويل المسؤول",
+     "publisher": "Saudi Central Bank (SAMA), Rulebook",
+     "language": "ar",
+     "doc_date": "2018-05-17",
+     "where": "paragraph 15(c); paragraphs 15 to 18 hold the other limits (status shown: معدَّل)",
+     "quote_ar": "ج) ألا تتجاوز الالتزامات الائتمانية الشهرية المترتبة على التمويل ما نسبته (55%) من إجمالي الدخل الشهري للعميل، إلا أنه فيما يخص العملاء المستفيدين من وزارة الإسكان أو صندوق التنمية العقارية وذلك لمنتجات التمويل العقاري فيجب ألا تتجاوز الالتزامات الائتمانية الشهرية المترتبة على التمويل ما نسبته (65%) من إجمالي الدخل الشهري للعميل.",
+     "check": [
+      "(15,000)",
+      "(33.33%)",
+      "(25,000)"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "medium",
+   "note": "The three SAMA texts read do not mention non-residents or foreigners; the caps are written for \"the real estate financier\" and \"all beneficiaries\", so for a non-resident they are ceilings and availability is not confirmed. The Responsible Lending text is marked amended (circular 406940000001). Its five-year maximum term does not apply to real estate finance; no maximum mortgage term was found. The Arabic Rulebook was read; the English was not compared."
+  }
+ ]
+}

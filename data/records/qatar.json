@@ -1,0 +1,1271 @@
+{
+ "country": "qatar",
+ "records": [
+  {
+   "id": "qa.own.foreigners",
+   "country": "qatar",
+   "topic": "own.foreigners",
+   "status": "current",
+   "headline_en": "Freehold in 10 listed areas",
+   "headline_ar": "تملك حر في 10 مناطق محددة",
+   "summary_en": "Non-Qataris may own freehold in 10 listed areas and hold 99-year renewable usufruct in 16 others; flats in residential complexes anywhere.",
+   "summary_ar": "يجوز لغير القطريين التملك الحر في 10 مناطق محددة والانتفاع لمدة 99 سنة قابلة للتجديد في 16 منطقة أخرى، وتملك وحدات في المجمعات السكنية.",
+   "value": {
+    "citizens": "ownership of real estate is reserved to Qataris, without prejudice to the laws on non-Qatari ownership (Law 5/2024 Art. 2)",
+    "non_qataris": {
+     "residents_vs_non_residents": "the instruments speak of \"non-Qataris\" only; they do not split residents from non-residents",
+     "freehold": {
+      "areas_count": 10,
+      "areas": [
+       {
+        "n": 1,
+        "name_ar": "الخليج الغربي (لقطيفية)",
+        "name_en": "West Bay (Legtaifiya)",
+        "zone": 66
+       },
+       {
+        "n": 2,
+        "name_ar": "اللؤلؤة",
+        "name_en": "The Pearl",
+        "zone": 66
+       },
+       {
+        "n": 3,
+        "name_ar": "منتجع الخور",
+        "name_en": "Al Khor Resort",
+        "zone": 74
+       },
+       {
+        "n": 4,
+        "name_ar": "الدفنة (المنطقة الإدارية)",
+        "name_en": "Al Dafna (administrative area)",
+        "zone": 60
+       },
+       {
+        "n": 5,
+        "name_ar": "الدفنة (المنطقة الإدارية)",
+        "name_en": "Al Dafna (administrative area)",
+        "zone": 61
+       },
+       {
+        "n": 6,
+        "name_ar": "عنيزة (المنطقة الإدارية)",
+        "name_en": "Onaiza (administrative area)",
+        "zone": 63
+       },
+       {
+        "n": 7,
+        "name_ar": "لوسيل",
+        "name_en": "Lusail",
+        "zone": 69
+       },
+       {
+        "n": 8,
+        "name_ar": "الخرايج",
+        "name_en": "Al Kharaij",
+        "zone": 69
+       },
+       {
+        "n": 9,
+        "name_ar": "جبل ثعيلب",
+        "name_en": "Jabal Thuaileb",
+        "zone": 69
+       },
+       {
+        "n": 10,
+        "name_ar": "مشروع منتجع وشاطئ سميسمة",
+        "name_en": "Simaisma resort and beach project",
+        "zone": 70
+       }
+      ],
+      "instrument": "Table 1 of Cabinet Decision 28/2020 as replaced by Cabinet Decision 21/2026"
+     },
+     "usufruct": {
+      "areas_count": 16,
+      "areas": [
+       {
+        "n": 1,
+        "name_ar": "مشيرب",
+        "zone": 13
+       },
+       {
+        "n": 2,
+        "name_ar": "فريج عبدالعزيز",
+        "zone": 14
+       },
+       {
+        "n": 3,
+        "name_ar": "الدوحة الجديدة",
+        "zone": 15
+       },
+       {
+        "n": 4,
+        "name_ar": "الغانم العتيق",
+        "zone": 16
+       },
+       {
+        "n": 5,
+        "name_ar": "الرفاع، والهتمي العتيق",
+        "zone": 17
+       },
+       {
+        "n": 6,
+        "name_ar": "اسلطة",
+        "zone": 18
+       },
+       {
+        "n": 7,
+        "name_ar": "فريج بن محمود",
+        "zone": 22
+       },
+       {
+        "n": 8,
+        "name_ar": "فريج بن محمود",
+        "zone": 23
+       },
+       {
+        "n": 9,
+        "name_ar": "روضة الخيل",
+        "zone": 24
+       },
+       {
+        "n": 10,
+        "name_ar": "المنصورة، وفريج بن درهم",
+        "zone": 25
+       },
+       {
+        "n": 11,
+        "name_ar": "نجمة",
+        "zone": 26
+       },
+       {
+        "n": 12,
+        "name_ar": "أم غويلينة",
+        "zone": 27
+       },
+       {
+        "n": 13,
+        "name_ar": "الخليفات",
+        "zone": 28
+       },
+       {
+        "n": 14,
+        "name_ar": "السد",
+        "zone": 38
+       },
+       {
+        "n": 15,
+        "name_ar": "المرقاب الجديد، وفريج النصر",
+        "zone": 39
+       },
+       {
+        "n": 16,
+        "name_ar": "منطقة مطار الدوحة الدولي",
+        "zone": 48
+       }
+      ],
+      "max_term_years": 99,
+      "renewable": true,
+      "passes_to_heirs": true,
+      "instrument": "Table 2 of Cabinet Decision 28/2020 (unchanged); Art. 5; Law 16/2018 Art. 2"
+     },
+     "outside_the_listed_areas": "a subdivided unit in a residential complex; subdivided offices and shops in commercial complexes and malls; the unit may not be altered in nature, form or outward look (Art. 2)",
+     "rights": "owners may dispose of and lease the property; usufruct holders may dispose of or lease the usufruct (Art. 3)",
+     "limits": [
+      "vacant land must be built within 4 years of registration (the committee may extend by up to the same period) and may not be disposed of before building is complete (Art. 4)",
+      "property outside the Table 1 areas that passes to a non-Qatari by inheritance must be transferred to a Qatari within 2 years; one home of up to 3,000 sq m may be kept if the heir resides continuously in Qatar (Art. 9)"
+     ],
+     "number_or_value_cap": "none stated in the instruments read",
+     "licence_or_approval": "no separate licence is stated; registration is done by the Real Estate Registration Department of the Ministry of Justice (Art. 6 as replaced in 2026)"
+    },
+    "permanent_residency_card_holders": "own and use real estate under the same conditions as other non-Qataris (Art. 8)",
+    "gcc_nationals": {
+     "instrument": "Cabinet Decision 1/2025",
+     "max_properties": 3,
+     "max_total_area_sqm": 3000,
+     "where": "residential areas of the State",
+     "purpose": "housing of the owner or family",
+     "vacant_land_build_within_years": 4,
+     "resale_lock_years_after_registration": 2,
+     "naturalised_gcc_citizens_wait_years": 5,
+     "more_than_three": "the Prime Minister may allow more than three properties within the same total area",
+     "business_premises": "GCC natural and legal persons licensed for a profession, craft or economic activity may own the property needed for it (Art. 8)"
+    },
+    "companies": "not defined separately in Law 16/2018 or Cabinet Decision 28/2020; the Ministry of Justice page says ownership is open to Qatari and non-Qatari companies",
+    "regulators": {
+     "minister": "Minister of Municipality (since 2025 in the Law, since 8 June 2026 in the Decision)",
+     "committee": "Committee for regulating non-Qatari ownership and use of real estate, at the General Authority for Regulating the Real Estate Sector (Aqarat)",
+     "registration": "Real Estate Registration Department, Ministry of Justice"
+    }
+   },
+   "conditions": "Applies to every non-Qatari natural person; the areas are the zones of Tables 1 and 2 with the maps attached to them. GCC nationals also have their own regime (Cabinet Decision 1/2025), which applies \"with regard to\" Decision 28/2020.",
+   "effective_from": "2026-06-08",
+   "effective_from_basis": "Cabinet Decision 21/2026 Art. 4: in force the day after publication in Official Gazette issue 9 of 7 June 2026; the base regime (Cabinet Decision 28/2020) has applied since 1 October 2020.",
+   "effective_to": null,
+   "law": "Law No. (16) of 2018 as amended by Law No. (1) of 2025; Cabinet Decision No. (28) of 2020 as amended by Cabinet Decision No. (21) of 2026; Cabinet Decision No. (1) of 2025 (GCC nationals); Law No. (5) of 2024 Art. 2",
+   "article": "Law 16/2018 Art. 2; CD 28/2020 Arts. 2-6, 8, 9 and Tables 1-2; CD 21/2026 Arts. 1-3; CD 1/2025 Arts. 2-8",
+   "sources": [
+    {
+     "url": "https://officialgazette.gov.qa/legislations/law/2018/16/general",
+     "title": "قانون رقم (16) لسنة 2018 بشأن تنظيم تملك غير القطريين للعقارات والانتفاع بها",
+     "publisher": "Ministry of Justice, Official Gazette portal (officialgazette.gov.qa / Al Meezan)",
+     "language": "ar",
+     "doc_date": "2018-10-30",
+     "where": "Article 2, first paragraph",
+     "quote_ar": "يجوز لغير القطريين تملك العقارات والانتفاع بها، في المناطق، ووفقاً للشروط والضوابط والمزايا والإجراءات، التي يصدر بتحديدها قرار من مجلس الوزراء، بناءً على اقتراح اللجنة.",
+     "check": [
+      "يجوز لغير القطريين تملك العقارات والانتفاع بها"
+     ]
+    },
+    {
+     "url": "https://officialgazette.gov.qa/legislations/cabinet-decision/2020/28/general",
+     "title": "قرار مجلس الوزراء رقم (28) لسنة 2020 بتحديد المناطق التي يجوز فيها لغير القطريين تملك العقارات والانتفاع بها وشروط وضوابط ومزايا وإجراءات تملكهم لها وانتفاعهم بها",
+     "publisher": "Ministry of Justice, Official Gazette portal (officialgazette.gov.qa / Al Meezan)",
+     "language": "ar",
+     "doc_date": "2020-08-30",
+     "where": "Articles 2-5, 8, 9; Article 5 quoted; Tables 1 and 2 are attached images",
+     "quote_ar": "یكون انتفاع غير القطري بالعقار لمدة لا تجاوز (99) سنة قابلة للتجديد.",
+     "check": [
+      "(99) سنة قابلة للتجديد",
+      "المحددة بالجدولين رقمي (1)، (2)"
+     ]
+    },
+    {
+     "url": "https://officialgazette.gov.qa/legislations/cabinet-decision/2026/21/general",
+     "title": "قرار مجلس الوزراء رقم (21) لسنة 2026 بتعديل بعض أحكام القرار رقم (28) لسنة 2020",
+     "publisher": "Ministry of Justice, Official Gazette portal (officialgazette.gov.qa / Al Meezan)",
+     "language": "ar",
+     "doc_date": "2026-05-14",
+     "where": "Article 3 (replaces Table 1 and its map); Official Gazette issue 9 of 2026, 7 June 2026, pp. 16-17",
+     "quote_ar": "يُستبدل الجدول رقم (1) المرفق بهذا القرار ، بالجدول رقم (1) المرفق بالقرار رقم (28) لسنة 2020 المشار إليه .",
+     "check": [
+      "يُستبدل الجدول رقم (1) المرفق بهذا القرار",
+      "وزير البلدية"
+     ]
+    },
+    {
+     "url": "https://files.almeezan.gov.qa/almeezan/bae72f3f-6833-4d06-90aa-c5930d57ccd2.pdf",
+     "title": "جدول رقم (1) مناطق تملك غير القطريين للعقارات (مرفق بقرار مجلس الوزراء رقم (21) لسنة 2026)",
+     "publisher": "Ministry of Justice, Official Gazette portal (officialgazette.gov.qa / Al Meezan)",
+     "language": "ar",
+     "doc_date": "2026-06-07",
+     "where": "Table 1, row 10; Official Gazette issue 9 of 2026, p. 18",
+     "quote_ar": "مشروع منتجع وشاطئ سميسمة",
+     "check": [
+      "سميسمة",
+      "جبل ثعيلب"
+     ]
+    },
+    {
+     "url": "https://officialgazette.gov.qa/legislations/law/2025/1/general",
+     "title": "قانون رقم (1) لسنة 2025 بتعديل بعض أحكام القانون رقم (16) لسنة 2018 بشأن تنظيم تملك غير القطريين للعقارات والانتفاع بها",
+     "publisher": "Ministry of Justice, Official Gazette portal (officialgazette.gov.qa / Al Meezan)",
+     "language": "ar",
+     "doc_date": "2025-01-15",
+     "where": "Article 1 (word change in Art. 3 of Law 16/2018) and Article 2 (new Art. 1: definitions); Official Gazette issue 3 of 2025, 13 February 2025, pp. 3-4",
+     "quote_ar": "تُستبدل كلمة «الهيئة» بـكلمة «الوزارة» المنصوص عليها في المادة (3) مـن القـانـون رقم (16) لسنة 2018 المشار إليه .",
+     "check": [
+      "الهيئة العامة لتنظيم القطاع العقاري",
+      "وزير البلدية"
+     ]
+    },
+    {
+     "url": "https://officialgazette.gov.qa/legislations/cabinet-decision/2025/1/general",
+     "title": "قرار مجلس الوزراء رقم (1) لسنة 2025 بشروط وضوابط تملك مواطني دول مجلس التعاون لدول الخليج العربية للعقارات",
+     "publisher": "Ministry of Justice, Official Gazette portal (officialgazette.gov.qa / Al Meezan)",
+     "language": "ar",
+     "doc_date": "2025-01-15",
+     "where": "Articles 2-9; Official Gazette issue 3 of 2025, 13 February 2025, pp. 46-48",
+     "quote_ar": "مع مراعاة أحكام قرار مجلس الوزراء رقم (28) لسنة 2020 المشار إليه ، يُسمح لمواطني دول المجلس من الأشخاص الطبيعيين بتملك العقار في حدود ثلاثة عقارات في المناطق السكنية بالدولة ، بإحدى طرق التصرف ، بما في ذلك الإيصاء، بشرط ألا يزيد إجمالي مساحة العقارات على (3000) ثلاثة آلاف متر مربع ، ويجوز لرئيس مجلس الوزراء ، بناءً على عرض الوزير ، السماح بتملك ما زاد على ثلاثة عقارات مع التقيد بذات المساحة.",
+     "check": [
+      "في حدود ثلاثة عقارات",
+      "(3000) ثلاثة آلاف متر مربع"
+     ]
+    },
+    {
+     "url": "https://officialgazette.gov.qa/legislations/law/2024/5/general",
+     "title": "قانون رقم (5) لسنة 2024 بتنظيم التسجيل العقاري",
+     "publisher": "Ministry of Justice, Official Gazette portal (officialgazette.gov.qa / Al Meezan)",
+     "language": "ar",
+     "doc_date": "2024-04-04",
+     "where": "Article 2",
+     "quote_ar": "مع عدم الإخلال بأحكام القوانين المنظمة لتملك غير القطريين للعقارات والانتفاع بها، يقتصر حق تملك العقارات على القطريين .",
+     "check": [
+      "يقتصر حق تملك العقارات على القطريين"
+     ]
+    },
+    {
+     "url": "https://www.aqarat.gov.qa/%d8%a7%d9%84%d8%a3%d8%b3%d8%a6%d9%84%d8%a9-%d8%a7%d9%84%d8%b4%d8%a7%d8%a6%d8%b9%d8%a9/",
+     "title": "الأسئلة الشائعة",
+     "publisher": "General Authority for Regulating the Real Estate Sector (Aqarat)",
+     "language": "ar",
+     "where": "Questions 9, 10 and 33",
+     "quote_ar": "المناطق لتي تم تحديدها وفق الجدولين المرفقين بقرار مجلس الوزراء رقم (28) لسنة 2020(مرفق).",
+     "check": [
+      "المعدل بموجب القانون رقم (1) لسنة 2025",
+      "(99) سنة قابلة للتجديد"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "high",
+   "note": "English area names are transliterations; Arabic names and zone numbers are from the gazette tables. Table 2 (16 usufruct areas) was read from the official image of the 2020 decision and did not change in 2026. Row 4 of Table 1 reads \"الدفنة (المنطقة الإدارية)\" for zone 60, while the Ministry of Justice infographic calls it \"منطقة القصار\". That infographic and the Aqarat FAQ still show 9 freehold areas. Law 16/2018 has no commencement article."
+  },
+  {
+   "id": "qa.own.foreigners.was",
+   "country": "qatar",
+   "topic": "own.foreigners",
+   "status": "replaced",
+   "summary_en": "Until 7 June 2026 the freehold list (Table 1 of Cabinet Decision 28/2020) had 9 areas; a tenth, Simaisma, was added in 2026.",
+   "summary_ar": "حتى 7 يونيو 2026 كان جدول مناطق التملك الحر (الجدول رقم 1 بالقرار 28 لسنة 2020) يضم 9 مناطق، ثم أضيفت سميسمة منطقةً عاشرة.",
+   "value": {
+    "freehold": {
+     "areas_count": 9,
+     "areas": [
+      {
+       "n": 1,
+       "name_ar": "الخليج الغربي (لقطيفية)",
+       "name_en": "West Bay (Legtaifiya)",
+       "zone": 66
+      },
+      {
+       "n": 2,
+       "name_ar": "اللؤلؤة",
+       "name_en": "The Pearl",
+       "zone": 66
+      },
+      {
+       "n": 3,
+       "name_ar": "منتجع الخور",
+       "name_en": "Al Khor Resort",
+       "zone": 74
+      },
+      {
+       "n": 4,
+       "name_ar": "الدفنة (المنطقة الإدارية)",
+       "name_en": "Al Dafna (administrative area)",
+       "zone": 60
+      },
+      {
+       "n": 5,
+       "name_ar": "الدفنة (المنطقة الإدارية)",
+       "name_en": "Al Dafna (administrative area)",
+       "zone": 61
+      },
+      {
+       "n": 6,
+       "name_ar": "عنيزة (المنطقة الإدارية)",
+       "name_en": "Onaiza (administrative area)",
+       "zone": 63
+      },
+      {
+       "n": 7,
+       "name_ar": "لوسيل",
+       "name_en": "Lusail",
+       "zone": 69
+      },
+      {
+       "n": 8,
+       "name_ar": "الخرايج",
+       "name_en": "Al Kharaij",
+       "zone": 69
+      },
+      {
+       "n": 9,
+       "name_ar": "جبل ثعيلب",
+       "name_en": "Jabal Thuaileb",
+       "zone": 69
+      }
+     ]
+    },
+    "usufruct": {
+     "areas_count": 16,
+     "max_term_years": 99
+    },
+    "minister_in_decision": "Minister of Justice",
+    "article_6_old": "applications for ownership, usufruct or dispositions were filed with the Real Estate Registration Department of the Ministry of Justice on its form"
+   },
+   "conditions": "Same regime as today except the list of freehold areas, the minister named in Art. 1 and the wording of Art. 6.",
+   "effective_from": "2020-10-01",
+   "effective_from_basis": "Cabinet Decision 28/2020 Art. 11 (day after publication); Official Gazette issue 16 of 2020, 30 September 2020, pp. 48-53",
+   "effective_to": "2026-06-07",
+   "law": "Cabinet Decision No. (28) of 2020, original Table 1, Art. 1 and Art. 6",
+   "article": "Table 1; Arts. 1, 6",
+   "sources": [
+    {
+     "url": "https://officialgazette.gov.qa/legislations/cabinet-decision/2020/28/general",
+     "title": "قرار مجلس الوزراء رقم (28) لسنة 2020",
+     "publisher": "Ministry of Justice, Official Gazette portal (officialgazette.gov.qa / Al Meezan)",
+     "language": "ar",
+     "doc_date": "2020-08-30",
+     "where": "Article 2; original Table 1 is the attached image https://files.almeezan.gov.qa/almeezan/law/8453/attachment_18436.jpg (9 rows)",
+     "quote_ar": "يكون تملك غير القطريين للعقارات والانتفاع بها في المناطق المحددة بالجدولين رقمي (1)، (2) المرفقين بهذا القرار، والمبينة حدودها بالخرائط التنظيمية والمساحية المرفقة بهما.",
+     "check": [
+      "المحددة بالجدولين رقمي (1)، (2)"
+     ]
+    },
+    {
+     "url": "https://officialgazette.gov.qa/legislations/cabinet-decision/2026/21/general",
+     "title": "قرار مجلس الوزراء رقم (21) لسنة 2026 بتعديل بعض أحكام القرار رقم (28) لسنة 2020",
+     "publisher": "Ministry of Justice, Official Gazette portal (officialgazette.gov.qa / Al Meezan)",
+     "language": "ar",
+     "doc_date": "2026-05-14",
+     "where": "Article 3 (replaces Table 1 and its map); Official Gazette issue 9 of 2026, 7 June 2026, pp. 16-17",
+     "quote_ar": "يُستبدل الجدول رقم (1) المرفق بهذا القرار ، بالجدول رقم (1) المرفق بالقرار رقم (28) لسنة 2020 المشار إليه .",
+     "check": [
+      "يُستبدل الجدول رقم (1) المرفق بهذا القرار",
+      "وزير البلدية"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "high",
+   "note": "The end date is the day before Cabinet Decision 21/2026 took effect (8 June 2026). The original Table 1 exists only as an image on the portal; its 9 rows were read from the image."
+  },
+  {
+   "id": "qa.own.foreigners.was2",
+   "country": "qatar",
+   "topic": "own.foreigners",
+   "status": "replaced",
+   "summary_en": "Until 13 February 2025 the Ministry of Justice ran the non-Qatari ownership committee; Law 1/2025 moved it to Aqarat and the Minister of Municipality.",
+   "summary_ar": "حتى 13 فبراير 2025 كانت لجنة تنظيم تملك غير القطريين تتبع وزارة العدل، ثم نقلها القانون رقم 1 لسنة 2025 إلى الهيئة العامة لتنظيم القطاع العقاري.",
+   "value": {
+    "minister": "Minister of Justice",
+    "committee_seat": "Ministry of Justice",
+    "gcc_nationals_instrument_then": "Cabinet Decision No. (5) of 2006 (repealed by Cabinet Decision 1/2025 Art. 9; its text was not read)"
+   },
+   "conditions": "Administrative change only; the substantive right to own (Law 16/2018 Art. 2) was not changed.",
+   "effective_from": "2018",
+   "effective_from_basis": "Law 16/2018 issued 30 October 2018; it has no commencement article and the portal gives no gazette issue (portal article date: 19 November 2018)",
+   "effective_to": "2025-02-13",
+   "law": "Law No. (16) of 2018, original Arts. 1 and 3",
+   "article": "Arts. 1, 3",
+   "sources": [
+    {
+     "url": "https://officialgazette.gov.qa/legislations/law/2018/16/general",
+     "title": "قانون رقم (16) لسنة 2018 بشأن تنظيم تملك غير القطريين للعقارات والانتفاع بها",
+     "publisher": "Ministry of Justice, Official Gazette portal (officialgazette.gov.qa / Al Meezan)",
+     "language": "ar",
+     "doc_date": "2018-10-30",
+     "where": "Article 1 (original text; marked cancelled 14 February 2025 on the portal)",
+     "quote_ar": "الوزير: وزير العدل.",
+     "check": [
+      "الوزير: وزير العدل.",
+      "الوزارة: وزارة العدل."
+     ]
+    },
+    {
+     "url": "https://officialgazette.gov.qa/legislations/law/2025/1/general",
+     "title": "قانون رقم (1) لسنة 2025 بتعديل بعض أحكام القانون رقم (16) لسنة 2018 بشأن تنظيم تملك غير القطريين للعقارات والانتفاع بها",
+     "publisher": "Ministry of Justice, Official Gazette portal (officialgazette.gov.qa / Al Meezan)",
+     "language": "ar",
+     "doc_date": "2025-01-15",
+     "where": "Article 1 (word change in Art. 3 of Law 16/2018) and Article 2 (new Art. 1: definitions); Official Gazette issue 3 of 2025, 13 February 2025, pp. 3-4",
+     "quote_ar": "تُستبدل كلمة «الهيئة» بـكلمة «الوزارة» المنصوص عليها في المادة (3) مـن القـانـون رقم (16) لسنة 2018 المشار إليه .",
+     "check": [
+      "الهيئة العامة لتنظيم القطاع العقاري",
+      "وزير البلدية"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "high",
+   "note": "Law 1/2025 Art. 3: in force the day after publication (Gazette issue 3 of 13 February 2025), so the old text ran to 13 February 2025. The same issue carries Cabinet Decision 1/2025 on GCC nationals, which replaced Cabinet Decision 5/2006; the 2006 limits were not read, so there is no separate record for them."
+  },
+  {
+   "id": "qa.fee.purchase",
+   "country": "qatar",
+   "topic": "fee.purchase",
+   "status": "current",
+   "headline_en": "0.25% of the property value",
+   "headline_ar": "0.25% من قيمة العقار",
+   "summary_en": "Registering a sale costs 0.25% of the property value; mortgage registration 0.025% of the secured debt; title deed QAR 100.",
+   "summary_ar": "رسم تسجيل بيع العقار ربع في المائة (0.25%) من قيمة العقار، ورسم تسجيل الرهن ربع في الألف من قيمة الدين المضمون، وإصدار سند الملكية 100 ريال.",
+   "value": {
+    "sale_registration": {
+     "rate_percent": 0.25,
+     "base": "value of the property",
+     "who_pays": "not stated in the decision or its table",
+     "minimum": null,
+     "discounts": null
+    },
+    "usufruct_registration": {
+     "rate_percent": 0.25,
+     "base": "value of the usufruct in the contract; the property value if it cannot be determined"
+    },
+    "off_plan_preliminary_register": "same Table 2 fees (Art. 2)",
+    "exchange": {
+     "rate_percent": 0.25,
+     "base": "the higher-priced property",
+     "who_pays": "half each party"
+    },
+    "gift_or_will": {
+     "to_ascendants_descendants_spouse_QAR": 500,
+     "others_rate_percent": 0.25
+    },
+    "inheritance_transfer_QAR": 500,
+    "inheritance_note": "per property or part of a property",
+    "first_registration_rate_percent": 0.25,
+    "mortgage_registration": {
+     "rate_per_mille": 0.25,
+     "base": "secured debt"
+    },
+    "mortgage_release_QAR": 100,
+    "valuation": "the Registration Department values the property for the fee when the contract value differs from market value (Law 5/2024 Art. 18)",
+    "residency_approval_service_QAR": {
+     "transaction": 100,
+     "title_deed_or_plan": 100
+    },
+    "exemptions": [
+     "government bodies",
+     "gifts, wills and endowments for charity",
+     "State housing for citizens",
+     "inheritance settlements under a family court ruling",
+     "staff visit for persons with disabilities and social-security beneficiaries"
+    ]
+   },
+   "conditions": "Charged by the Real Estate Registration Department of the Ministry of Justice on registration. The same rates apply to Qataris and non-Qataris: the table makes no distinction by nationality.",
+   "effective_from": "2026-01-16",
+   "effective_from_basis": "Minister of Justice Decision 5/2026 Art. 6: in force the day after publication in Official Gazette issue 1 of 15 January 2026 (the portal shows 2026-01-16).",
+   "effective_to": null,
+   "law": "Minister of Justice Decision No. (5) of 2026 determining the fees of some services of the Ministry of Justice, Table 2 (real estate registration fees); Law No. (5) of 2024 on real estate registration, Arts. 18 and 52",
+   "article": "MoJ Decision 5/2026 Arts. 1, 2, 4 and Table 2 rows 1, 3-6, 13, 14, 16, 22; Law 5/2024 Arts. 18, 52",
+   "sources": [
+    {
+     "url": "https://officialgazette.gov.qa/legislations/ministerial-decision/2026/5/general",
+     "title": "قرار وزير العدل رقم (5) لسنة 2026 بتحديد رسوم بعض الخدمات التي تؤديها وزارة العدل",
+     "publisher": "Ministry of Justice, Official Gazette portal (officialgazette.gov.qa / Al Meezan)",
+     "language": "ar",
+     "doc_date": "2026-01-08",
+     "where": "Articles 1, 2, 4-6; Official Gazette issue 1 of 2026, 15 January 2026, pp. 109-111",
+     "quote_ar": "تسري بشأن معاملات التسجيل والقيد في السجل العقاري المبدئي الرسوم ذاتها المحددة بالجدول رقم (2) المرفق بهذا القرار .",
+     "check": [
+      "وفقًا للجدولين رقمي (1) ، (2) المرفقين بهذا القرار",
+      "يُلغى القرار رقم (29) لسنة 2018"
+     ]
+    },
+    {
+     "url": "https://files.almeezan.gov.qa/almeezan/3b60f0cf-4a4a-42d5-a91a-41877a516863.pdf",
+     "title": "جدول رقم (2) رسوم التسجيل العقاري (مرفق بقرار وزير العدل رقم (5) لسنة 2026)",
+     "publisher": "Ministry of Justice, Official Gazette portal (officialgazette.gov.qa / Al Meezan)",
+     "language": "ar",
+     "doc_date": "2026-01-15",
+     "where": "Table 2, row 1 \"بيع عقار\"; Official Gazette issue 1 of 2026, pp. 114-116 (the text layer comes out in scrambled order; the rows were read from the page images)",
+     "quote_ar": "(0.25%) ربع في المائة من قيمة العقار",
+     "check": [
+      "رسوم التسجيل العقاري"
+     ]
+    },
+    {
+     "url": "https://officialgazette.gov.qa/legislations/law/2024/5/general",
+     "title": "قانون رقم (5) لسنة 2024 بتنظيم التسجيل العقاري",
+     "publisher": "Ministry of Justice, Official Gazette portal (officialgazette.gov.qa / Al Meezan)",
+     "language": "ar",
+     "doc_date": "2024-04-04",
+     "where": "Article 52 (fees set by the Minister); Article 18 (valuation for fee purposes)",
+     "quote_ar": "يصدر بتحديد الرسوم المستحقة على الخدمات التي تقدمها الإدارة تطبيقاً لأحكام هذا القانون، وحالات الإعفاء منها ،وبالنماذج المنصوص عليها فيه ، قرار من الوزير",
+     "check": [
+      "يصدر بتحديد الرسوم المستحقة على الخدمات التي تقدمها الإدارة",
+      "تقدير قيمة العقار"
+     ]
+    },
+    {
+     "url": "https://www.moj.gov.qa/ar/e-services/alhswl-ly-mwafqt-aqamt-qaryt",
+     "title": "الحصول على موافقة إقامة عقارية",
+     "publisher": "Ministry of Justice (moj.gov.qa)",
+     "language": "ar",
+     "where": "Section 03 \"رسوم الدفع إن وجدت\"",
+     "quote_ar": "(100) مائة ريال رسوم المعاملة",
+     "check": [
+      "(100) مائة ريال رسوم المعاملة",
+      "قرار وزير العدل رقم 5 لسنة 2026م"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "high",
+   "note": "Who pays the sale fee is not stated (only the exchange row says half each). The table gives no minimum and no discount. The portal marks its English version as machine-translated, so only the Arabic was used. Law 5/2024 has no commencement article (published 5 June 2024; one month after publication under Art. 142 of the Constitution); the portal shows its issue date, 4 April 2024, as the effective date."
+  },
+  {
+   "id": "qa.fee.purchase.was",
+   "country": "qatar",
+   "topic": "fee.purchase",
+   "status": "replaced",
+   "summary_en": "Until 15 January 2026 the 2018 fee table applied: sale also 0.25% of value; inheritance 0.05%; farm or sea-land transfers 1%.",
+   "summary_ar": "حتى 15 يناير 2026 كان جدول رسوم 2018 سارياً: بيع العقار ربع في المائة أيضاً، والإرث نصف في الألف، ونقل ملكية المزارع والأراضي البحرية واحد في المائة.",
+   "value": {
+    "sale_registration": {
+     "rate_percent": 0.25,
+     "base": "value of the property"
+    },
+    "inheritance_transfer_rate_per_mille": 0.5,
+    "usufruct_registration": "0.25% of the usufruct value in the contract, or one eighth of a percent of the property value if not set",
+    "farm_or_sea_land_transfer_rate_percent": 1,
+    "mortgage_registration": "0.25 per mille of the secured debt or of the property value, whichever is lower",
+    "title_deed_issue_QAR": 200,
+    "changed_in_2026": {
+     "sale": "unchanged at 0.25%",
+     "inheritance": "0.5 per mille became QAR 500 per property",
+     "farm_or_sea_land": "1% became 0.25%",
+     "usufruct_fallback": "one eighth of a percent of property value became 0.25% of property value",
+     "mortgage": "the \"or property value, whichever is lower\" alternative was dropped"
+    }
+   },
+   "conditions": "Repealed as a whole by Art. 5 of Minister of Justice Decision 5/2026.",
+   "effective_from": "2018-06-21",
+   "effective_from_basis": "Decision 29/2018 Art. 2 (one month after publication); Official Gazette issue 10 of 2018, 21 May 2018; portal shows 2018-06-21",
+   "effective_to": "2026-01-15",
+   "law": "Minister of Justice Decision No. (29) of 2018 determining the fees of some services of the Ministry of Justice",
+   "article": "Table 2 rows 1, 6, 15, 16, 17, 26",
+   "sources": [
+    {
+     "url": "https://files.almeezan.gov.qa/almeezan/law/7614/attachment_16136.html",
+     "title": "قرار وزير العدل رقم (29) لسنة 2018 بتحديد رسوم بعض الخدمات التي تؤديها وزارة العدل - جدول رقم (2) رسوم التسجيل العقاري",
+     "publisher": "Ministry of Justice, Official Gazette portal (officialgazette.gov.qa / Al Meezan)",
+     "language": "ar",
+     "doc_date": "2018-05-03",
+     "where": "Table 2, row 1 \"بيع عقار\"; rows 6, 15, 16, 17",
+     "quote_ar": "ربع في المائة من قيمة العقار",
+     "check": [
+      "ربع في المائة من قيمة العقار",
+      "نصف في الألف من قيمة العقار"
+     ]
+    },
+    {
+     "url": "https://officialgazette.gov.qa/legislations/ministerial-decision/2018/29/general",
+     "title": "قرار وزير العدل رقم (29) لسنة 2018 بتحديد رسوم بعض الخدمات التي تؤديها وزارة العدل",
+     "publisher": "Ministry of Justice, Official Gazette portal (officialgazette.gov.qa / Al Meezan)",
+     "language": "ar",
+     "doc_date": "2018-05-03",
+     "where": "Articles 1-2; status on portal: repealed",
+     "quote_ar": "تُحدد رسوم بعض الخدمات التي تؤديها وزارة العدل، وفقاً للجدولين رقمي (1)، (2) المرفقين بهذا القرار.",
+     "check": [
+      "ويُعمل به بعد شهر من تاريخ نشره في الجريدة الرسمية"
+     ]
+    },
+    {
+     "url": "https://officialgazette.gov.qa/legislations/ministerial-decision/2026/5/general",
+     "title": "قرار وزير العدل رقم (5) لسنة 2026 بتحديد رسوم بعض الخدمات التي تؤديها وزارة العدل",
+     "publisher": "Ministry of Justice, Official Gazette portal (officialgazette.gov.qa / Al Meezan)",
+     "language": "ar",
+     "doc_date": "2026-01-08",
+     "where": "Articles 1, 2, 4-6; Official Gazette issue 1 of 2026, 15 January 2026, pp. 109-111",
+     "quote_ar": "تسري بشأن معاملات التسجيل والقيد في السجل العقاري المبدئي الرسوم ذاتها المحددة بالجدول رقم (2) المرفق بهذا القرار .",
+     "check": [
+      "وفقًا للجدولين رقمي (1) ، (2) المرفقين بهذا القرار",
+      "يُلغى القرار رقم (29) لسنة 2018"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "high",
+   "note": "The rate on a sale did not change in 2026; the instrument and several other rows did. The portal shows 8 January 2026 (issue date of the new decision) as the cancellation date; the new decision took effect on 16 January 2026."
+  },
+  {
+   "id": "qa.tax.purchase",
+   "country": "qatar",
+   "topic": "tax.purchase",
+   "status": "current",
+   "headline_en": "No VAT; no transaction tax found",
+   "headline_ar": "لا قيمة مضافة؛ لم يُعثر على ضريبة تصرفات",
+   "summary_en": "No VAT applies in Qatar, and no stamp duty or real estate transaction tax was found; the only charge on a purchase is the registration fee.",
+   "summary_ar": "لا تُطبق ضريبة القيمة المضافة في قطر، ولم نجد رسم دمغة أو ضريبة على التصرفات العقارية؛ الرسم الوحيد على الشراء هو رسم التسجيل العقاري.",
+   "value": {
+    "vat_on_homes": {
+     "applies": false,
+     "rate_percent": null
+    },
+    "real_estate_transaction_tax": "none found",
+    "stamp_duty": "none found",
+    "taxes_listed_by_the_tax_authority": [
+     "global minimum tax",
+     "income tax",
+     "income tax on capital gains",
+     "withholding tax at source",
+     "excise (selective) tax"
+    ]
+   },
+   "conditions": "The \"no VAT\" line is an explicit statement of the General Tax Authority. The absence of stamp duty and of a transaction tax is inferred: neither appears in the Authority's list of taxes, and no such instrument came up in the gazette portal search.",
+   "effective_from": null,
+   "effective_from_basis": "No instrument: statement on the General Tax Authority page as read on 23 December 2026",
+   "effective_to": null,
+   "law": "General Tax Authority, Investors' Guide page and \"Taxes in Qatar\" page",
+   "article": "Section on VAT",
+   "sources": [
+    {
+     "url": "https://www.gta.gov.qa/ar/investors-guide",
+     "title": "دليل المستثمرين",
+     "publisher": "General Tax Authority (gta.gov.qa)",
+     "language": "ar",
+     "where": "Heading \"تطبيق ضريبة القيمة المضافة (VAT)\"",
+     "quote_ar": "لا تُطبق ضريبة القيمة المضافة (VAT) في دولة قطر.",
+     "check": [
+      "تطبيق ضريبة القيمة المضافة (VAT)"
+     ]
+    },
+    {
+     "url": "https://www.gta.gov.qa/en/investors-guide",
+     "title": "Investors' Guide",
+     "publisher": "General Tax Authority (gta.gov.qa)",
+     "language": "en",
+     "where": "Heading \"Value Added Tax (VAT) in Qatar\"",
+     "quote_en": "Qatar has not applied the Value Added Tax (VAT).",
+     "check": [
+      "Value Added Tax (VAT) in Qatar"
+     ]
+    },
+    {
+     "url": "https://www.gta.gov.qa/ar/taxes-info",
+     "title": "الضرائب في قطر",
+     "publisher": "General Tax Authority (gta.gov.qa)",
+     "language": "ar",
+     "where": "List of taxes on the page: global minimum tax, income tax, income tax on capital gains, withholding at source, excise tax",
+     "check": [
+      "ضريبة الدخل على الأرباح الرأسمالية"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "medium",
+   "note": "The statement on VAT is explicit and the Arabic and English pages agree. For stamp duty and transaction tax no official sentence says there is none; no such tax was found. The pages carry no date."
+  },
+  {
+   "id": "qa.tax.holding",
+   "country": "qatar",
+   "topic": "tax.holding",
+   "status": "current",
+   "headline_en": "No yearly tax found; rent taxed at 10%",
+   "headline_ar": "لا ضريبة سنوية؛ الإيجار بضريبة 10%",
+   "summary_en": "No annual property tax was found. Rent from Qatar property is taxable income at 10% for non-Qataris; lease registration costs QAR 250 per unit.",
+   "summary_ar": "لم نجد ضريبة سنوية على العقار. دخل إيجار العقار في قطر يخضع لضريبة الدخل بسعر 10% لغير القطريين، ورسم تسجيل عقد الإيجار 250 ريالاً لكل وحدة.",
+   "value": {
+    "annual_property_tax": {
+     "exists": "none found",
+     "official_statement": "Aqarat investor page shows \"0% tax rate on real estate\" (a figure tile, not a legal text)"
+    },
+    "tax_on_vacant_land": "none found",
+    "income_tax_on_rent": {
+     "rate_percent": 10,
+     "base": "taxable income (net of allowed deductions) of the tax year",
+     "scope": "gross income arising from real estate located in the State is income from a source in Qatar (Art. 3 item 3); \"activity\" includes exploiting immovable property (Art. 1)",
+     "who_is_exempt": "Qatari natural persons resident in the State (Art. 4 item 12 as replaced in 2022); the Executive Regulations extend Qatari treatment to resident GCC nationals",
+     "withholding_on_rent_paid_to_non_residents": "none: the 5% final withholding of Art. 9 covers royalties, interest, commissions and services, not rent",
+     "salaries": "outside the tax (issuing law Art. 2)"
+    },
+    "lease_registration_fee": {
+     "amount_QAR": 250,
+     "per": "each residential, commercial or other unit shown in the building permit, per registration of a lease",
+     "who_registers": "the landlord, within two months of the contract (Law 4/2008 Art. 3 as replaced in 2017)",
+     "collected_by": "lease registration office of the ministry in charge of municipal affairs",
+     "may_be_changed_by": "Cabinet decision"
+    }
+   },
+   "conditions": "The income tax position is read from the law: no General Tax Authority page read speaks of an individual foreign landlord. The lease fee is due only when the home is let.",
+   "effective_from": "2026-09-03",
+   "effective_from_basis": "Law 8/2026 has no commencement article and was published in Official Gazette issue 13 on 3 August 2026, so the date is one month after publication under Art. 142 of the Constitution (computed); the income tax part dates from 13 December 2018.",
+   "effective_to": null,
+   "law": "Income Tax Law issued by Law No. (24) of 2018 as amended by Law No. (11) of 2022; Law No. (4) of 2008 on leasing of real estate, Art. 20 as replaced by Law No. (8) of 2026",
+   "article": "Law 24/2018 Arts. 1, 2, 3(3), 4(12), 9; Law 4/2008 Arts. 3, 20(2)",
+   "sources": [
+    {
+     "url": "https://officialgazette.gov.qa/legislations/law/2018/24/general",
+     "title": "قانون رقم (24) لسنة 2018 بإصدار قانون ضريبة الدخل",
+     "publisher": "Ministry of Justice, Official Gazette portal (officialgazette.gov.qa / Al Meezan)",
+     "language": "ar",
+     "doc_date": "2018-12-13",
+     "where": "Income Tax Law Art. 9 (rate); Art. 3 item 3 (income from real estate in the State); Art. 1 (definition of activity)",
+     "quote_ar": "يكون سعر الضريبة (10%) عشرة بالمائة من الدخل الخاضع للضريبة للمكلف خلال السنة الضريبية.",
+     "check": [
+      "الدخل الإجمالي الناشئ عن عقارات كائنة في الدولة",
+      "استغلال الأملاك المنقولة وغير المنقولة"
+     ]
+    },
+    {
+     "url": "https://officialgazette.gov.qa/legislations/law/2026/8/general",
+     "title": "قانون رقم (8) لسنة 2026 بتعديل بعض أحكام القانون رقم (4) لسنة 2008 بشأن إيجار العقارات",
+     "publisher": "Ministry of Justice, Official Gazette portal (officialgazette.gov.qa / Al Meezan)",
+     "language": "ar",
+     "doc_date": "2026-06-11",
+     "where": "Article 1, new Art. 20 item 2; Official Gazette issue 13 of 2026, 3 August 2026, pp. 4-6",
+     "quote_ar": "يُحصل المكتب رسمًا مقابل كل معاملة تسجيل لعقد إيجار العقار ، مقداره (250) مائتان وخمسون ريالًا ، عن كل وحدة سكنية أو تجارية أو غيرها من الوحدات المبينة في رخص بناء العقار ، ويجوز تعديل هذا الرسم بقرار من مجلس الوزراء ، بناءً على اقتراح الوزير.",
+     "check": [
+      "مقداره (250) مائتان وخمسون ريالًا",
+      "ويُنشر في الجريدة الرسمية"
+     ]
+    },
+    {
+     "url": "https://officialgazette.gov.qa/legislations/constitution/2004/0/general",
+     "title": "الدستور الدائم لدولة قطر",
+     "publisher": "Ministry of Justice, Official Gazette portal (officialgazette.gov.qa / Al Meezan)",
+     "language": "ar",
+     "doc_date": "2004-06-08",
+     "where": "Article 142",
+     "quote_ar": "ويعمل بها بعد شهر من تاريخ نشرها، ما لم ينص على تاريخ آخر في القانون ذاته.",
+     "check": [
+      "ويعمل بها بعد شهر من تاريخ نشرها"
+     ]
+    },
+    {
+     "url": "https://www.aqarat.gov.qa/%D8%B1%D8%AD%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AB%D9%85%D8%B1/%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%81%D9%83%D8%B1%D8%A9-%D8%B4%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1/",
+     "title": "رحلة المستثمر - دراسة فكرة شراء العقار",
+     "publisher": "General Authority for Regulating the Real Estate Sector (Aqarat)",
+     "language": "ar",
+     "where": "Figure tiles \"0% معدل الضريبة على العقار\" and \"0% معدل ضريبة الأفراد\" (the page credits them to the Ministry of Commerce and Industry)",
+     "quote_ar": "معدل الضريبة على العقار",
+     "check": [
+      "معدل الضريبة على العقار",
+      "معدل ضريبة الأفراد"
+     ]
+    },
+    {
+     "url": "https://www.gta.gov.qa/ar/taxes-info",
+     "title": "الضرائب في قطر",
+     "publisher": "General Tax Authority (gta.gov.qa)",
+     "language": "ar",
+     "where": "List of taxes on the page: global minimum tax, income tax, income tax on capital gains, withholding at source, excise tax",
+     "check": [
+      "ضريبة الدخل على الأرباح الرأسمالية"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "medium",
+   "note": "Two doubts. No official text says in words that Qatar has no annual property tax; the only statement is the Aqarat \"0%\" tile. The law puts rent from Qatar real estate inside the 10% tax and exempts only Qatari and GCC resident individuals, but no Authority guidance on private landlords was found, so practice may differ. Municipal service charges are not covered. The commencement date of Law 8/2026 is computed, not printed."
+  },
+  {
+   "id": "qa.tax.holding.was",
+   "country": "qatar",
+   "topic": "tax.holding",
+   "status": "replaced",
+   "summary_en": "Before Law 8/2026 the lease registration fee was 0.5% of annual rent per unit, minimum QAR 250, maximum QAR 2,500.",
+   "summary_ar": "قبل القانون رقم 8 لسنة 2026 كان رسم تسجيل عقد الإيجار 0.5% من القيمة الإيجارية السنوية لكل وحدة، بحد أدنى 250 ريالاً وحد أقصى 2500 ريال.",
+   "value": {
+    "lease_registration_fee": {
+     "rate_percent_of_annual_rent": 0.5,
+     "minimum_QAR": 250,
+     "maximum_QAR": 2500,
+     "per": "unit, per registration"
+    },
+    "earlier_still": "the original 2008 text of Art. 20 set the fee at 1% of annual rent"
+   },
+   "conditions": "Paid when a lease is registered; the landlord must register within two months.",
+   "effective_from": "2018",
+   "effective_from_basis": "Law 19/2017 issued 23 October 2017, published in Official Gazette issue 17 on 31 December 2017, no commencement article (one month after publication under Art. 142 of the Constitution; the portal shows 31 December 2017)",
+   "effective_to": "2026-09-02",
+   "law": "Law No. (4) of 2008 on leasing of real estate, Art. 20 item 2 as replaced by Law No. (19) of 2017",
+   "article": "Art. 20 item 2",
+   "sources": [
+    {
+     "url": "https://officialgazette.gov.qa/legislations/law/2017/19/general",
+     "title": "قانون رقم (19) لسنة 2017 بتعديل بعض أحكام القانون رقم (4) لسنة 2008 بشأن إيجار العقارات",
+     "publisher": "Ministry of Justice, Official Gazette portal (officialgazette.gov.qa / Al Meezan)",
+     "language": "ar",
+     "doc_date": "2017-10-23",
+     "where": "Article 1, new Art. 20 item 2",
+     "quote_ar": "يُحصل المكتب رسم مقابل كل معاملة تسجيل لعقد إيجار العقار مقداره (0,5%) من القيمة الإيجارية السنوية لكل وحدة سكنية أو تجارية أو غيرها من الوحدات المبينة في رخص بناء العقار، بحد أدنى (250) ريال وبحد أقصى (2500) ريال، ويجوز تعديل هذا الرسم بقرار من مجلس الوزراء، بناءً على اقتراح الوزير.",
+     "check": [
+      "بحد أدنى (250) ريال وبحد أقصى (2500) ريال"
+     ]
+    },
+    {
+     "url": "https://officialgazette.gov.qa/legislations/law/2026/8/general",
+     "title": "قانون رقم (8) لسنة 2026 بتعديل بعض أحكام القانون رقم (4) لسنة 2008 بشأن إيجار العقارات",
+     "publisher": "Ministry of Justice, Official Gazette portal (officialgazette.gov.qa / Al Meezan)",
+     "language": "ar",
+     "doc_date": "2026-06-11",
+     "where": "Article 1, new Art. 20 item 2; Official Gazette issue 13 of 2026, 3 August 2026, pp. 4-6",
+     "quote_ar": "يُحصل المكتب رسمًا مقابل كل معاملة تسجيل لعقد إيجار العقار ، مقداره (250) مائتان وخمسون ريالًا ، عن كل وحدة سكنية أو تجارية أو غيرها من الوحدات المبينة في رخص بناء العقار ، ويجوز تعديل هذا الرسم بقرار من مجلس الوزراء ، بناءً على اقتراح الوزير.",
+     "check": [
+      "مقداره (250) مائتان وخمسون ريالًا",
+      "ويُنشر في الجريدة الرسمية"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "medium",
+   "note": "The end date is computed (the day before the computed start of Law 8/2026); both dates rest on the one-month rule, not on a printed date."
+  },
+  {
+   "id": "qa.tax.sale",
+   "country": "qatar",
+   "topic": "tax.sale",
+   "status": "current",
+   "headline_en": "Residents exempt; non-residents 10%",
+   "headline_ar": "المقيم معفى؛ غير المقيم 10%",
+   "summary_en": "An individual resident in Qatar pays no tax on the gain from selling a home; for a non-resident the gain falls under the 10% income tax.",
+   "summary_ar": "لا يدفع الشخص الطبيعي المقيم في قطر ضريبة على ربح بيع مسكنه، أما ربح غير المقيم فيخضع لضريبة الدخل بسعر 10% وفق نص اللائحة التنفيذية.",
+   "value": {
+    "capital_gains_tax_rate_percent": 10,
+    "individual_exemption": {
+     "what": "capital gains of natural persons on disposal of real estate or securities that are not assets of a taxable activity (Law Art. 4 item 4)",
+     "condition_in_executive_regulations": "the person must be resident in the State (Art. 2 item 11)",
+     "condition_in_tax_authority_pages": "not mentioned"
+    },
+    "non_resident_owner": {
+     "taxable_gain": "sale price or market price, whichever is higher, less the cost of acquiring the property (Executive Regulations Art. 5 item 2(d))",
+     "return_deadline_days": 30,
+     "deadline_runs_from": "date of the contract or of the disposal, whichever is earlier"
+    },
+    "transfer_fee_on_seller": "none found; the 0.25% registration fee is charged per sale and the payer is not stated",
+    "special_fee_on_disposal_by_a_foreigner": "none found"
+   },
+   "conditions": "Gains on real estate that belongs to a taxable business are taxed for everyone. GCC nationals resident in Qatar are treated as Qataris for income tax.",
+   "effective_from": "2018-12-13",
+   "effective_from_basis": "Law 24/2018 issuing Art. 5: in force from its date of issue, 13 December 2018; the present item numbers come from Law 11/2022 and Cabinet Decision 3/2023, and the residence condition was already in the 2019 Regulations.",
+   "effective_to": null,
+   "law": "Income Tax Law issued by Law No. (24) of 2018 as amended by Law No. (11) of 2022; its Executive Regulations (Cabinet Decision No. (39) of 2019 as amended by Cabinet Decision No. (3) of 2023)",
+   "article": "Law Arts. 3(3), 4(4), 9; Executive Regulations Arts. 2(11), 5(2)(d) and the capital-gains return rule",
+   "sources": [
+    {
+     "url": "https://officialgazette.gov.qa/legislations/law/2022/11/general",
+     "title": "قانون رقم (11) لسنة 2022 بتعديل بعض أحكام قانون ضريبة الدخل الصادر بالقانون رقم (24) لسنة 2018",
+     "publisher": "Ministry of Justice, Official Gazette portal (officialgazette.gov.qa / Al Meezan)",
+     "language": "ar",
+     "doc_date": "2022-12-22",
+     "where": "Replaced Art. 4, item 4 (exemptions); Official Gazette issue 2 of 2023, 2 February 2023",
+     "quote_ar": "الأرباح الرأسمالية الناشئة عن التصرف في العقارات أو الأوراق المالية، التي يحققها أشخاص طبيعيون، بشرط ألا تكون العقارات أو الأوراق المالية المتصرف فيها تابعة لأصول نشاط خاضع للضريبة.",
+     "check": [
+      "التي يحققها أشخاص طبيعيون"
+     ]
+    },
+    {
+     "url": "https://officialgazette.gov.qa/legislations/cabinet-decision/2023/3/general",
+     "title": "قرار مجلس الوزراء رقم (3) لسنة 2023 بتعديل بعض أحكام اللائحة التنفيذية لقانون ضريبة الدخل",
+     "publisher": "Ministry of Justice, Official Gazette portal (officialgazette.gov.qa / Al Meezan)",
+     "language": "ar",
+     "doc_date": "2023-03-30",
+     "where": "Executive Regulations Art. 2 item 11 as replaced; Official Gazette issue 6 of 2023, 16 May 2023, pp. 43-57",
+     "quote_ar": "يُمنح الإعفاء المنصوص عليه في المادة (4/البندين 4، 14) من القانـون، بشرط أن يـكون الأشخاص مقـيمين في الـدولة.",
+     "check": [
+      "يُمنح الإعفاء المنصوص عليه في المادة (4/البندين 4، 14)"
+     ]
+    },
+    {
+     "url": "https://officialgazette.gov.qa/legislations/cabinet-decision/2019/39/general",
+     "title": "قرار مجلس الوزراء رقم (39) لسنة 2019 بإصدار اللائحة التنفيذية لقانون ضريبة الدخل",
+     "publisher": "Ministry of Justice, Official Gazette portal (officialgazette.gov.qa / Al Meezan)",
+     "language": "ar",
+     "doc_date": "2019-12-11",
+     "where": "Executive Regulations Art. 5 item 2(d) (gain on real estate of non-residents) and the capital-gains return rule (30 days)",
+     "quote_ar": "فى حالة التصرف فى عقارات مملوكة لغير المقيمين ممن لا يزاولون نشاطاً داخل الدولة، تحسب القيمة الزائدة على أساس الفارق بين سعر البيع أو سعر السوق، أيهما أعلى، وتكلفة تملك العقار.",
+     "check": [
+      "عقارات مملوكة لغير المقيمين",
+      "خلال (30) ثلاثين يوماً من تاريخ إبرام العقد"
+     ]
+    },
+    {
+     "url": "https://officialgazette.gov.qa/legislations/law/2018/24/general",
+     "title": "قانون رقم (24) لسنة 2018 بإصدار قانون ضريبة الدخل",
+     "publisher": "Ministry of Justice, Official Gazette portal (officialgazette.gov.qa / Al Meezan)",
+     "language": "ar",
+     "doc_date": "2018-12-13",
+     "where": "Income Tax Law Art. 9 (rate); Art. 3 item 3 (income from real estate in the State); Art. 1 (definition of activity)",
+     "quote_ar": "يكون سعر الضريبة (10%) عشرة بالمائة من الدخل الخاضع للضريبة للمكلف خلال السنة الضريبية.",
+     "check": [
+      "الدخل الإجمالي الناشئ عن عقارات كائنة في الدولة",
+      "استغلال الأملاك المنقولة وغير المنقولة"
+     ]
+    },
+    {
+     "url": "https://www.gta.gov.qa/ar/taxes-info",
+     "title": "الضرائب في قطر - ضريبة الدخل على الأرباح الرأسمالية",
+     "publisher": "General Tax Authority (gta.gov.qa)",
+     "language": "ar",
+     "where": "Section \"ضريبة الدخل على الأرباح الرأسمالية\": list of exempt disposals, item (a)",
+     "quote_ar": "بيع أو التصرف في العقارات أو الأوراق المالية من قبل شخص طبيعي، بشرط ألا تكون الأصول المتصرف فيها جز اًءً من نشاط تجاري خاضع للضريبة يقوم به هذا الشخص.",
+     "check": [
+      "ضريبة الدخل على الأرباح الرأسمالية",
+      "سعر البيع أو سعر السوق، أيهما أعلى"
+     ]
+    },
+    {
+     "url": "https://www.gta.gov.qa/en/taxes-info",
+     "title": "Taxes in Qatar - Capital Gains Tax",
+     "publisher": "General Tax Authority (gta.gov.qa)",
+     "language": "en",
+     "where": "Capital gains section, exempt disposals, item (a)",
+     "quote_en": "Sale or disposal of real estate or securities by individuals if the assets disposed of are not part of a taxable business undertaken by the individuals.",
+     "check": [
+      "whichever is higher, less the cost of acquisition"
+     ]
+    },
+    {
+     "url": "https://www.gta.gov.qa/assets/pdf/Treatment%20Capital%20Gains%20AR%2020260331.pdf",
+     "title": "دليل المكلف: المعالجة الضريبية للأرباح الرأسمالية",
+     "publisher": "General Tax Authority (gta.gov.qa)",
+     "language": "ar",
+     "doc_date": "2026-03-31",
+     "where": "Sections 4.2.4 (non-residents), 8.3 (real estate owned by non-residents), example 13; date taken from the file name",
+     "check": [
+      "الأرباح الرأسمالية"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "medium",
+   "note": "Official sources differ. The Regulations make the individual exemption conditional on residence in Qatar, which leaves a non-resident individual's gain taxable at 10%. The Tax Authority's page and its capital-gains guide (file dated 31 March 2026) describe the exemption without that condition, and their taxed non-resident seller is a company. This record follows the Regulations; the non-resident individual line is the doubtful one."
+  },
+  {
+   "id": "qa.residence.property",
+   "country": "qatar",
+   "topic": "residence.property",
+   "status": "current",
+   "headline_en": "5 years from QAR 730,000",
+   "headline_ar": "5 سنوات ابتداءً من 730,000 ريال",
+   "summary_en": "Owning or holding usufruct worth QAR 730,000+ gives 5-year sponsor-free residence; QAR 3,650,000+ adds permanent-residency benefits.",
+   "summary_ar": "تملك عقار أو حق انتفاع بقيمة 730,000 ريال فأكثر يمنح إقامة بدون مستقدم لخمس سنوات، وبقيمة 3,650,000 ريال فأكثر يضيف امتيازات الإقامة الدائمة.",
+   "value": {
+    "scheme": "residence without a sponsor for owners and usufruct holders of real estate (\"الإقامة العقارية\", real estate residency)",
+    "tiers": [
+     {
+      "minimum_value": 730000,
+      "currency": "QAR",
+      "official_usd_equivalent": 200000,
+      "gives": "residence permit without a sponsor"
+     },
+     {
+      "minimum_value": 3650000,
+      "currency": "QAR",
+      "official_usd_equivalent": 1000000,
+      "gives": "the same residence plus the privileges of permanent-residency card holders in healthcare, education and investment"
+     }
+    ],
+    "value_measured_by": "market value approved by the Real Estate Registration Department of the Ministry of Justice",
+    "term_years": 5,
+    "renewal": "renewed automatically on payment of the set fees for as long as the ownership or usufruct lasts",
+    "minimum_stay_days_per_year": 90,
+    "stay_note": "continuous or not",
+    "family": "residence without a work requirement may be granted to the spouse, children and parents of the holder (Law 21/2015 Art. 33)",
+    "other_conditions": [
+     "supporting documents",
+     "good conduct and reputation (Law 21/2015 Art. 31)"
+    ],
+    "mortgage_free_required": "not stated",
+    "completed_or_off_plan": "not stated",
+    "issuing_authority": "competent body of the Ministry of Interior; the approval request goes through the Ministry of Justice e-service",
+    "fee": {
+     "residence_permit": "not found",
+     "moj_approval_service_QAR": {
+      "transaction": 100,
+      "title_deed_or_plan": 100
+     }
+    }
+   },
+   "conditions": "For non-Qatari owners and usufruct holders under Law 16/2018 and Cabinet Decision 28/2020. The value may be that of the property or of the usufruct right.",
+   "effective_from": "2020-10-01",
+   "effective_from_basis": "Cabinet Decision 28/2020 Art. 11: in force the day after publication in Official Gazette issue 16 of 30 September 2020; the 5-year automatically renewed term comes from Decree-Law 23/2019, in force 4 October 2019.",
+   "effective_to": null,
+   "law": "Cabinet Decision No. (28) of 2020, Art. 7; Law No. (21) of 2015 on entry, exit and residence of expatriates, Arts. 30-33 as amended by Decree-Law No. (23) of 2019",
+   "article": "CD 28/2020 Art. 7; Law 21/2015 Arts. 30, 31, 32, 33",
+   "sources": [
+    {
+     "url": "https://officialgazette.gov.qa/legislations/cabinet-decision/2020/28/general",
+     "title": "قرار مجلس الوزراء رقم (28) لسنة 2020",
+     "publisher": "Ministry of Justice, Official Gazette portal (officialgazette.gov.qa / Al Meezan)",
+     "language": "ar",
+     "doc_date": "2020-08-30",
+     "where": "Article 7",
+     "quote_ar": "فإذا كانت قيمة العقار أو حق الانتفاع به (3,650,000) ثلاثة ملايين وستمائة وخمسين ألف ريال فأكثر، يحصل مالك العقار أو المنتفع به على الامتيازات المقررة لحاملي بطاقة الإقامة الدائمة في الرعاية الصحية والتعليم والاستثمار.",
+     "check": [
+      "(730,000) سبعمائة وثلاثين ألف ريال",
+      "(3,650,000) ثلاثة ملايين وستمائة وخمسين ألف ريال",
+      "تسعين يوماً في السنة"
+     ]
+    },
+    {
+     "url": "https://officialgazette.gov.qa/legislations/decree-law/2019/23/general",
+     "title": "مرسوم بقانون رقم (23) لسنة 2019 بتعديل بعض أحكام القانون رقم (21) لسنة 2015 بتنظيم دخول وخروج الوافدين وإقامتهم",
+     "publisher": "Ministry of Justice, Official Gazette portal (officialgazette.gov.qa / Al Meezan)",
+     "language": "ar",
+     "doc_date": "2019-09-16",
+     "where": "Article 1: new Arts. 30 and 32 of Law 21/2015; Official Gazette issue 20 of 2019, 3 October 2019",
+     "quote_ar": "تكون مدة إقامة مالكي العقارات والمنتفعين بها، خمس سنوات تجدد تلقائياً بعد سداد الرسوم المقررة، وذلك طوال مدة تملكهم للعقارات أو انتفاعهم بها ووفقاً للضوابط التي يصدر بها قرار من مجلس الوزراء.",
+     "check": [
+      "تراخيص إقامة بدون مستقدم",
+      "خمس سنوات تجدد تلقائياً"
+     ]
+    },
+    {
+     "url": "https://officialgazette.gov.qa/legislations/law/2015/21/general",
+     "title": "قانون رقم (21) لسنة 2015 بتنظيم دخول وخروج الوافدين وإقامتهم",
+     "publisher": "Ministry of Justice, Official Gazette portal (officialgazette.gov.qa / Al Meezan)",
+     "language": "ar",
+     "doc_date": "2015-10-27",
+     "where": "Articles 31 and 33",
+     "quote_ar": "يجوز منح الإقامة دون اشتراط العمل، لزوج وأبناء ووالدي المرخص له بالإقامة، وفقاً لحكم المادة (30) من هذا القانون.",
+     "check": [
+      "أن يكون محمود السيرة حسن السمعة"
+     ]
+    },
+    {
+     "url": "https://www.moj.gov.qa/ar/departments/tmlk-ghyr-alqtryyn-llqarat-walantfa-bha",
+     "title": "تملك غير القطريين للعقارات والانتفاع بها",
+     "publisher": "Ministry of Justice (moj.gov.qa)",
+     "language": "ar",
+     "where": "Section \"تنقسم الامتيازات إلى فئتين\"",
+     "quote_ar": "في حال شراء عقار بقيمة لا تقل عن (730,000) سبعمائة وثلاثون ألف ريال، فيُمنح صاحب العقار الإقامة بدون مستقدم، بشرط أن لا تقل الإقامة في الدولة عن (90) يوم في السنة سواء متقطعة أم متصلة.",
+     "check": [
+      "الإقامة بدون مستقدم",
+      "(730,000)"
+     ]
+    },
+    {
+     "url": "https://www.moj.gov.qa/en/departments/non-qatari-ownership-and-use-real-estate",
+     "title": "Non-Qatari ownership and use of real estate",
+     "publisher": "Ministry of Justice (moj.gov.qa)",
+     "language": "en",
+     "where": "Section on the two categories of privileges",
+     "quote_en": "In case of purchasing a real estate of the value of not less than (730,000) seven hundred and thirty thousand Riyals Riyals, the owner of the property from this category can obtain a residency permit without a sponsor needed, provided that the residence period thereof in the State shall not be less than (90) days a year, whether continuously or intermittently.",
+     "check": [
+      "residency permit without a sponsor",
+      "(3,650,000)"
+     ]
+    },
+    {
+     "url": "https://www.aqarat.gov.qa/%d8%b1%d8%ad%d9%84%d8%a9-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d8%ab%d9%85%d8%b1/%d8%aa%d9%85%d9%84%d9%83-%d8%b9%d9%82%d8%a7%d8%b1%d9%83/",
+     "title": "رحلة المستثمر - تملك عقارك",
+     "publisher": "General Authority for Regulating the Real Estate Sector (Aqarat)",
+     "language": "ar",
+     "where": "Residence categories with US dollar equivalents",
+     "quote_ar": "في حال شراء عقار بقيمة لا تقل عن (730,000) سبعمائة وثلاثين ألف ريال قطري، ما يعادل (200,000) مائتي ألف دولار أمريكي.",
+     "check": [
+      "(200,000) مائتي ألف دولار أمريكي",
+      "(1,000,000) مليون دولار أمريكي"
+     ]
+    },
+    {
+     "url": "https://www.moj.gov.qa/ar/e-services/alhswl-ly-mwafqt-aqamt-qaryt",
+     "title": "الحصول على موافقة إقامة عقارية",
+     "publisher": "Ministry of Justice (moj.gov.qa)",
+     "language": "ar",
+     "where": "Service description and fees",
+     "quote_ar": "تهدف هذه الخدمة إلى تقديم طلب للموافقة على إقامة عقارية لغير القطريين في مناطق معينة، وذلك للمتعاملين من الأفراد.",
+     "check": [
+      "الحصول على موافقة إقامة عقارية",
+      "إدارة التسجيل العقاري"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "high",
+   "note": "The US dollar figures are the authorities' own equivalents; the decision states riyals only. The Ministry of Interior permit fee was not found. Nothing says whether a mortgaged or off-plan property qualifies. Page slips: the Ministry of Justice Arabic page writes \"3,650 ريال\" in one bullet and Aqarat writes \"(730)\" and \"(200)\" in one. Aqarat's FAQ says \"five years renewable\"; the amended law says renewed automatically."
+  },
+  {
+   "id": "qa.mortgage.non_resident",
+   "country": "qatar",
+   "topic": "mortgage.non_resident",
+   "status": "current",
+   "headline_en": "Non-residents: 60%, 20 years",
+   "headline_ar": "غير المقيمين: 60% و20 سنة",
+   "summary_en": "Central bank caps name non-residents: 60% loan-to-value, 20 years (15 above QAR 10m), ready investment property only; residents 75% or 70%, 25 years.",
+   "summary_ar": "تعليمات المصرف المركزي تذكر غير المقيمين: 60% من قيمة العقار ولمدة 20 سنة (15 سنة فوق 10 ملايين ريال) للعقارات الجاهزة الاستثمارية فقط.",
+   "value": {
+    "names_non_residents": true,
+    "own_home_individuals_ready_or_under_construction": {
+     "threshold_QAR": 6000000,
+     "citizens": {
+      "ltv_percent_up_to_threshold": 80,
+      "ltv_percent_above": 75,
+      "max_term_years": 30
+     },
+     "residents": {
+      "ltv_percent_up_to_threshold": 75,
+      "ltv_percent_above": 70,
+      "max_term_years": 25
+     },
+     "non_residents": "no column: this table covers citizens and residents only"
+    },
+    "ready_property_for_investment_or_commercial_use_repaid_mainly_from_property_income": {
+     "threshold_QAR": 10000000,
+     "citizens_and_national_companies": {
+      "ltv_percent_up_to_threshold": 75,
+      "ltv_percent_above": 70,
+      "max_term_years": 25
+     },
+     "residents_individuals_and_companies": {
+      "ltv_percent_up_to_threshold": 70,
+      "ltv_percent_above": 65,
+      "max_term_years": 25
+     },
+     "non_residents": {
+      "ltv_percent_up_to_threshold": 60,
+      "ltv_percent_above": 60,
+      "max_term_years_up_to_threshold": 20,
+      "max_term_years_above": 15
+     }
+    },
+    "under_construction_for_investment_or_commercial_use": {
+     "citizens_and_national_companies": {
+      "ltv_percent": 60,
+      "max_term_years": 20
+     },
+     "residents_individuals_and_companies": {
+      "ltv_percent": 50,
+      "max_term_years": 15
+     },
+     "non_residents": "no column",
+     "grace_period_max_years": 3
+    },
+    "debt_burden_cap": {
+     "applies_when": "salary is one of the repayment sources",
+     "qataris": "75% of basic salary plus social allowance",
+     "non_qataris": "50% of total salary",
+     "counts": "all deductions for all obligations of the customer across the banking system"
+    },
+    "non_resident_extra_rules": [
+     "the bank must verify repayment sources transferred to the bank that cover the instalments",
+     "if the customer obtains permanent residence in Qatar through owning the property, the bank may extend the term to the one available to residents"
+    ],
+    "nature_of_caps": "regulatory maximums; each bank sets its own limits inside them",
+    "valuation": "by an officially approved valuer, at least every two years; for off-plan purchases the value may not exceed the contract price",
+    "bank_level_cap": "total real estate finance risk may not exceed 150% of the capital base",
+    "national_company_means": "at least 51% owned by Qatari partners; other companies count as residents"
+   },
+   "conditions": "Applies to banks and their subsidiaries inside Qatar for property in Qatar. For a non-resident the only category with a stated cap is finance of ready property for investment or commercial purposes; own-home and under-construction finance have no non-resident column.",
+   "effective_from": null,
+   "effective_from_basis": "Not printed: the section says it applies \"from its date\" and cites Circular 85/2010 of 19 October 2010 merged with Circulars 90/2010, 10/2011 and 7/2023 (3 July 2023), in the December 2023 edition published as \"Instructions To Banks 2024\".",
+   "effective_to": null,
+   "law": "Qatar Central Bank, Instructions of the Banking Supervision Department (December 2023 edition), Credit Risk, Fourth: Controls and risks of real estate finance (Circular 85/2010 as merged with Circulars 90/2010, 10/2011 and 7/2023)",
+   "article": "Third: controls on granting real estate finance, tables 1-3; Fifth: general instructions, items 1-5",
+   "sources": [
+    {
+     "url": "https://www.qcb.gov.qa/Documents/BankInstructions2024/AR/0095-0100.pdf",
+     "title": "تعليمات إدارة الإشراف على البنوك (ديسمبر 2023) - المخاطر الائتمانية - رابعاً: ضوابط ومخاطر التمويل العقاري",
+     "publisher": "Qatar Central Bank (qcb.gov.qa)",
+     "language": "ar",
+     "where": "pp. 95-100 of the book; tables under \"ثالثاً: ضوابط منح التمويل العقاري\" on p. 97; general instructions items 1 and 3 on p. 98. The quote was typed from the page image",
+     "quote_ar": "فيما يتعلق بتمويل العقارات الجاهزة لغير المقيمين، يجب على البنوك التحقق من توافر مصادر سداد محولة للبنك لتغطية أقساط التمويل وفي حالة حصول العميل على إقامة دائمة بقطر نتيجة تملكه للعقار يمكن للبنك تمديد مدة التمويل لتكون مماثلة للمدة المتاحة للمقيمين.",
+     "check": [
+      "غير المقيمين",
+      "ضوابط التمويل العقاري"
+     ]
+    },
+    {
+     "url": "https://www.qcb.gov.qa/ar/pages/instructionstobanks2024.aspx",
+     "title": "Instructions To Banks 2024 (index of the book, Arabic)",
+     "publisher": "Qatar Central Bank (qcb.gov.qa)",
+     "language": "ar",
+     "where": "Index entry \"رابعاً: ضوابط ومخاطر التمويل العقاري\" linking to 0095-0100.pdf; the edition cover (000i.pdf) reads December 2023, first edition",
+     "check": [
+      "ضوابط ومخاطر التمويل العقاري",
+      "Instructions To Banks 2024"
+     ]
+    },
+    {
+     "url": "https://www.qcb.gov.qa/Documents/BankInstructions/EN/07-01.pdf",
+     "title": "Instructions to Banks, Fifteenth Edition September 2013, Part (VII) Instructions of Supervision and Control",
+     "publisher": "Qatar Central Bank (qcb.gov.qa)",
+     "language": "en",
+     "where": "Item 11 \"Controls on Real Estate Finance\", book pp. 196-199 (older edition, for comparison only)",
+     "check": [
+      "Controls on Real Estate Finance",
+      "Fifteenth Edition September 2013"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "medium",
+   "note": "Values were read from the page image. No official English text of the December 2023 edition could be read (the English index needs a login). No newer edition or circular on real estate finance was found on qcb.gov.qa, but the site has no searchable circular list, so a later circular cannot be ruled out. Which circular introduced the present tables is not stated; 7/2023 is the only recent one cited."
+  }
+ ]
+}

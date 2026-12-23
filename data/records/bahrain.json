@@ -1,0 +1,1026 @@
+{
+ "country": "bahrain",
+ "records": [
+  {
+   "id": "bh.own.foreigners",
+   "country": "bahrain",
+   "topic": "own.foreigners",
+   "status": "current",
+   "headline_en": "Listed areas: zones A-C and 19 projects",
+   "headline_ar": "مناطق محددة: الفئات أ وب وج و19 مشروعاً",
+   "summary_en": "Foreigners may own homes only in listed areas: residential-building zones A, B, C and 19 named projects. GCC nationals are treated as Bahrainis.",
+   "summary_ar": "يتملك غير البحرينيين في مناطق محددة فقط: مناطق العمارات السكنية (أ) و(ب) و(ج) و19 مشروعاً مسمى. ومواطنو دول مجلس التعاون يعاملون كالبحرينيين.",
+   "value": {
+    "gcc_nationals": {
+     "treated_as_citizens": true,
+     "where": "anywhere a Bahraini may own",
+     "basis": "Legislative Decree 40 of 1999, Article 1"
+    },
+    "foreign_individuals": {
+     "may_own": true,
+     "where": "designated areas only",
+     "resident_vs_non_resident": "the instruments do not distinguish residents from non-residents",
+     "modes": "any lawful mode of disposal, or inheritance"
+    },
+    "foreign_companies": {
+     "may_own": true,
+     "where": "the same designated areas",
+     "condition": "owning real estate must be among the objects of the legal person, or its board must resolve to approve the ownership",
+     "wholly_foreign_owned_licensed_companies": "may also own for economic projects in those areas and, for licensed industrial activity, in industrial areas; the property must be allotted to the permitted activity and its area must suit it"
+    },
+    "platinum_residency_holders": {
+     "may_own_outside_designated_areas": true,
+     "exception": "areas to be named by a decision of the Minister of Justice, Islamic Affairs and Waqf (that decision was not located)"
+    },
+    "form_of_right": "ownership (freehold)",
+    "term_years": null,
+    "designated_areas": {
+     "zone_classes": [
+      "residential-building zones class A",
+      "residential-building zones class B",
+      "residential-building zones class C"
+     ],
+     "zone_classes_count": 3,
+     "named_projects_count": 19,
+     "named_projects": {
+      "capital_governorate": [
+       "Bahrain Bay",
+       "Bahrain Harbour",
+       "Reef Island",
+       "Water Garden City",
+       "Manama Lagoon",
+       "Bahrain Marina",
+       "Jawhara Market",
+       "Nurana Island"
+      ],
+      "muharraq_governorate": [
+       "Diyar Al Muharraq",
+       "Amwaj Islands",
+       "Dilmunia",
+       "Investment Gateway, Bahrain",
+       "Muharraq Lagoon"
+      ],
+      "northern_governorate": [
+       "Marsa Al Seef"
+      ],
+      "southern_governorate": [
+       "Durrat Al Bahrain",
+       "Riffa Views",
+       "Danat Al Bahrain",
+       "Nuun Bahrain Project",
+       "Bilaj Al Jazayer"
+      ]
+     },
+     "boundaries": "as drawn on the maps annexed to Decision 43/2003 (maps replaced in 2023 and, for three of them, in 2025)"
+    },
+    "limits": {
+     "number_of_homes": null,
+     "area": null,
+     "value": null,
+     "note": "no limit on number, area or value for individuals in the instruments read"
+    },
+    "licence_or_approval": "none named for individuals; the purchase must follow the Property Registration Law",
+    "sanction": "a disposal that breaches the law is void and may not be registered"
+   },
+   "conditions": "Applies to every non-Bahraini, natural or legal person, who is not a GCC national. Outside the listed areas a non-Bahraini may not own, except holders of the Platinum Residency. The 2023 text names the zones as residential-building zones A, B and C; the legend of the 2025 gazette map labels them mixed-use building zones A, B, C and C* with commercial use.",
+   "effective_from": "2025-04-25",
+   "effective_from_basis": "Decision 27 of 2025 was published in Official Gazette issue 3807 of 24 April 2025 and applies from the day after publication (Article 3); the zone-and-table structure dates from Decision 38 of 2023 and the law from 2001.",
+   "effective_to": null,
+   "law": "Legislative Decree No. 2 of 2001 on ownership of built property and land by non-Bahrainis; Prime Minister Decision No. 43 of 2003 as amended by Decisions No. 38 of 2023, No. 48 of 2023 and No. 27 of 2025; Legislative Decree No. 40 of 1999 (GCC nationals)",
+   "article": "LD 2/2001 Articles 1-3; Decision 43/2003 Article 1 (as replaced in 2023, with the annexed table as amended in 2025), Articles 2-3; LD 40/1999 Article 1",
+   "sources": [
+    {
+     "url": "https://www.lloc.gov.bh/Legislation/HTM/L0201",
+     "title": "مرسوم بقانون رقم (2) لسنة 2001 بشأن تملك غير البحرينيين للعقارات المبنية والأراضي",
+     "publisher": "Legislation and Legal Opinion Commission (LLOC), Kingdom of Bahrain",
+     "language": "ar",
+     "doc_date": "2001-01-16",
+     "where": "Article 1 (also Articles 2, 3, 5); doc_date is the date of issue",
+     "quote_ar": "مع عدم الإخلال بحق مواطني دول مجلس التعاون لدول الخليج العربية في تملك العقارات المبنية والأراضي ، يجوز لغير البحرينيـين سواء أكانوا أشخاصا طبيعيين أو اعتباريين تملك العقارات المبنية والأراضي في دولة البحرين بإحدى طرق التصرف المقررة قانوناً أو بالميراث ، وذلك في المناطق وبالشروط التي يصدر بها قرار من مجلس الوزراء",
+     "check": [
+      "بشأن تملك غير البحرينيين للعقارات المبنية والأراضي",
+      "بإحدى طرق التصرف المقررة قانوناً أو بالميراث"
+     ]
+    },
+    {
+     "url": "https://www.lloc.gov.bh/Legislation/HTM/RCAB3823",
+     "title": "قرار رئيس مجلس الوزراء رقم (38) لسنة 2023 بتعديل المادة الأولى من القرار رقم (43) لسنة 2003",
+     "publisher": "Legislation and Legal Opinion Commission (LLOC), Kingdom of Bahrain",
+     "language": "ar",
+     "doc_date": "2023-04-20",
+     "where": "Article 1 (new first paragraph of Article 1 of Decision 43/2003); doc_date is the date of issue and of the gazette issue",
+     "quote_ar": "لا يُسمح لغير البحرينيين، سواءً كانوا أشخاصاً طبيعيين أو اعتباريين، بتمَلُّك العقارات المبنية والأراضي إلا في المناطق الآتية:",
+     "check": [
+      "قرار رقم (38) لسنة 2023",
+      "مناطق العمارات السكنية فئة (أ) و(ب) و(ج)"
+     ]
+    },
+    {
+     "url": "https://www.lloc.gov.bh/PDF/RCAB3823.pdf",
+     "title": "قرار رقم (38) لسنة 2023: الجريدة الرسمية العدد 3671 (النص وجدول المناطق والمشاريع الاستثمارية والسياحية والخرائط)",
+     "publisher": "Legislation and Legal Opinion Commission (LLOC), Kingdom of Bahrain",
+     "language": "ar",
+     "doc_date": "2023-04-20",
+     "where": "Official Gazette issue 3671 of Thursday 20 April 2023, pages 6-13; the table of 18 projects is on gazette page 8 (PDF page 3); maps on PDF pages 4-8",
+     "check": [
+      "3671",
+      "Bahrain Bay",
+      "Dilmunia",
+      "Marsa Al Seef",
+      "Riffa Views"
+     ]
+    },
+    {
+     "url": "https://www.lloc.gov.bh/Legislation/HTM/RCAB2725",
+     "title": "قرار رئيس مجلس الوزراء رقم (27) لسنة 2025 بتعديل بعض أحكام القرار رقم (43) لسنة 2003",
+     "publisher": "Legislation and Legal Opinion Commission (LLOC), Kingdom of Bahrain",
+     "language": "ar",
+     "doc_date": "2025-04-20",
+     "where": "Article 1 (maps replaced) and Article 2 (new item 5 under \"Fourth: Southern Governorate\" of the table); doc_date is the date of issue",
+     "quote_ar": "يُضاف بند جديد برقم (5) إلى (رابعاً) من جدول المناطق والمشاريع الاستثمارية والسياحية المرافق للقرار رقم (43) لسنة 2003 بشأن تملك غير البحرينيين للعقارات المبنية والأراضي في مملكة البحرين، نصه الآتي:",
+     "check": [
+      "قرار رقم (27) لسنة 2025",
+      "BILAJ AL JAZAYER"
+     ]
+    },
+    {
+     "url": "https://www.slrb.gov.bh/uploads/____27_1.pdf",
+     "title": "قرار رقم (27) لسنة 2025: الجريدة الرسمية العدد 3807 (النص والخرائط)",
+     "publisher": "Survey and Land Registration Bureau (SLRB), Kingdom of Bahrain",
+     "language": "ar",
+     "doc_date": "2025-04-24",
+     "where": "Official Gazette issue 3807 of Thursday 24 April 2025, pages 191-194; map legend on page 192 (the text layer is damaged: read from the page image)",
+     "check": [
+      "3807",
+      "BILAJ AL JAZAYER"
+     ]
+    },
+    {
+     "url": "https://www.lloc.gov.bh/Legislation/HTM/RCAB4823",
+     "title": "قرار رئيس مجلس الوزراء رقم (48) لسنة 2023 بتعديل المادة الأولى من القرار رقم (43) لسنة 2003",
+     "publisher": "Legislation and Legal Opinion Commission (LLOC), Kingdom of Bahrain",
+     "language": "ar",
+     "doc_date": "2023-06-26",
+     "where": "Article 1 (new paragraph added to Article 1 of Decision 43/2003). Gazette issue 3685 of Monday 26 June 2023. LLOC also publishes an English translation for guidance",
+     "quote_ar": "لحاملي الإقامة البلاتينية بالإضافة إلى تملك العقارات المنصوص عليها في هذا القرار، تملك العقارات غير المنصوص عليها فيه، وذلك باستثناء المناطق التي يصدر بتحديدها قرار من وزير العدل والشئون الإسلامية والأوقاف بعد موافقة ولي العهد رئيس مجلس الوزراء.",
+     "check": [
+      "لحاملي الإقامة البلاتينية",
+      "قرار رقم (٤٨) لسنة 2023"
+     ]
+    },
+    {
+     "url": "https://www.lloc.gov.bh/FullEn/RCAB4823.docx",
+     "title": "Decision No. (48) of 2023 amending Article One of Decision No. (43) of 2003 regarding the Ownership by Non-Bahrainis of Built Properties and Land in the Kingdom of Bahrain (LLOC English version)",
+     "publisher": "Legislation and Legal Opinion Commission (LLOC), Kingdom of Bahrain",
+     "language": "en",
+     "doc_date": "2023-06-26",
+     "where": "Article One. Translation published by LLOC for guidance (\"Published on the website on May 2024\"); its disclaimer says the Arabic gazette text is the official one",
+     "quote_en": "Holders of platinum residency, in addition to owning the properties stipulated in this Decision, may own the properties not stipulated therein, with the exception of the areas to be determined by a decision of the Minister of Justice, Islamic Affairs and Waqf after the approval of the Crown Prince, Prime Minister",
+     "check": [
+      "Holders of platinum residency",
+      "Decision No. (48) of 2023"
+     ]
+    },
+    {
+     "url": "https://www.lloc.gov.bh/Legislation/HTM/RCAB4303",
+     "title": "قرار رئيس مجلس الوزراء رقم (43) لسنة 2003 بشأن تملك غير البحرينيين للعقارات المبنية والأراضي في مملكة البحرين",
+     "publisher": "Legislation and Legal Opinion Commission (LLOC), Kingdom of Bahrain",
+     "language": "ar",
+     "doc_date": "2003-08-11",
+     "where": "Articles 2 and 3 (Article 1 is shown here as issued in 2003, before the 2023 and 2025 amendments); doc_date is the date of issue",
+     "quote_ar": "يشترط لتملك غير البحرينيين للعقارات المبنية، بما في ذلك الشقق، والأراضي بالمناطق المشار إليها في المادة السابقة ما يلي:",
+     "check": [
+      "قرار رقم (43) لسنة 2003",
+      "أن يكون تملك العقارات"
+     ]
+    },
+    {
+     "url": "https://www.lloc.gov.bh/Legislation/HTM/L4099",
+     "title": "مرسوم بقانون رقم (40) لسنة 1999 بشأن تملك مواطني دول مجلس التعاون لدول الخليج العربية للعقارات المبنية والأراضي في دولة البحرين",
+     "publisher": "Legislation and Legal Opinion Commission (LLOC), Kingdom of Bahrain",
+     "language": "ar",
+     "doc_date": "1999-11-17",
+     "where": "Article 1; doc_date is the date of issue",
+     "quote_ar": "يجوز لمواطني دول مجلس التعاون لدول الخليج العربية تملك العقارات المبنية والأراضي في دولة البحرين بأي من طرق التصرف المقررة قانوناً أو بالوصية أو الميراث ، ويعاملون في هذا الشأن معاملة المواطنين البحرينيين.",
+     "check": [
+      "مرسوم بقانون رقم (40) لسنة 1999",
+      "معاملة المواطنين البحرينيين"
+     ]
+    },
+    {
+     "url": "https://www.slrb.gov.bh/ar/e-services-foreigner-ownership-area",
+     "title": "مناطق تملك الأجانب",
+     "publisher": "Survey and Land Registration Bureau (SLRB), Kingdom of Bahrain",
+     "language": "ar",
+     "doc_date": "2025-07-03",
+     "where": "Whole page: links to five map PDFs (all governorates, Capital, Muharraq, Northern, Southern); page says content last updated 3 July 2025",
+     "check": [
+      "تملك الأجانب بالمحافظات",
+      "يُسمح لغير البحرينيين بتملك العقارات فيها"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "high",
+   "note": "The 19 project names are from the bilingual table in the gazette (18 in 2023 plus one added in 2025); the three zone classes follow the 2023 text. LLOC shows Decision 43/2003 as issued, so the current text was assembled from each amendment. The SLRB FAQ page still cites only Decisions 5 of 2001 and 43 of 2003. Earlier area decisions (8 of 2006, 13 of 2011) predate the 2023 list and were not read."
+  },
+  {
+   "id": "bh.own.foreigners.was",
+   "country": "bahrain",
+   "topic": "own.foreigners",
+   "status": "replaced",
+   "summary_en": "Before 25 April 2025 the table of named projects open to non-Bahraini owners had 18 entries; Bilaj Al Jazayer was not on it.",
+   "summary_ar": "قبل 25 أبريل 2025 كان جدول المشاريع المسموح فيها بتملك غير البحرينيين يضم 18 مشروعاً، ولم يكن بلاج الجزائر من بينها.",
+   "value": {
+    "zone_classes": [
+     "residential-building zones class A",
+     "residential-building zones class B",
+     "residential-building zones class C"
+    ],
+    "named_projects_count": 18,
+    "named_projects": {
+     "capital_governorate": [
+      "Bahrain Bay",
+      "Bahrain Harbour",
+      "Reef Island",
+      "Water Garden City",
+      "Manama Lagoon",
+      "Bahrain Marina",
+      "Jawhara Market",
+      "Nurana Island"
+     ],
+     "muharraq_governorate": [
+      "Diyar Al Muharraq",
+      "Amwaj Islands",
+      "Dilmunia",
+      "Investment Gateway, Bahrain",
+      "Muharraq Lagoon"
+     ],
+     "northern_governorate": [
+      "Marsa Al Seef"
+     ],
+     "southern_governorate": [
+      "Durrat Al Bahrain",
+      "Riffa Views",
+      "Danat Al Bahrain",
+      "Nuun Bahrain Project"
+     ]
+    },
+    "change": "Decision 27 of 2025 added item 5 (Bilaj Al Jazayer) under the Southern Governorate and replaced three of the annexed maps (general, Muharraq, Southern)"
+   },
+   "conditions": "Same rule as the current record; only the table and maps differ.",
+   "effective_from": "2023-04-21",
+   "effective_from_basis": "Decision 38 of 2023, Article 3: in force the day after publication; published in Official Gazette issue 3671 of 20 April 2023",
+   "effective_to": "2025-04-24",
+   "law": "Prime Minister Decision No. 43 of 2003 as amended by Decision No. 38 of 2023 (and No. 48 of 2023), before Decision No. 27 of 2025",
+   "article": "Decision 43/2003 Article 1 and the annexed table as inserted by Decision 38/2023",
+   "sources": [
+    {
+     "url": "https://www.lloc.gov.bh/Legislation/HTM/RCAB3823",
+     "title": "قرار رئيس مجلس الوزراء رقم (38) لسنة 2023 بتعديل المادة الأولى من القرار رقم (43) لسنة 2003",
+     "publisher": "Legislation and Legal Opinion Commission (LLOC), Kingdom of Bahrain",
+     "language": "ar",
+     "doc_date": "2023-04-20",
+     "where": "Article 1 (new first paragraph of Article 1 of Decision 43/2003); doc_date is the date of issue and of the gazette issue",
+     "quote_ar": "لا يُسمح لغير البحرينيين، سواءً كانوا أشخاصاً طبيعيين أو اعتباريين، بتمَلُّك العقارات المبنية والأراضي إلا في المناطق الآتية:",
+     "check": [
+      "قرار رقم (38) لسنة 2023",
+      "مناطق العمارات السكنية فئة (أ) و(ب) و(ج)"
+     ]
+    },
+    {
+     "url": "https://www.lloc.gov.bh/PDF/RCAB3823.pdf",
+     "title": "قرار رقم (38) لسنة 2023: الجريدة الرسمية العدد 3671 (النص وجدول المناطق والمشاريع الاستثمارية والسياحية والخرائط)",
+     "publisher": "Legislation and Legal Opinion Commission (LLOC), Kingdom of Bahrain",
+     "language": "ar",
+     "doc_date": "2023-04-20",
+     "where": "Official Gazette issue 3671 of Thursday 20 April 2023, pages 6-13; the table of 18 projects is on gazette page 8 (PDF page 3); maps on PDF pages 4-8",
+     "check": [
+      "3671",
+      "Bahrain Bay",
+      "Dilmunia",
+      "Marsa Al Seef",
+      "Riffa Views"
+     ]
+    },
+    {
+     "url": "https://www.lloc.gov.bh/Legislation/HTM/RCAB2725",
+     "title": "قرار رئيس مجلس الوزراء رقم (27) لسنة 2025 بتعديل بعض أحكام القرار رقم (43) لسنة 2003",
+     "publisher": "Legislation and Legal Opinion Commission (LLOC), Kingdom of Bahrain",
+     "language": "ar",
+     "doc_date": "2025-04-20",
+     "where": "Article 1 (maps replaced) and Article 2 (new item 5 under \"Fourth: Southern Governorate\" of the table); doc_date is the date of issue",
+     "quote_ar": "يُضاف بند جديد برقم (5) إلى (رابعاً) من جدول المناطق والمشاريع الاستثمارية والسياحية المرافق للقرار رقم (43) لسنة 2003 بشأن تملك غير البحرينيين للعقارات المبنية والأراضي في مملكة البحرين، نصه الآتي:",
+     "check": [
+      "قرار رقم (27) لسنة 2025",
+      "BILAJ AL JAZAYER"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "high",
+   "note": "The end date is the day before Decision 27 of 2025 took effect (25 April 2025)."
+  },
+  {
+   "id": "bh.fee.purchase",
+   "country": "bahrain",
+   "topic": "fee.purchase",
+   "status": "current",
+   "headline_en": "2% of value; 1.7% within 60 days",
+   "headline_ar": "2% من القيمة؛ 1.7% خلال 60 يوماً",
+   "summary_en": "Registering a purchase costs 2% of the property value; 15% of the fee is taken off (1.7% net) if registered within 60 days of the sale.",
+   "summary_ar": "رسم تسجيل عقد البيع 2% من قيمة العقار، ويخصم 15% من الرسم (فيصبح 1.7%) إذا تم التسجيل خلال 60 يوماً من البيع.",
+   "value": {
+    "rate_percent": 2,
+    "base": "value of the property at the time the contract is notarised; the registry checks the true value and a committee may re-assess it if it is above the stated price",
+    "discount": {
+     "percent_of_fee": 15,
+     "net_rate_percent": 1.7,
+     "condition_law_art_50": "registration within 60 days of the date of the sale",
+     "condition_law_art_34": "notarised deed presented for registration within two months of notarisation",
+     "condition_slrb_page": "application submitted within sixty days of the notarisation of the sale contract",
+     "extension": "the President of the Bureau may extend the period by two more months, by reasoned decision, for accepted excuses"
+    },
+    "who_pays": "not stated in the law for a sale (for an exchange the law makes both parties jointly liable)",
+    "minimum": null,
+    "payment": "in advance, before any step is taken",
+    "late_registration": "applications are not accepted after one year from notarisation unless a final judgment orders registration",
+    "related_fixed_fees_bhd": {
+     "mortgage_registration": 5,
+     "mortgage_release": 5,
+     "copy_of_title_deed": 5,
+     "application_form": 1
+    },
+    "currency": "BHD"
+   },
+   "conditions": "Same fee for citizens and foreigners; the law has no separate rate for non-Bahrainis. The 1.7% figure is SLRB's way of stating 2% less 15%. Gifts between spouses and relatives to the fourth degree pay a fixed BHD 5; other gifts above BHD 50,000 pay 2%.",
+   "effective_from": "2014-01-01",
+   "effective_from_basis": "Law 13 of 2013, Article 3 of the issuing articles: in force from the first day of the month that follows six months after publication in the supplement to Official Gazette issue 3110 of 27 June 2013 (date computed from that rule).",
+   "effective_to": null,
+   "law": "Property Registration Law issued by Law No. 13 of 2013; SLRB service fees page",
+   "article": "Article 50 (First); Article 34 (third paragraph); Articles 51, 53, 54, 55",
+   "sources": [
+    {
+     "url": "https://www.lloc.gov.bh/Legislation/HTM/K1313",
+     "title": "قانون رقم (13) لسنة 2013 بإصدار قانون التسجيل العقاري",
+     "publisher": "Legislation and Legal Opinion Commission (LLOC), Kingdom of Bahrain",
+     "language": "ar",
+     "doc_date": "2013-06-18",
+     "where": "Article 50 (First) of the attached law; also Articles 34, 51, 53, 54, 55, 59; Article 3 of the issuing law (entry into force); doc_date is the date of issue",
+     "quote_ar": "أولاً : رسم قيد عقد البيع 2% (اثنان بالمائة) من قيمة العقار، ويخصم 15% من رسم قيد العقد إذا تم القيد خلال 60 يوماً من تاريخ إجراء البيع.",
+     "check": [
+      "قانون رقم (13) لسنة 2013",
+      "(اثنان بالمائة) من قيمة العقار",
+      "خلال 60 يوماً"
+     ]
+    },
+    {
+     "url": "https://www.lloc.gov.bh/Legislation/HTM/K1313",
+     "title": "قانون رقم (13) لسنة 2013 بإصدار قانون التسجيل العقاري",
+     "publisher": "Legislation and Legal Opinion Commission (LLOC), Kingdom of Bahrain",
+     "language": "ar",
+     "doc_date": "2013-06-18",
+     "where": "Article 34, third paragraph (15% reduction if the notarised deed is presented within two months; extension by the President of the Bureau)",
+     "quote_ar": "ويخفض رسم قيد المحرر في السجل العقاري بنسبة 15% (خمسة عشر بالمائة) إذا قدم المحرر الموثق لقيده في السجل خلال شهرين من تاريخ توثيقه، وللرئيس بقرار مسبب مد هذه المدة شهرين آخرين إذا أُبديت أعذار مقبولة.",
+     "check": [
+      "خلال شهرين من تاريخ توثيقه"
+     ]
+    },
+    {
+     "url": "https://www.slrb.gov.bh/uploads/law2013_2.pdf",
+     "title": "قانون رقم (13) لسنة 2013 بإصدار قانون التسجيل العقاري (نسخة الجريدة الرسمية)",
+     "publisher": "Survey and Land Registration Bureau (SLRB), Kingdom of Bahrain",
+     "language": "ar",
+     "doc_date": "2013-06-27",
+     "where": "Supplement to Official Gazette issue 3110 of Thursday 27 June 2013, pages 5-25 (scanned pages); Article 50 on gazette page 21, Article 34 on pages 16-17; doc_date is the gazette date",
+     "check": [
+      "3110"
+     ]
+    },
+    {
+     "url": "https://www.slrb.gov.bh/ar/services-fees",
+     "title": "رسوم الخدمات",
+     "publisher": "Survey and Land Registration Bureau (SLRB), Kingdom of Bahrain",
+     "language": "ar",
+     "doc_date": "2025-09-30",
+     "where": "Table \"رسوم التسجيل العقاري\", first row (fee for registering a sale contract); page says content last updated 30 September 2025",
+     "quote_ar": "يحصل رسم وقدرة 2% من قيمة العقار مع التخفيض الى 1.7 % في حال تم تقديم طلب التسجيل خلال ستين يوماً من تاريخ توثيق عقد البيع.",
+     "check": [
+      "رسم خدمة تسجيل عقد بيع",
+      "1.7 %",
+      "رسم خدمة تسجيل عقد رهن"
+     ]
+    },
+    {
+     "url": "https://www.slrb.gov.bh/en/services-fees",
+     "title": "Services Fees",
+     "publisher": "Survey and Land Registration Bureau (SLRB), Kingdom of Bahrain",
+     "language": "en",
+     "doc_date": "2025-09-30",
+     "where": "Table of land registration fees, first row (sale contract registration)",
+     "quote_en": "A fee of 2% of the property value is collected, reduced to 1.7% if the registration application is submitted within 60 days of the date of notarization of the sales contract.",
+     "check": [
+      "reduced to 1.7%",
+      "2% of the property value"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "high",
+   "note": "Three wordings of the same discount: Article 50 counts 60 days from the sale, Article 34 two months from notarisation, the SLRB page sixty days from notarisation of the sale contract. SLRB lists an e-service to extend the period on the reduced terms; its page body was empty when read. Decision 67 of 2025 amended the executive regulation without touching fees. Notary fees are not covered."
+  },
+  {
+   "id": "bh.tax.purchase",
+   "country": "bahrain",
+   "topic": "tax.purchase",
+   "status": "current",
+   "headline_en": "No VAT on homes; no stamp duty found",
+   "headline_ar": "لا قيمة مضافة على المساكن ولا دمغة",
+   "summary_en": "No VAT on buying a home: sale and lease of real estate are VAT-exempt (standard VAT rate 10%). No stamp duty or transfer tax instrument was found.",
+   "summary_ar": "لا قيمة مضافة على شراء المسكن: بيع العقارات وتأجيرها معفيان من القيمة المضافة (النسبة الأساسية 10%). ولم نجد ضريبة دمغة أو ضريبة على التصرفات العقارية.",
+   "value": {
+    "vat": {
+     "standard_rate_percent": 10,
+     "standard_rate_since": "2022-01-01",
+     "previous_rate_percent": 5,
+     "sale_of_real_estate": "exempt (residential, commercial, bare or partly developed land)",
+     "lease_of_real_estate": "exempt",
+     "construction_of_new_buildings": "zero-rated (0%)",
+     "taxed_at_standard_rate": "hotel stays, serviced apartments, services charged separately from the rent or price (management, utilities and similar)",
+     "input_tax": "a seller cannot deduct input VAT on costs that relate to exempt real estate supplies"
+    },
+    "stamp_duty": "no instrument found",
+    "real_estate_transaction_tax": "no instrument found; the charge on a purchase is the registration fee (see fee.purchase)"
+   },
+   "conditions": "The exemption covers the sale itself for any buyer, citizen or foreigner. Services around the purchase that a VAT-registered supplier charges separately (for example brokerage or legal fees) are outside the exemption; their treatment was not researched here.",
+   "effective_from": "2019-01-01",
+   "effective_from_basis": "VAT Law in force from 1 January 2019 (Article 4 of Legislative Decree 48 of 2018); the 10% standard rate applies from 1 January 2022 (Law 33 of 2021, Article 5)",
+   "effective_to": null,
+   "law": "VAT Law issued by Legislative Decree No. 48 of 2018, as amended by Law No. 33 of 2021; NBR VAT Real Estate Guide, version 1.7 (updated 20 December 2026)",
+   "article": "VAT Law Article 55 (exemption), Article 53 item 11 (new buildings), Article 3 (rate); NBR guide sections 1.1, 1.2 and 2.2 (the guide also cites Article 82 of the Executive Regulations)",
+   "sources": [
+    {
+     "url": "https://www.lloc.gov.bh/Legislation/HTM/L4818",
+     "title": "مرسوم بقانون رقم (48) لسنة 2018 بإصدار قانون ضريبة القيمة المضافة",
+     "publisher": "Legislation and Legal Opinion Commission (LLOC), Kingdom of Bahrain",
+     "language": "ar",
+     "doc_date": "2018-10-05",
+     "where": "Article 55 of the attached law (exemption for sale or lease of bare land and buildings); Article 53 item 11 (construction of new buildings at zero rate); Article 4 of the issuing decree (in force 1 January 2019). The LLOC page shows the law as issued (5% in Article 3)",
+     "quote_ar": "تُعفَى من الضريبة توريدات الأراضي الفضاء والمباني من خلال بيعها أو إيجارها",
+     "check": [
+      "مرسوم بقانون رقم (48) لسنة 2018",
+      "الأراضي الفضاء والمباني",
+      "تشييد المباني الجديدة"
+     ]
+    },
+    {
+     "url": "https://www.lloc.gov.bh/Legislation/HTM/K3321",
+     "title": "قانون رقم (33) لسنة 2021 بتعديل بعض أحكام قانون ضريبة القيمة المضافة",
+     "publisher": "Legislation and Legal Opinion Commission (LLOC), Kingdom of Bahrain",
+     "language": "ar",
+     "doc_date": "2021-12-18",
+     "where": "Article 3 (new first paragraph of Article 3 of the VAT Law: 10%) and Article 5 (applies from 1 January 2022); doc_date is the date of issue",
+     "quote_ar": "تُفرَض الضريبة بنسبة أساسية مقدارها (10%) من قيمة التوريد أو الاستيراد ما لم يرد نص خاص في هذا القانون بالإعفاء من الضريبة أو فرْضِها بنسبة الصفر بالمائة",
+     "check": [
+      "قانون رقم (33) لسنة 2021",
+      "مقدارها (10%)",
+      "أول يناير 2022"
+     ]
+    },
+    {
+     "url": "https://nbrproduserdata-ir.s3.eu-west-1.amazonaws.com/media/pAg5bwNwm9k5CgDIMJkqy3CyZJUdK7QSuMwECOYM.pdf",
+     "title": "الدليل الإرشادي العقاري (القيمة المضافة)، الإصدار 1.7",
+     "publisher": "National Bureau for Revenue (NBR), Kingdom of Bahrain",
+     "language": "ar",
+     "doc_date": "2026-12-20",
+     "where": "Section 1.1 (PDF page 7) and section 2.2 (PDF page 10); new buildings in section 1.2 (PDF page 8). The PDF is the file linked from https://www.nbr.gov.bh/publications/view/VAT_Real_Estate_Guide. Its text layer is out of order: the quote was read from the image of page 10",
+     "quote_ar": "يُعد بيع أو تأجير أو ترخيص العقارات الواقعة في مملكة البحرين توريدًا معفيًا من القيمة المضافة.",
+     "check": [
+      "www.nbr.gov.bh",
+      "1.7"
+     ]
+    },
+    {
+     "url": "https://www.nbr.gov.bh/publications/view/VAT_Real_Estate_Guide",
+     "title": "الدليل الإرشادي العقاري (صفحة الإصدار)",
+     "publisher": "National Bureau for Revenue (NBR), Kingdom of Bahrain",
+     "language": "ar",
+     "where": "Publication page with the download link (PDF, 1.60 MB, 48 pages)",
+     "check": [
+      "الدليل الإرشادي العقاري",
+      "تحميل الدليل الإرشادي"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "high",
+   "note": "No official sentence saying there is no stamp duty or real estate transaction tax was found; their absence is read from what the registry law and the tax authority publish. The VAT Executive Regulations (Article 82) were not read; the NBR guide was read instead, and by its own words it is not legally binding."
+  },
+  {
+   "id": "bh.tax.holding",
+   "country": "bahrain",
+   "topic": "tax.holding",
+   "status": "current",
+   "headline_en": "No yearly tax found; municipal fee on rent",
+   "headline_ar": "لا ضريبة سنوية؛ رسم بلدي 10% من الإيجار",
+   "summary_en": "No annual property tax or tax on rent. A monthly municipal fee applies: 10% of the monthly rent on leased premises; BHD 2-14 on an owner-occupied home.",
+   "summary_ar": "لا ضريبة سنوية على العقار ولا ضريبة على الإيجار. يُستحق رسم بلدي شهري: 10% من القيمة الإيجارية الشهرية للمواقع المؤجرة، ومن دينارين إلى 14 ديناراً لمسكن المالك.",
+   "value": {
+    "property_tax": "no instrument found",
+    "municipal_fee": {
+     "leased_premises_percent_of_monthly_rental_value": 10,
+     "leased_base": "the real monthly rental value accepted by the municipality",
+     "who_bears_it": "the occupier, citizen or resident, unless owner and occupier agree otherwise",
+     "collection": "monthly, inside the unified electricity and water bill",
+     "owner_occupied_unfurnished_home_bhd_per_month": {
+      "min": 2,
+      "max": 14,
+      "scope": "one home in which the owner lives, by built area and plot area",
+      "ministry_page_states": {
+       "min": 2,
+       "max": 11
+      }
+     },
+     "home_for_owner_dependants_bhd_per_month": {
+      "min": 5,
+      "max": 50
+     },
+     "unfurnished_home_leased_to_bahraini_family": "charged like an owner-occupied home",
+     "furnished_villa_or_flat_leased_over_one_month_rent_above_bhd_200": "fixed graded fee by class and number of rooms; 7% of monthly rent if the rent includes utilities and the fee (landlord pays); 7.5% if the tenant bears utilities and the fee",
+     "provisional_fee_bhd_per_month_when_no_lease_documents": {
+      "min": 10,
+      "max": 100
+     },
+     "not_charged": "unused bare land, and vacant buildings without an electricity meter, until occupied or connected"
+    },
+    "vacant_land_tax": "none found (unused bare land is outside the municipal fee)",
+    "income_tax_on_rent_non_resident_individual": "none: the only income tax law taxes companies that explore for, produce or refine oil and gas (46%)",
+    "withholding_tax_on_rent": "none found",
+    "currency": "BHD"
+   },
+   "conditions": "The 10% fee follows the tenancy, so a foreign owner who lets a home normally sees it paid by the tenant through the utility bill unless the lease says otherwise. The regulation ties the lower fixed fee to owner-occupiers and to unfurnished homes let to Bahraini families; it does not set a separate rate by the nationality of the owner.",
+   "effective_from": "2002",
+   "effective_from_basis": "Decision 16 of 2002 was issued on 3 June 2002 and applies from its publication in the Official Gazette (publication date not read)",
+   "effective_to": null,
+   "law": "Executive Regulations of the Municipalities Law (Legislative Decree No. 35 of 2001), issued by Prime Minister Decision No. 16 of 2002; Income Tax Law issued by Legislative Decree No. 22 of 1979",
+   "article": "Decision 16/2002 Articles 43, 44, 46, 47, 48, 49, 64, 66; Income Tax Law Article 2",
+   "sources": [
+    {
+     "url": "https://www.lloc.gov.bh/Legislation/HTM/RCAB1602",
+     "title": "قرار رقم (16) لسنة 2002 بإصدار اللائحة التنفيذية لقانون البلديات الصادر بالمرسوم بقانون رقم (35) لسنة 2001",
+     "publisher": "Legislation and Legal Opinion Commission (LLOC), Kingdom of Bahrain",
+     "language": "ar",
+     "doc_date": "2002-06-03",
+     "where": "Article 47 of the regulation (10% of the monthly rental value); also Articles 43, 44, 46, 48, 49, 64, 66; doc_date is the date of issue",
+     "quote_ar": "فيما لم يرد بشأنه نص خاص في هذه اللائحة, تكون الرسوم البلدية الشهرية المستحقة على جميع المواقع المؤجرة الخاضعة للرسم البلدي بواقع 10 ٪ من القيمة الإيجارية الشهرية الحقيقية التي تعتمدها البلدية للموقع المؤجر, أيا كانت طبيعة النشاط في ذلك الموقع وأيا كانت مدة الإيجار المحددة له.",
+     "check": [
+      "قرار رقم (16) لسنة 2002",
+      "بواقع 10 ٪ من القيمة الإيجارية الشهرية",
+      "ضمن القائمة الموحدة"
+     ]
+    },
+    {
+     "url": "https://www.lloc.gov.bh/Legislation/HTM/RCAB1602",
+     "title": "قرار رقم (16) لسنة 2002 بإصدار اللائحة التنفيذية لقانون البلديات",
+     "publisher": "Legislation and Legal Opinion Commission (LLOC), Kingdom of Bahrain",
+     "language": "ar",
+     "doc_date": "2002-06-03",
+     "where": "Article 46 (who bears the fee)",
+     "quote_ar": "يكون عبء الالتزام بأداء الرسوم البلدية على شاغل الموقع الخاضع للرسم سواء كان هذا الشاغل من المواطنين أو من المقيمين في الدولة ما لم يكن هناك اتفاق بين المالك والشاغل يقضى بغير ذلك.",
+     "check": [
+      "شاغل الموقع الخاضع للرسم"
+     ]
+    },
+    {
+     "url": "https://www.mun.gov.bh/newportal/ar/municipal-affairs/services/thdyth-hsab-alrswm-albldyt",
+     "title": "تحديث حساب الرسوم البلدية",
+     "publisher": "Ministry of Municipalities Affairs and Agriculture, Kingdom of Bahrain",
+     "language": "ar",
+     "doc_date": "2026-12-21",
+     "where": "FAQ items 3, 4 and 5 on the service page; page footer shows last update 2026-12-21",
+     "quote_ar": "تكون قيمة الرسوم البلدية الشهرية حسب مساحة البناء للعقار، بحيث لا يقل الرسم عن 2 دينار ولا يزيد على 11 دينار بحسب مساحة البناء والرسم البلدي المقابل لها.",
+     "check": [
+      "تحديث حساب الرسوم البلدية",
+      "لا يقل الرسم عن 2 دينار ولا يزيد على 11 دينار"
+     ]
+    },
+    {
+     "url": "https://www.lloc.gov.bh/Legislation/HTM/L2279",
+     "title": "مرسوم بقانون رقم (22) لسنة 1979 بشأن تعديل أحكام المرسوم رقم 80 لسنة 1955 وتعديلاته في شأن ضريبة الدخل",
+     "publisher": "Legislation and Legal Opinion Commission (LLOC), Kingdom of Bahrain",
+     "language": "ar",
+     "doc_date": "1979-11-28",
+     "where": "Article 2 of the attached Income Tax Law (who is taxed; the article goes on to cover refining); doc_date is the date of issue",
+     "quote_ar": "تفرض ضريبة دخل نسبتها ستة وأربعون في المائة ( 46 % ) على الدخل الذي تحققه في كل سنة ضريبية أية هيئة اعتبارية أو مؤسسة أو شركة أينما كان مكان تأسيسها وتزاول بطريق مباشر استكشاف أو إنتاج النفط الخام أو الهيدروكربونات الطبيعية الأخرى من الأرض في البحرين",
+     "check": [
+      "مرسوم بقانون رقم ( 22 ) لسنة 1979",
+      "ستة وأربعون في المائة"
+     ]
+    },
+    {
+     "url": "https://archive.bahrainedb.com/bahrain-pulse/your-essential-guide-top-10-investor-questions-for-expanding-into-bahrain",
+     "title": "Your Essential Guide: Top 10 Investor Questions for Expanding into Bahrain",
+     "publisher": "Bahrain Economic Development Board (archive site)",
+     "language": "en",
+     "doc_date": "2025-11-18",
+     "where": "Section \"What Taxation Policies Should Investors Be Aware of Before Expanding?\". Weak source: promotional article of a public agency on its archive host (page metadata: published 2025-11-18, modified 2026-03-19, noindex)",
+     "quote_en": "Bahrain offers a highly business-conducive environment with no corporate income tax, personal income tax, wealth tax, capital gains tax, or withholding tax, with the sole exception of a 46% corporate tax on profits from the oil and gas sector.",
+     "check": [
+      "no corporate income tax, personal income tax, wealth tax, capital gains tax"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "medium",
+   "note": "LLOC shows Decision 16 of 2002 without later amendments, so Articles 47-49 may have changed. Official pages disagree: the ministry's service page gives BHD 2 to 11 for an owner-occupied home, Article 48 as shown gives BHD 2 to 14. The 10% figure is from the regulation only. That individuals pay no income tax rests on the scope of the 1979 law and a promotional page of the Economic Development Board. Owners association charges are not covered."
+  },
+  {
+   "id": "bh.tax.sale",
+   "country": "bahrain",
+   "topic": "tax.sale",
+   "status": "current",
+   "headline_en": "No tax on an individual's gain found",
+   "headline_ar": "لم يُعثر على ضريبة على ربح الفرد",
+   "summary_en": "No capital gains tax for an individual and no special charge on a foreign seller were found; the resale is VAT-exempt and the buyer side registers at 2%.",
+   "summary_ar": "لم نجد ضريبة على أرباح بيع العقار للأفراد ولا رسماً خاصاً على البائع الأجنبي؛ البيع معفى من القيمة المضافة ويُسجل برسم 2%.",
+   "value": {
+    "capital_gains_tax_individual": "none: no law taxes an individual's income or gains; the Income Tax Law covers oil and gas companies only",
+    "seller_transfer_fee": "none separate from the registration fee on the sale (2% of value, 15% off within 60 days); the law does not name who pays it",
+    "vat_on_resale": "exempt",
+    "transaction_tax": "none found",
+    "special_fee_on_disposal_by_foreigner": "none found"
+   },
+   "conditions": "Applies to an individual selling a home. A company that is in scope of the oil and gas income tax, or a large multinational group entity, is a different case that was not researched.",
+   "effective_from": null,
+   "effective_from_basis": "No instrument imposes such a tax to date; the Income Tax Law was issued on 28 November 1979 (in force on publication) and the VAT exemption has applied since 1 January 2019.",
+   "effective_to": null,
+   "law": "Income Tax Law issued by Legislative Decree No. 22 of 1979 (scope); VAT Law (Legislative Decree No. 48 of 2018); Property Registration Law (Law No. 13 of 2013)",
+   "article": "Income Tax Law Article 2; VAT Law Article 55; Property Registration Law Article 50",
+   "sources": [
+    {
+     "url": "https://www.lloc.gov.bh/Legislation/HTM/L2279",
+     "title": "مرسوم بقانون رقم (22) لسنة 1979 بشأن تعديل أحكام المرسوم رقم 80 لسنة 1955 وتعديلاته في شأن ضريبة الدخل",
+     "publisher": "Legislation and Legal Opinion Commission (LLOC), Kingdom of Bahrain",
+     "language": "ar",
+     "doc_date": "1979-11-28",
+     "where": "Article 2 of the attached Income Tax Law (who is taxed; the article goes on to cover refining); doc_date is the date of issue",
+     "quote_ar": "تفرض ضريبة دخل نسبتها ستة وأربعون في المائة ( 46 % ) على الدخل الذي تحققه في كل سنة ضريبية أية هيئة اعتبارية أو مؤسسة أو شركة أينما كان مكان تأسيسها وتزاول بطريق مباشر استكشاف أو إنتاج النفط الخام أو الهيدروكربونات الطبيعية الأخرى من الأرض في البحرين",
+     "check": [
+      "مرسوم بقانون رقم ( 22 ) لسنة 1979",
+      "ستة وأربعون في المائة"
+     ]
+    },
+    {
+     "url": "https://archive.bahrainedb.com/bahrain-pulse/your-essential-guide-top-10-investor-questions-for-expanding-into-bahrain",
+     "title": "Your Essential Guide: Top 10 Investor Questions for Expanding into Bahrain",
+     "publisher": "Bahrain Economic Development Board (archive site)",
+     "language": "en",
+     "doc_date": "2025-11-18",
+     "where": "Section \"What Taxation Policies Should Investors Be Aware of Before Expanding?\". Weak source: promotional article of a public agency on its archive host (page metadata: published 2025-11-18, modified 2026-03-19, noindex)",
+     "quote_en": "Bahrain offers a highly business-conducive environment with no corporate income tax, personal income tax, wealth tax, capital gains tax, or withholding tax, with the sole exception of a 46% corporate tax on profits from the oil and gas sector.",
+     "check": [
+      "no corporate income tax, personal income tax, wealth tax, capital gains tax"
+     ]
+    },
+    {
+     "url": "https://www.lloc.gov.bh/Legislation/HTM/L4818",
+     "title": "مرسوم بقانون رقم (48) لسنة 2018 بإصدار قانون ضريبة القيمة المضافة",
+     "publisher": "Legislation and Legal Opinion Commission (LLOC), Kingdom of Bahrain",
+     "language": "ar",
+     "doc_date": "2018-10-05",
+     "where": "Article 55 of the attached law (exemption for sale or lease of bare land and buildings); Article 53 item 11 (construction of new buildings at zero rate); Article 4 of the issuing decree (in force 1 January 2019). The LLOC page shows the law as issued (5% in Article 3)",
+     "quote_ar": "تُعفَى من الضريبة توريدات الأراضي الفضاء والمباني من خلال بيعها أو إيجارها",
+     "check": [
+      "مرسوم بقانون رقم (48) لسنة 2018",
+      "الأراضي الفضاء والمباني",
+      "تشييد المباني الجديدة"
+     ]
+    },
+    {
+     "url": "https://www.lloc.gov.bh/Legislation/HTM/K1313",
+     "title": "قانون رقم (13) لسنة 2013 بإصدار قانون التسجيل العقاري",
+     "publisher": "Legislation and Legal Opinion Commission (LLOC), Kingdom of Bahrain",
+     "language": "ar",
+     "doc_date": "2013-06-18",
+     "where": "Article 50 (First) of the attached law; also Articles 34, 51, 53, 54, 55, 59; Article 3 of the issuing law (entry into force); doc_date is the date of issue",
+     "quote_ar": "أولاً : رسم قيد عقد البيع 2% (اثنان بالمائة) من قيمة العقار، ويخصم 15% من رسم قيد العقد إذا تم القيد خلال 60 يوماً من تاريخ إجراء البيع.",
+     "check": [
+      "قانون رقم (13) لسنة 2013",
+      "(اثنان بالمائة) من قيمة العقار",
+      "خلال 60 يوماً"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "medium",
+   "note": "The only explicit official sentence found (\"no ... personal income tax ... capital gains tax\") is on an archived promotional page of the Economic Development Board, a weak source; none was found on the pages read at nbr.gov.bh, mofne.gov.bh or bahrain.bh. The NBR guide on the Domestic Minimum Top-up Tax concerns entities and was not read."
+  },
+  {
+   "id": "bh.residence.property",
+   "country": "bahrain",
+   "topic": "residence.property",
+   "status": "current",
+   "headline_en": "10 years from BHD 130,000",
+   "headline_ar": "10 سنوات ابتداءً من 130,000 دينار",
+   "summary_en": "Two routes: Golden Residency (10 years) for property bought for at least BHD 130,000; self-sponsored permit for a home of at least BHD 50,000.",
+   "summary_ar": "مساران: الإقامة الذهبية (10 سنوات) لمن يملك عقارات لا يقل ثمنها عن 130,000 دينار، وإقامة بالكفالة الشخصية لمن يملك مسكناً لا يقل ثمنه عن 50,000 دينار.",
+   "value": {
+    "schemes": [
+     {
+      "name": "Golden Residency (visa and residence permit)",
+      "name_ar": "رخصة الإقامة الذهبية",
+      "minimum_value": 130000,
+      "currency": "BHD",
+      "value_basis": "price at the time of purchase as shown in the title deeds; one or more properties registered in the applicant's name",
+      "term_years": 10,
+      "renewable": true,
+      "family": "spouse, children and parents may get dependant permits without work",
+      "conditions": [
+       "good conduct, no conviction for a felony or an offence against honour or trust",
+       "health insurance in Bahrain for the whole term",
+       "lawful income sufficient for self and dependants",
+       "taking a job needs the permits of the competent bodies"
+      ],
+      "mortgage_free_required": "not stated",
+      "completed_or_off_plan": "not stated; the property must be registered in the applicant's name with a title deed",
+      "minimum_stay": "none since 27 November 2025 (the rule of 90 days in Bahrain per year was repealed)",
+      "fee_bhd": {
+       "permit": 300,
+       "each_dependant": 300,
+       "application": 5
+      },
+      "issuing_authority": "Nationality, Passports and Residence Affairs, Ministry of Interior",
+      "processing": "5 working days (service page)"
+     },
+     {
+      "name": "Self-sponsorship residence permit with re-entry visa (owner of a home)",
+      "name_ar": "رخصة إقامة بالكفالة الشخصية للأجنبي الذي يملك سكناً",
+      "minimum_value": 50000,
+      "currency": "BHD",
+      "value_basis": "price of a dwelling (flat or house meant for living) registered in the applicant's name",
+      "term_years": 2,
+      "term_years_service_page": [
+       2,
+       5,
+       10
+      ],
+      "renewable": true,
+      "family": "wife and minor children may get permits without work",
+      "conditions": [
+       "good conduct",
+       "valid health insurance in Bahrain for self and dependants",
+       "lawful income of at least BHD 500 a month for the family",
+       "not employed in the public or private sector in Bahrain"
+      ],
+      "mortgage_free_required": false,
+      "mortgage_note": "the dwelling may be mortgaged to a bank or financial institution licensed in Bahrain",
+      "completed_or_off_plan": "not stated; the dwelling must be registered in the applicant's name",
+      "fee_bhd": {
+       "decision_two_years": 200,
+       "service_page": {
+        "2_years": 200,
+        "5_years": 400,
+        "10_years": 600,
+        "visa_transfer": 250,
+        "application": 5
+       }
+      },
+      "issuing_authority": "Nationality, Passports and Residence Affairs, Ministry of Interior",
+      "processing": "40 working days (service page)"
+     }
+    ]
+   },
+   "conditions": "Both are open to a foreigner who owns in his or her own name. The authority keeps discretion over each application, and the Minister of Interior may exempt cases from the Golden Residency conditions. A separate Platinum Residency (Decision 47 of 2023) is not obtained through property: it needs a Golden Residency, 15 years of residence and a salary test.",
+   "effective_from": "2025-11-27",
+   "effective_from_basis": "Decision 150 of 2025 applies from its publication in Official Gazette issue 3847 of 27 November 2025; the Golden Residency dates from 10 February 2022 (Decision 20 of 2022) and the self-sponsorship permit from 2007.",
+   "effective_to": null,
+   "law": "Minister of Interior Decision No. 20 of 2022 (Golden Residency) as amended by Decision No. 150 of 2025; Minister of Interior Decision No. 74 of 2007 (self-sponsorship) as amended by Decision No. 117 of 2016; NPRA service pages",
+   "article": "Decision 20/2022 Article 1 item 1 and last paragraph, Articles 2, 4, 5, 7, 8; Decision 150/2025 Articles 1-2; Decision 74/2007 Article 2(a), Articles 4, 5, 6",
+   "sources": [
+    {
+     "url": "https://www.lloc.gov.bh/Legislation/HTM/RINT15025",
+     "title": "قرار وزير الداخلية رقم (150) لسنة 2025 بتعديل بعض أحكام القرار رقم (20) لسنة 2022",
+     "publisher": "Legislation and Legal Opinion Commission (LLOC), Kingdom of Bahrain",
+     "language": "ar",
+     "doc_date": "2025-11-24",
+     "where": "Article 1 (130,000 replaces 200,000) and Article 2 (item 1 of the first paragraph of Article 8 repealed). Published in Official Gazette issue 3847 of Thursday 27 November 2025, page 61; doc_date is the date of issue",
+     "quote_ar": "تحل عبارة “ 130،000 دينار بحريني (مائة وثلاثون ألف دينار بحريني)” محل عبارة “200،000 دينار بحريني (مائتي ألف دينار بحريني)” الواردة في البند (1) من الفقرة الأولى من المادة (1) من القرار رقم (20) لسنة 2022 بشأن منح تأشيرة الدخول ورخصة الإقامة الذهبية للأجانب في مملكة البحرين.",
+     "check": [
+      "قرار رقم (150) لسنة 2025",
+      "130،000 دينار بحريني",
+      "200،000 دينار بحريني"
+     ]
+    },
+    {
+     "url": "https://www.lloc.gov.bh/Legislation/HTM/RINT2022",
+     "title": "قرار وزير الداخلية رقم (20) لسنة 2022 بشأن منح تأشيرة الدخول ورخصة الإقامة الذهبية للأجانب في مملكة البحرين",
+     "publisher": "Legislation and Legal Opinion Commission (LLOC), Kingdom of Bahrain",
+     "language": "ar",
+     "doc_date": "2022-02-10",
+     "where": "Article 1 (categories; 10 years renewable), Articles 2, 4, 5, 7, 8. Published in Official Gazette issue 3585 of Thursday 10 February 2022. In the LLOC HTML the thousands separator of some figures is shown as a broken character (\"200?000\")",
+     "quote_ar": "وتكون رخصة الإقامة صالحة لمدة عشر سنوات قابلة للتجديد لمدد أخرى مماثلة.",
+     "check": [
+      "قرار رقم (20) لسنة 2022",
+      "رخصة الإقامة الذهبية",
+      "لمدة عشر سنوات قابلة للتجديد"
+     ]
+    },
+    {
+     "url": "https://services.interior.gov.bh/service/golden-residency-for-foreign-property-owners-in-bahrain/",
+     "title": "إصدار الإقامة الذهبية للأجنبي الذي يملك عقارات في مملكة البحرين",
+     "publisher": "Nationality, Passports and Residence Affairs (Ministry of Interior), Kingdom of Bahrain",
+     "language": "ar",
+     "doc_date": "2026-02-02",
+     "where": "Sections \"الرسوم\" and \"المستندات المطلوبة\"; page says last updated Monday 2 February 2026",
+     "quote_ar": "نسخة واضحة من وثيقة الملكية ثابت بها أن قيمة العقارات الذي يمتلكها الأجنبي باسمه لا تقل عن 130.000 د.ب",
+     "check": [
+      "الإقامة الذهبية للأجنبي الذي يملك عقارات",
+      "130.000",
+      "300 دينار"
+     ]
+    },
+    {
+     "url": "https://services.interior.gov.bh/en/service/golden-residency-for-foreign-property-owners-in-bahrain/",
+     "title": "Golden Residency for Foreign Property Owners in Bahrain",
+     "publisher": "Nationality, Passports and Residence Affairs (Ministry of Interior), Kingdom of Bahrain",
+     "language": "en",
+     "where": "Sections \"Fees\" and \"Required documents\"",
+     "quote_en": "Clear copy of ownership title deed with property value not less than 130,000 BHD",
+     "check": [
+      "Golden Residency for Foreign Property Owners in Bahrain",
+      "130,000 BHD",
+      "BHD 300 every 10 years"
+     ]
+    },
+    {
+     "url": "https://www.lloc.gov.bh/Legislation/HTM/RINT7407",
+     "title": "قرار وزير الداخلية رقم (74) لسنة 2007 بشأن منح رخصة إقامة للأجانب بالكفالة الشخصية",
+     "publisher": "Legislation and Legal Opinion Commission (LLOC), Kingdom of Bahrain",
+     "language": "ar",
+     "doc_date": "2007-08-16",
+     "where": "Article 2(a) and its conditions, Articles 4, 5, 6, 8; doc_date is the date of issue",
+     "quote_ar": "أ- الأجنبي الذي يمتلك مسكناً مسجلاً باسمه بالمملكة شريطة أن لا يقل ثمنه عن 000ر50 (خمسين ألف دينار بحريني)، ولا يمنع من ذلك أن يكون المسكن مرهوناً لأحد البنوك أو المؤسسات المالية المرخص لها بمزاولة العمل في المملكة.",
+     "check": [
+      "قرار رقم (74) لسنة 2007",
+      "خمسين ألف دينار بحريني",
+      "لمدة سنتين قابلة للتجديد"
+     ]
+    },
+    {
+     "url": "https://www.lloc.gov.bh/Legislation/HTM/RINT11716",
+     "title": "قرار وزير الداخلية رقم (117) لسنة 2016 بتعديل بعض أحكام القرار رقم (74) لسنة 2007",
+     "publisher": "Legislation and Legal Opinion Commission (LLOC), Kingdom of Bahrain",
+     "language": "ar",
+     "doc_date": "2016-08-21",
+     "where": "Article 1 (repeals item (c), the fixed bank deposit, in Articles 1 and 2 of Decision 74/2007); doc_date is the date of issue",
+     "check": [
+      "قرار رقم (117) لسنة 2016",
+      "يُلغى البند (ج) من المادة (1)"
+     ]
+    },
+    {
+     "url": "https://services.interior.gov.bh/service/self-sponsorship-residence-permit-and-re-entry-visa-for-foreigners-who-own-property-in-bahrain/",
+     "title": "إقامة للكفالة الشخصية مع تأشيرة العودة – للأجنبي الذي يملك سكناً في مملكة البحرين",
+     "publisher": "Nationality, Passports and Residence Affairs (Ministry of Interior), Kingdom of Bahrain",
+     "language": "ar",
+     "doc_date": "2026-02-01",
+     "where": "Sections \"الرسوم\" and \"المستندات المطلوبة\"; page says last updated Sunday 1 February 2026",
+     "quote_ar": "صورة معتمدة من وثيقة الملكية أو رهن الاتفاق لإثبات أن قيمة العقار الذي يمتلكه الأجنبي بإسمه لا تقل عن خمسين ألف د.ب (50000 / BD)",
+     "check": [
+      "للأجنبي الذي يملك سكناً في مملكة البحرين",
+      "200 دينار سنتين",
+      "600 دينار عشر سنوات"
+     ]
+    },
+    {
+     "url": "https://services.interior.gov.bh/en/service/self-sponsorship-residence-permit-and-re-entry-visa-for-foreigners-who-own-property-in-bahrain/",
+     "title": "Self-Sponsorship Residence Permit and Re-entry Visa (For foreigners who own property in Bahrain)",
+     "publisher": "Nationality, Passports and Residence Affairs (Ministry of Interior), Kingdom of Bahrain",
+     "language": "en",
+     "where": "Sections \"Fees\" and \"Required documents\"",
+     "quote_en": "Certified copy of ownership title deed (property value not less than 50,000 BHD)",
+     "check": [
+      "property value not less than 50,000 BHD",
+      "10 years residence permit fee 600 BHD"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "high",
+   "note": "Decision 74 of 2007 as shown by LLOC gives a two-year permit for BHD 200, while the NPRA page offers 2, 5 or 10 years for BHD 200, 400 or 600; the instrument behind the longer terms was not found. The NPRA English page calls the Golden Residency \"a permanent residency\"; the decision says ten years, renewable. The BHD 5 application fees are from the service pages only."
+  },
+  {
+   "id": "bh.residence.property.was",
+   "country": "bahrain",
+   "topic": "residence.property",
+   "status": "replaced",
+   "summary_en": "Until 26 November 2025 the Golden Residency through property needed BHD 200,000 and at least 90 days in Bahrain each year.",
+   "summary_ar": "حتى 26 نوفمبر 2025 كانت الإقامة الذهبية عن طريق العقار تشترط 200,000 دينار وإقامة 90 يوماً على الأقل في البحرين كل سنة.",
+   "value": {
+    "scheme": "Golden Residency (visa and residence permit)",
+    "minimum_value": 200000,
+    "currency": "BHD",
+    "value_basis": "price at the time of purchase as shown in the title deeds",
+    "term_years": 10,
+    "renewable": true,
+    "minimum_stay": "permit cancelled if the holder was not in the country for 90 days in a year",
+    "fee_bhd": {
+     "permit": 300,
+     "each_dependant": 300
+    },
+    "replaced_by": {
+     "minimum_value": 130000,
+     "minimum_stay": "rule repealed",
+     "instrument": "Minister of Interior Decision No. 150 of 2025"
+    }
+   },
+   "conditions": "Same scheme as today; Decision 150 of 2025 changed the threshold for property owners and removed the 90-day rule for all Golden Residency holders.",
+   "effective_from": "2022-02-10",
+   "effective_from_basis": "Decision 20 of 2022, Article 13: in force on publication; published in Official Gazette issue 3585 of 10 February 2022",
+   "effective_to": "2025-11-26",
+   "law": "Minister of Interior Decision No. 20 of 2022 on the Golden Residency visa and permit, before Decision No. 150 of 2025",
+   "article": "Article 1 item 1; Article 8 first paragraph item 1",
+   "sources": [
+    {
+     "url": "https://www.lloc.gov.bh/Legislation/HTM/RINT15025",
+     "title": "قرار وزير الداخلية رقم (150) لسنة 2025 بتعديل بعض أحكام القرار رقم (20) لسنة 2022",
+     "publisher": "Legislation and Legal Opinion Commission (LLOC), Kingdom of Bahrain",
+     "language": "ar",
+     "doc_date": "2025-11-24",
+     "where": "Article 1 (130,000 replaces 200,000) and Article 2 (item 1 of the first paragraph of Article 8 repealed). Published in Official Gazette issue 3847 of Thursday 27 November 2025, page 61; doc_date is the date of issue",
+     "quote_ar": "تحل عبارة “ 130،000 دينار بحريني (مائة وثلاثون ألف دينار بحريني)” محل عبارة “200،000 دينار بحريني (مائتي ألف دينار بحريني)” الواردة في البند (1) من الفقرة الأولى من المادة (1) من القرار رقم (20) لسنة 2022 بشأن منح تأشيرة الدخول ورخصة الإقامة الذهبية للأجانب في مملكة البحرين.",
+     "check": [
+      "قرار رقم (150) لسنة 2025",
+      "130،000 دينار بحريني",
+      "200،000 دينار بحريني"
+     ]
+    },
+    {
+     "url": "https://www.lloc.gov.bh/Legislation/HTM/RINT2022",
+     "title": "قرار وزير الداخلية رقم (20) لسنة 2022 بشأن منح تأشيرة الدخول ورخصة الإقامة الذهبية للأجانب في مملكة البحرين",
+     "publisher": "Legislation and Legal Opinion Commission (LLOC), Kingdom of Bahrain",
+     "language": "ar",
+     "doc_date": "2022-02-10",
+     "where": "Article 1 (categories; 10 years renewable), Articles 2, 4, 5, 7, 8. Published in Official Gazette issue 3585 of Thursday 10 February 2022. In the LLOC HTML the thousands separator of some figures is shown as a broken character (\"200?000\")",
+     "quote_ar": "وتكون رخصة الإقامة صالحة لمدة عشر سنوات قابلة للتجديد لمدد أخرى مماثلة.",
+     "check": [
+      "قرار رقم (20) لسنة 2022",
+      "رخصة الإقامة الذهبية",
+      "لمدة عشر سنوات قابلة للتجديد"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "high",
+   "note": "The end date is the day before Decision 150 of 2025 was published (27 November 2025). The old figure is quoted from the amending decision because the LLOC page of Decision 20 of 2022 shows it with a broken separator."
+  },
+  {
+   "id": "bh.mortgage.non_resident",
+   "country": "bahrain",
+   "topic": "mortgage.non_resident",
+   "status": "current",
+   "headline_en": "No loan-to-value cap in the CBB module",
+   "headline_ar": "لا حد لنسبة القرض إلى القيمة في القواعد",
+   "summary_en": "The CBB credit-risk module names no loan-to-value cap and no rule for non-residents; its 50% and 7-year caps cover consumer finance, not home loans.",
+   "summary_ar": "لا تحدد وحدة مخاطر الائتمان لدى المصرف المركزي حداً لنسبة القرض إلى القيمة ولا تذكر غير المقيمين؛ وحدّا 50% و7 سنوات يخصان التمويل الاستهلاكي لا قرض السكن.",
+   "value": {
+    "max_loan_to_value_percent": null,
+    "max_term_years_home_loan": null,
+    "instalment_to_income_cap_home_loan": null,
+    "consumer_finance_rules": {
+     "total_monthly_repayments_max_percent_of_gross_income": 50,
+     "high_earner_relaxation_above_bhd_per_month": 3000,
+     "max_tenor_years_instalment_consumer_finance": 7,
+     "excluded_from_consumer_finance": "any loan to an individual secured by a first charge on residential property where the borrower lives or intends to live in it; credit secured by cash or investments; credit for business purposes; the pension commutation scheme"
+    },
+    "names_non_residents": false,
+    "splits_citizens_and_expatriates": false,
+    "for_non_residents": "not regulated by name in the module read: loan-to-value, term and income tests are each bank's credit policy"
+   },
+   "conditions": "The 50% cap counts repayments on consumer finance commitments. A home loan on a first charge for the borrower's own home is outside that definition; a loan to an individual for a home he or she will not live in is not excluded by the wording. The module applies to conventional bank licensees; Islamic banks have their own volume.",
+   "effective_from": "2021",
+   "effective_from_basis": "The module's table of contents dates chapter CM-5 to 07/2021, with CM-5.3 last changed 01/2023 and CM-5.4 last changed 01/2022 (module version May 2026).",
+   "effective_to": null,
+   "law": "Central Bank of Bahrain Rulebook, Volume 1 (Conventional Banks), Module CM: Credit Risk Management",
+   "article": "CM-5.3.1, CM-5.4.1, CM-5.4.6, CM-5.4.8",
+   "sources": [
+    {
+     "url": "https://cbben.thomsonreuters.com/sites/default/files/net_file_store/Vol_1_CM_May_2026_0.pdf",
+     "title": "CBB Rulebook, Volume 1: Conventional Banks, Module CM (Credit Risk Management), version May 2026",
+     "publisher": "Central Bank of Bahrain (CBB Rulebook, hosted by Thomson Reuters)",
+     "language": "en",
+     "where": "Module version May 2026 (file name and Part A list). Chapter CM-5 Consumer Finance: CM-5.3.1 (definition and exclusions), CM-5.4.1 (total repayments ratio), CM-5.4.6 (high earners), CM-5.4.8 (maximum tenor). English is the original language of the Rulebook. The site does not answer automated requests, so the module was read from a rendered copy; the PDF link is listed on https://cbben.thomsonreuters.com/rulebook/part-1",
+     "quote_en": "Any loan secured by a first charge on residential property to an individual, where the borrower lives in, or intends to live in the property;",
+     "check": [
+      "first charge on residential property",
+      "50 percent of their monthly gross income",
+      "The maximum tenor for instalment consumer finance is 7 years"
+     ]
+    }
+   ],
+   "checked": "2026-12-23",
+   "confidence": "medium",
+   "note": "Only Module CM of Volume 1 was read. The rulebook site does not answer automated requests, so the module was read from a rendered copy. Its 87 pages contain no \"non-resident\" or \"non-Bahraini\"; \"loan-to-value\" appears only in the covered-bond rules (CM-2.3.24). The 50% cap speaks of the borrower without nationality. Not read: Modules BC and CA, Volume 2 for Islamic banks, the Code of Best Practice on Consumer Credit, CBB circulars."
+  }
+ ]
+}
