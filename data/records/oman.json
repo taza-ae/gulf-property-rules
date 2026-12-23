@@ -363,7 +363,7 @@
    "topic": "tax.holding",
    "status": "current",
    "headline_en": "No yearly tax found; lease fee 3%",
-   "headline_ar": "لا ضريبة سنوية؛ رسم تسجيل الإيجار 3%",
+   "headline_ar": "لم تُوجد ضريبة سنوية؛ رسم الإيجار 3%",
    "summary_en": "No annual property tax found. Lease registration fee 3% of rent on service pages; residential letting VAT-exempt; income tax on rent from 2028.",
    "summary_ar": "لم يعثر على ضريبة سنوية على العقار. رسم تسجيل عقد الإيجار 3% من الأجرة بحسب صفحات الخدمة، وتأجير السكن معفى من القيمة المضافة، وضريبة دخل على الإيجار من 2028.",
    "value": {

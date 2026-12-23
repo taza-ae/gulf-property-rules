@@ -735,7 +735,7 @@
    "topic": "tax.holding",
    "status": "current",
    "headline_en": "No yearly tax found; rent taxed at 10%",
-   "headline_ar": "لا ضريبة سنوية؛ الإيجار بضريبة 10%",
+   "headline_ar": "لم يُعثر على ضريبة سنوية؛ الإيجار بضريبة 10%",
    "summary_en": "No annual property tax was found. Rent from Qatar property is taxable income at 10% for non-Qataris; lease registration costs QAR 250 per unit.",
    "summary_ar": "لم نجد ضريبة سنوية على العقار. دخل إيجار العقار في قطر يخضع لضريبة الدخل بسعر 10% لغير القطريين، ورسم تسجيل عقد الإيجار 250 ريالاً لكل وحدة.",
    "value": {

@@ -202,7 +202,7 @@
    "topic": "tax.holding",
    "status": "current",
    "headline_en": "No yearly tax found; vacant-land fee",
-   "headline_ar": "لا ضريبة سنوية؛ رسم على الأراضي الفضاء",
+   "headline_ar": "لم تُوجد ضريبة سنوية؛ رسم للأراضي الفضاء",
    "summary_en": "No recurring tax on built property was found. A fee on vacant land exists under Law 126 of 2023, collected from 1 March 2026; its rate was not read officially.",
    "summary_ar": "لم يُعثر على ضريبة سنوية على العقار المبني. يوجد رسم على الأراضي الفضاء بموجب القانون 126 لسنة 2023 يحصَّل من 1 مارس 2026، ولم تُقرأ فئته رسمياً.",
    "value": {

@@ -435,7 +435,7 @@
    "topic": "tax.purchase",
    "status": "current",
    "headline_en": "No VAT on homes; no stamp duty found",
-   "headline_ar": "لا قيمة مضافة على المساكن ولا دمغة",
+   "headline_ar": "لا قيمة مضافة؛ لم يُعثر على رسم دمغة",
    "summary_en": "No VAT on buying a home: sale and lease of real estate are VAT-exempt (standard VAT rate 10%). No stamp duty or transfer tax instrument was found.",
    "summary_ar": "لا قيمة مضافة على شراء المسكن: بيع العقارات وتأجيرها معفيان من القيمة المضافة (النسبة الأساسية 10%). ولم نجد ضريبة دمغة أو ضريبة على التصرفات العقارية.",
    "value": {
@@ -522,7 +522,7 @@
    "topic": "tax.holding",
    "status": "current",
    "headline_en": "No yearly tax found; municipal fee on rent",
-   "headline_ar": "لا ضريبة سنوية؛ رسم بلدي 10% من الإيجار",
+   "headline_ar": "لم يُعثر على ضريبة سنوية؛ رسم على الإيجار",
    "summary_en": "No annual property tax or tax on rent. A monthly municipal fee applies: 10% of the monthly rent on leased premises; BHD 2-14 on an owner-occupied home.",
    "summary_ar": "لا ضريبة سنوية على العقار ولا ضريبة على الإيجار. يُستحق رسم بلدي شهري: 10% من القيمة الإيجارية الشهرية للمواقع المؤجرة، ومن دينارين إلى 14 ديناراً لمسكن المالك.",
    "value": {
