@@ -84,12 +84,19 @@ def validate(meta, records):
             errors.append("%s: a replaced record needs effective_to" % where)
         if len(r.get("summary_en") or "") > 160:
             errors.append("%s: summary_en longer than 160 characters" % where)
+        reprints = [s for s in r.get("sources", []) if not s.get("official", True)]
+        if reprints and len(reprints) == len(r.get("sources", [])):
+            errors.append("%s: a reprint needs an official source beside it" % where)
+        if reprints and r.get("confidence") == "high":
+            errors.append("%s: a cell read in a reprint cannot have high confidence" % where)
         for s in r.get("sources", []):
             for k in ("url", "title", "publisher", "language"):
                 if not s.get(k):
                     errors.append("%s: a source lacks %s" % (where, k))
             if not str(s.get("url", "")).startswith("https://"):
                 errors.append("%s: source url must be https: %s" % (where, s.get("url")))
+            if s.get("official", True) not in (True, False):
+                errors.append("%s: official is true or false" % where)
             for k in ("quote_ar", "quote_en"):
                 if len(s.get(k) or "") > 400:
                     errors.append("%s: %s longer than one sentence allows" % (where, k))
@@ -124,6 +131,11 @@ def nice_date(d):
     return p[0]
 
 
+def read_days(records):
+    days = sorted({r["checked"] for r in records})
+    return nice_date(days[0]) if len(days) == 1 else "%s to %s" % (nice_date(days[0]), nice_date(days[-1]))
+
+
 def md(s):
     return (s or "").replace("|", "\\|").replace("\n", " ")
 
@@ -138,6 +150,12 @@ def src_links(r, limit=None):
     if limit and len(out) > limit:
         out = out[:limit] + ["+%d in rules.csv" % (len(out) - limit)]
     return "; ".join(out)
+
+
+def count_sources(records):
+    """Distinct addresses: official pages and documents, and open reprints marked "official": false."""
+    urls = {s["url"]: s.get("official", True) for r in records for s in r["sources"]}
+    return sum(1 for v in urls.values() if v), sum(1 for v in urls.values() if not v)
 
 
 def build_csv(meta, records):
@@ -157,7 +175,7 @@ def build_csv(meta, records):
 
 def build_table(meta, records, lang):
     ar = lang == "ar"
-    n_src = len({s["url"] for r in records for s in r["sources"]})
+    n_src, n_re = count_sources(records)
     L = []
     if ar:
         L += ['<div dir="rtl" lang="ar">', "", "# قواعد العقار في دول الخليج العربي للمشتري الأجنبي", "",
@@ -166,9 +184,10 @@ def build_table(meta, records, lang):
               "[النسخة الإنجليزية](TABLE.md) · [الصفحة التفاعلية](%s)" % (meta["checked"], PAGE_URL), ""]
     else:
         L += ["# Gulf property rules for a foreign buyer: the table", "",
-              "Six countries, seven topics, %d cells, %d official sources. Every cell names its source and the day it "
-              "was read; last check %s. [Arabic](TABLE.ar.md) · [interactive page](%s) · [CSV](rules.csv)"
-              % (len(meta["countries"]) * len(meta["topics"]), n_src, nice_date(meta["checked"]), PAGE_URL), "",
+              "Six countries, seven topics, %d cells, %d official sources and %d open reprints of law texts. Every cell "
+              "names its source and the day it was read; last check %s. [Arabic](TABLE.ar.md) · [interactive page](%s) · "
+              "[CSV](rules.csv)"
+              % (len(meta["countries"]) * len(meta["topics"]), n_src, n_re, nice_date(meta["checked"]), PAGE_URL), "",
               "*%s*" % NOT_ADVICE, ""]
     for t in meta["topics"]:
         L += ["## " + (t["name_ar"] if ar else t["name_en"]), ""]
@@ -200,15 +219,17 @@ def build_table(meta, records, lang):
 def build_gaps(meta, records):
     names = {c["id"]: c["name_en"] for c in meta["countries"]}
     tn = {t["id"]: t["name_en"] for t in meta["topics"]}
-    L = ["# Gaps and doubts", "",
-         "What could not be read in an official source, and what was read but is less than certain. A gap is a result: "
-         "it says where the official record is closed, missing or silent. Corrections with an official link are welcome "
-         "in [an issue](%s/issues/new/choose)." % REPO_URL, ""]
+    L = ["# How sure each cell is", "",
+         "Every cell of the table has an answer. This page lists the cells whose basis is less than a clear official "
+         "text: an answer read in a reprint of the law, inferred from what a state publishes, or stated differently on "
+         "two official pages. Corrections with an official link are welcome in [an issue](%s/issues/new/choose)."
+         % REPO_URL, ""]
     gaps = [r for r in ordered(meta, records) if r["status"] == "gap"]
-    L += ["## Cells with an open part (%d of %d)" % (len(gaps), len(meta["countries"]) * len(meta["topics"])), ""]
+    if gaps:
+        L += ["## Cells with an open part (%d of %d)" % (len(gaps), len(meta["countries"]) * len(meta["topics"])), ""]
     for r in gaps:
         L += ["### %s: %s" % (names[r["country"]], tn[r["topic"]]), "", r["summary_en"], "", r.get("note") or "", ""]
-    L += ["## Read, with doubts", "",
+    L += ["## Answers with a doubt", "",
           "Cells marked `medium` or `low` in `rules.csv`, with the reason.", ""]
     for r in ordered(meta, records):
         if r["status"] == "current" and r["confidence"] != "high" and r.get("note"):
@@ -221,8 +242,11 @@ def build_sources(meta, records):
          "Every page and document a cell rests on, by country. Laws, decrees and regulations are official texts of their "
          "states; this repository quotes at most one sentence of each and links to the rest. Publishers' own terms apply "
          "to their pages. None of these bodies has reviewed or endorsed this work.", "",
+         "Where a gazette does not show a text openly, the articles were read in an open reprint. Those lines say "
+         "*reprint, not the official copy*; the record then also cites an official page that confirms the instrument, "
+         "and its `confidence` is never `high`.", "",
          "Read on %s. `tools/check_sources.py` opens each address again and looks for the phrases noted when it was "
-         "read; sites that refuse scripts are listed for a person to open, never worked around." % nice_date(meta["checked"]), ""]
+         "read; sites that refuse scripts are listed for a person to open, never worked around." % read_days(records), ""]
     for c in meta["countries"]:
         seen = {}
         for r in records:
@@ -233,6 +257,8 @@ def build_sources(meta, records):
         L += ["## %s (%d)" % (c["name_en"], len(seen)), ""]
         for url, (s, ids) in sorted(seen.items(), key=lambda kv: (kv[1][0]["publisher"], kv[1][0]["title"])):
             date = (", %s" % s["doc_date"]) if s.get("doc_date") else ""
+            if not s.get("official", True):
+                date += "; *reprint, not the official copy*"
             L.append("- %s. [%s](%s) (%s%s). Used by %s." % (md(s["publisher"]), md(s["title"]), url.replace(" ", "%20"),
                                                              s["language"], date, ", ".join("`%s`" % i for i in sorted(set(ids)))))
         L.append("")
@@ -240,15 +266,15 @@ def build_sources(meta, records):
 
 
 def build_facts(meta, records):
-    n_src = len({s["url"] for r in records for s in r["sources"]})
+    n_src, n_re = count_sources(records)
     live_n = [r for r in records if r["status"] != "replaced"]
     L = ["# Facts to quote", "",
          "Each line is one cell of the table in our own words, with its law and the day the official source was read. "
          "Credit: Taza (https://taza.ae), gulf-property-rules. %s" % NOT_ADVICE, "",
-         "- The table has %d cells (6 countries, 7 topics): %d stated from an official source, %d stated in part. "
-         "It rests on %d official pages and documents, and keeps %d replaced rules."
-         % (len(live_n), sum(r["status"] == "current" for r in live_n), sum(r["status"] == "gap" for r in live_n),
-            n_src, sum(r["status"] == "replaced" for r in records)), ""]
+         "- The table has %d cells (6 countries, 7 topics), %d of them answered. It rests on %d official pages and "
+         "documents and %d open reprints of law texts, and keeps %d replaced rules."
+         % (len(live_n), sum(r["status"] == "current" for r in live_n), n_src, n_re,
+            sum(r["status"] == "replaced" for r in records)), ""]
     for t in meta["topics"]:
         L += ["## " + t["name_en"], ""]
         for c in meta["countries"]:
@@ -278,7 +304,7 @@ def build_figure(meta, records, dark):
              band="#162c46") if dark else dict(bg="#ffffff", card="#ffffff", ink="#102a3e", mute="#5b7183",
                                                line="#dfe6ec", head="#0a6a7e", band="#f3f7f9")
     cs, ts = meta["countries"], meta["topics"]
-    x0, y0, cw, rh, W = 196, 96, 164, 78, 196 + 164 * 6 + 20
+    x0, y0, cw, rh, W = 222, 96, 164, 78, 222 + 164 * 6 + 20
     H = y0 + rh * len(ts) + 44
     F = '-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif'
     o = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d %d" font-family="%s" role="img" '
@@ -300,8 +326,8 @@ def build_figure(meta, records, dark):
             col = P["ink"]
             for k, ln in enumerate(wrap(r["headline_en"], 22)[:3]):
                 o.append('<text x="%d" y="%d" font-size="12.5" fill="%s">%s</text>' % (x0 + j * cw + 8, y + 26 + k * 16, col, escape(ln)))
-    o.append('<text x="20" y="%d" font-size="12" fill="%s">Source: Taza (taza.ae), gulf-property-rules. Official sources read %s. Not advice.</text>'
-             % (H - 16, P["mute"], nice_date(meta["checked"])))
+    o.append('<text x="20" y="%d" font-size="12" fill="%s">Source: Taza (taza.ae), gulf-property-rules. Not legal, tax or financial advice.</text>'
+             % (H - 16, P["mute"]))
     o.append("</svg>")
     return "\n".join(o) + "\n"
 
@@ -318,7 +344,8 @@ def build_js(meta, records):
                 continue
             seen.add(s["url"])
             d["sources"].append({"u": s["url"].replace(" ", "%20"), "t": s["title"], "p": s["publisher"].split(" (")[0],
-                                 "l": s["language"], "w": s.get("where")})
+                                 "l": s["language"], "w": s.get("where"),
+                                 **({} if s.get("official", True) else {"r": 1})})
         out.append(d)
     return "window.GULF=" + json.dumps({"meta": meta, "records": out}, ensure_ascii=False, separators=(",", ":")) + ";\n"
 

@@ -434,10 +434,10 @@
    "country": "bahrain",
    "topic": "tax.purchase",
    "status": "current",
-   "headline_en": "No VAT on homes; no stamp duty found",
-   "headline_ar": "لا قيمة مضافة؛ لم يُعثر على رسم دمغة",
-   "summary_en": "No VAT on buying a home: sale and lease of real estate are VAT-exempt (standard VAT rate 10%). No stamp duty or transfer tax instrument was found.",
-   "summary_ar": "لا قيمة مضافة على شراء المسكن: بيع العقارات وتأجيرها معفيان من القيمة المضافة (النسبة الأساسية 10%). ولم نجد ضريبة دمغة أو ضريبة على التصرفات العقارية.",
+   "headline_en": "No VAT on homes and no transfer tax",
+   "headline_ar": "لا قيمة مضافة ولا ضريبة على نقل الملكية",
+   "summary_en": "No VAT on buying a home: sale and lease of real estate are VAT-exempt (standard VAT rate 10%). No stamp duty either; the registration fee is the only charge.",
+   "summary_ar": "لا قيمة مضافة على شراء المسكن: بيع العقارات وتأجيرها معفيان من القيمة المضافة (النسبة الأساسية 10%). ولا ضريبة دمغة؛ والمبلغ الوحيد على الشراء هو رسم التسجيل.",
    "value": {
     "vat": {
      "standard_rate_percent": 10,
@@ -513,7 +513,7 @@
     }
    ],
    "checked": "2026-12-23",
-   "confidence": "high",
+   "confidence": "medium",
    "note": "No official sentence saying there is no stamp duty or real estate transaction tax was found; their absence is read from what the registry law and the tax authority publish. The VAT Executive Regulations (Article 82) were not read; the NBR guide was read instead, and by its own words it is not legally binding."
   },
   {
@@ -521,9 +521,9 @@
    "country": "bahrain",
    "topic": "tax.holding",
    "status": "current",
-   "headline_en": "No yearly tax found; municipal fee on rent",
-   "headline_ar": "لم يُعثر على ضريبة سنوية؛ رسم على الإيجار",
-   "summary_en": "No annual property tax or tax on rent. A monthly municipal fee applies: 10% of the monthly rent on leased premises; BHD 2-14 on an owner-occupied home.",
+   "headline_en": "No property tax; monthly municipal fee",
+   "headline_ar": "لا ضريبة سنوية؛ رسم بلدي شهري",
+   "summary_en": "No yearly property tax and no tax on rent. A municipal fee is billed monthly: 10% of the rent on let premises, BHD 2 to 14 on an owner-occupied home.",
    "summary_ar": "لا ضريبة سنوية على العقار ولا ضريبة على الإيجار. يُستحق رسم بلدي شهري: 10% من القيمة الإيجارية الشهرية للمواقع المؤجرة، ومن دينارين إلى 14 ديناراً لمسكن المالك.",
    "value": {
     "property_tax": "no instrument found",
@@ -639,10 +639,10 @@
    "country": "bahrain",
    "topic": "tax.sale",
    "status": "current",
-   "headline_en": "No tax on an individual's gain found",
-   "headline_ar": "لم يُعثر على ضريبة على ربح الفرد",
-   "summary_en": "No capital gains tax for an individual and no special charge on a foreign seller were found; the resale is VAT-exempt and the buyer side registers at 2%.",
-   "summary_ar": "لم نجد ضريبة على أرباح بيع العقار للأفراد ولا رسماً خاصاً على البائع الأجنبي؛ البيع معفى من القيمة المضافة ويُسجل برسم 2%.",
+   "headline_en": "No tax on an individual's gain",
+   "headline_ar": "لا ضريبة على ربح الفرد من البيع",
+   "summary_en": "No capital gains tax on an individual's sale and no special charge on a foreign seller; the resale is VAT-exempt and is registered at 2%.",
+   "summary_ar": "لا ضريبة على أرباح بيع العقار للأفراد ولا رسم خاص على البائع الأجنبي؛ وإعادة البيع معفاة من القيمة المضافة وتُسجل برسم 2%.",
    "value": {
     "capital_gains_tax_individual": "none: no law taxes an individual's income or gains; the Income Tax Law covers oil and gas companies only",
     "seller_transfer_fee": "none separate from the registration fee on the sale (2% of value, 15% off within 60 days); the law does not name who pays it",

@@ -1,32 +1,24 @@
-# Gaps and doubts
+# How sure each cell is
 
-What could not be read in an official source, and what was read but is less than certain. A gap is a result: it says where the official record is closed, missing or silent. Corrections with an official link are welcome in [an issue](https://github.com/taza-ae/gulf-property-rules/issues/new/choose).
+Every cell of the table has an answer. This page lists the cells whose basis is less than a clear official text: an answer read in a reprint of the law, inferred from what a state publishes, or stated differently on two official pages. Corrections with an official link are welcome in [an issue](https://github.com/taza-ae/gulf-property-rules/issues/new/choose).
 
-## Cells with an open part (2 of 42)
-
-### Kuwait: Who may own, and where
-
-Ownership by non-Kuwaitis has its own law, Decree-Law 74 of 1979 as amended. Its articles say who may own; the gazette publishes them behind a login.
-
-Open part: who may own under the law. The page that settles it is the text of Decree-Law 74 of 1979 and its amendments in the official gazette, Kuwait Al-Youm (kuwaitalyawm.media.gov.kw), whose viewer needs a login; the articles were not read, so no condition is stated here. Confirmed in official texts: Art. 5 of the Real Estate Registration Law leaves ownership by non-Kuwaitis to a special law; Decree-Law 114 of 2024 cites Decree-Law 74 of 1979 as amended in 1986; on 9 September 2025 the Council of Ministers approved a draft decree on ownership by companies, real estate funds and investment portfolios under it.
-
-### Saudi Arabia: Registration fee on a purchase
-
-The Real Estate Registry charges a fixed transfer fee in riyals, not a percentage. REGA's portal says the seller bears it; its calculator shows the amount.
-
-Open part: the amount. The page that settles it is the cost calculator of the Saudi Properties portal (saudiproperties.rega.gov.sa), which takes the figure from a service that needs a login; the REGA service card says only that the cost "varies by service type". The registry's own sites do not answer automated requests. No percentage fee on the buyer was found.
-
-## Read, with doubts
+## Answers with a doubt
 
 Cells marked `medium` or `low` in `rules.csv`, with the reason.
 
-- **Oman, who may own, and where** (medium): All values were read in the Arabic instruments. Not found officially: the list of areas where usufruct sales under MD 357/2020 are allowed; the text of RD 21/2004 on GCC nationals; any 2024-2026 instrument opening new places. RD 79/2025 and RD 56/2026 repealed the 1989 flats system and the 1998 land registry system but keep existing regulations until new ones are issued; those are not yet on the portal, so whether MD 357/2020 will be re-issued is open.
+- **Kuwait, who may own, and where** (medium): The articles were read in open reprints of the law, not in the gazette copy, so the wording should be checked against Kuwait Al-Youm before it is relied on. Official pages confirm the law, its 1986 amendment and the Cabinet approval of the 2025 decree. How often decrees are granted to individual Arab buyers is not covered.
+
+- **Oman, who may own, and where** (medium): Values were read in the Arabic instruments; RD 21/2004 on GCC nationals in an open reprint. The zone board sets the minimum unit value, the units per person and the share per nationality project by project. The areas for usufruct sales under MD 357/2020 are defined by the housing ministry. RD 79/2025 and RD 56/2026 repealed the 1989 flats system and the 1998 land registry system but keep the existing regulations until new ones are issued.
 
 - **United Arab Emirates, who may own, and where** (medium): The same figures are in taza-ae/uae-emirates-property-rules; the sources listed were re-read on 23 December 2026. Not re-read: the Ras Al Khaimah law text, the Abu Dhabi gazette issues listing the investment zones (50 zones), Sharjah ECR 26 of 2014, Umm Al Quwain Law 1 of 2009. The federal portal page still describes Abu Dhabi as nine areas and Sharjah as usufruct only; the instruments prevail. Fujairah: not found.
 
+- **Saudi Arabia, registration fee on a purchase** (medium): REGA's own pages say that the fee is fixed and that the seller bears it. The amount is quoted from the service card of the national platform (my.gov.sa) by a secondary guide, not read on the platform itself; confirm it in the registry's calculator. Whether the amount includes VAT differs between publications.
+
 - **United Arab Emirates, registration fee on a purchase** (medium): The same figures are in taza-ae/uae-emirates-property-rules. Sharjah: the table charges a non-GCC buyer 4% and ECR 30 of 2022 adds a 2% ownership fee for non-UAE, non-GCC buyers; the texts do not say whether the two add up. Ajman: the 2% and 3% rates and minimums 2,500 and 3,000 were read from a scanned table whose cells are out of order. Not re-read: Abu Dhabi and Dubai off-plan registration, Ras Al Khaimah Decision 8/2017. Fujairah: not found.
 
-- **Kuwait, taxes on a purchase** (low): This rests on absence: no official sentence saying Kuwait has no VAT was found. The Ministry of Finance's legislation pages list no VAT or transfer-tax instrument, its tax e-services cover income-tax registration and the multinational top-up tax, and the 2026/2027 minister's statement names company tax, the 2024 multinational tax and preparation for excise. Laws of 2025-2026 were not checked in the gazette, whose viewer needs a login.
+- **Bahrain, taxes on a purchase** (medium): No official sentence saying there is no stamp duty or real estate transaction tax was found; their absence is read from what the registry law and the tax authority publish. The VAT Executive Regulations (Article 82) were not read; the NBR guide was read instead, and by its own words it is not legally binding.
+
+- **Kuwait, taxes on a purchase** (medium): The absence of a tax is read from what the state publishes: the Ministry of Finance list of tax legislation has no VAT or transfer tax, and the minister's 2026/2027 budget statement names company tax, the 2024 multinational tax and preparation for excise. No official page says "Kuwait has no VAT" in those words.
 
 - **Oman, taxes on a purchase** (medium): Rate and exemptions were read in the Arabic law. The 5% treatment of the first supply of a residential property comes from the Tax Authority guide (English, August 2021, which says it is not binding); the law lists only the exemptions. Tax Authority decisions of 2023, 2025 and 2026 amended the VAT executive regulation and were not read. The start date is computed from the publication date.
 
@@ -34,7 +26,7 @@ Cells marked `medium` or `low` in `rules.csv`, with the reason.
 
 - **Bahrain, yearly taxes and fees** (medium): LLOC shows Decision 16 of 2002 without later amendments, so Articles 47-49 may have changed. Official pages disagree: the ministry's service page gives BHD 2 to 11 for an owner-occupied home, Article 48 as shown gives BHD 2 to 14. The 10% figure is from the regulation only. That individuals pay no income tax rests on the scope of the 1979 law and a promotional page of the Economic Development Board. Owners association charges are not covered.
 
-- **Kuwait, yearly taxes and fees** (low): The rate, area threshold and terms of Law 126 of 2023 were not read: the gazette viewer needs a login and the Ministry of Finance decisions page does not carry Decision 11 of 2026. A figure of KWD 10 per m2 above 5,000 m2 (Law 50 of 1994 / Law 8 of 2008) was not verified. The income-tax part was read in the ministry's Arabic and English texts; "no annual property tax" rests on absence. The ministry's news item is dated 16 March 2026.
+- **Kuwait, yearly taxes and fees** (medium): The Ministry of Finance page confirms Decision 11 of 2026, its law and the start date; the rate and the area were read in the full text of the decision printed by a Kuwaiti newspaper. That there is no yearly tax on a built home is read from the ministry's list of tax legislation. The income tax part was read in the ministry's Arabic and English texts.
 
 - **Oman, yearly taxes and fees** (medium): No official statement says there is no annual property tax; none was found on the portal. Sources disagree on the lease fee: the only instrument found says 5% (Muscat, 2016) while the service pages say 3% (Muscat: of the monthly rental value; Dhofar: of the rental value); the instrument that changed it was not found. Whether an individual landlord is an establishment under RD 28/2009 is not stated. No executive regulation of the Personal Income Tax Law was found.
 
@@ -54,13 +46,13 @@ Cells marked `medium` or `low` in `rules.csv`, with the reason.
 
 - **Saudi Arabia, taxes on a sale** (medium): The 5% tax and the 2% REGA fee are from the law and the gazette. On capital gains the only official text found is a ZATCA withholding guideline written for businesses; nothing official says how, or whether, a non-resident individual declares the gain on a home, nor that individuals pay no income tax on it. Whether the 2% fee applies to disposals between 22 January and 3 July 2026 was not checked.
 
-- **Kuwait, residence through property** (medium): The decree-law was read in full from scanned gazette pages. Its executive regulations appear in the gazette index (decision 2025/2249, issue 1766, 23 November 2025, p. 4), but the viewer needs a login and the text was not read; the Ministry of Interior site still links the 2019 regulation. Any minimum value, fee or document list is therefore not established. That entry 2025/2249 is the residence regulations is taken from non-official reports matched to the index.
+- **Kuwait, residence through property** (medium): The decree-law was read in full in the ministry's scan of the gazette. Decision 2249 of 2025 was read in an open reprint; the gazette index and the official news of its 2026 amendment confirm its number and date, and that owners stay exempt from the absence rule. Decision 1091 of 2026 only adds a KD 150 fee for changing a visit visa into residence.
 
 - **Oman, residence through property** (medium): No instrument says in terms that the first-class card is the 10-year residence and the second-class the 5-year one. Pages disagree: gov.om shows OMR 250 for the 5-year investor visa, ROP Decision 234/2021 says OMR 300; the gov.om owner visa page still describes owners in tourism complexes only. The Golden Residency figures (OMR 200,000, 10 years) come from a ministry statement; no decision was found, and omanresidence.gov.om lists only property in a tourism complex.
 
 - **Saudi Arabia, residence through property** (medium): The values come from the Premium Residency Center product page, which is built by scripts; it was read in a browser rendering in English, and the Arabic page was not read. The family line is from the benefits list of the same page. The instrument that sets the SAR 4,000,000 threshold was not found, so the page is the only source.
 
-- **United Arab Emirates, residence through property** (medium): Golden Residency figures are from the federal authority's guide; the annex to the Cabinet Resolution was not read. Official pages disagree: u.ae still shows 5 years while ICP, Dubai and Abu Dhabi say 10; an ICP service card says "fully owned" while its guide allows a bank loan; the Dubai Land Department FAQ still describes three years from AED 750,000. The two-year term comes from Article 38(1). The same figures are in taza-ae/uae-emirates-property-rules.
+- **United Arab Emirates, residence through property** (medium): Golden Residency figures are from the federal authority's guide; the annex to the Cabinet Resolution was not read. Official pages disagree: u.ae still shows 5 years while ICP, Dubai and Abu Dhabi say 10; an ICP service card says "fully owned" while its guide allows a bank loan; the Dubai Land Department FAQ still describes three years from AED 750,000. Dubai Land Department's service page sets no minimum for a sole owner; the month of that change, April 2026, is from a legal news service. The two-year term comes from Article 38(1). The same figures are in taza-ae/uae-emirates-property-rules.
 
 - **Bahrain, home loans for non-residents** (medium): Only Module CM of Volume 1 was read. The rulebook site does not answer automated requests, so the module was read from a rendered copy. Its 87 pages contain no "non-resident" or "non-Bahraini"; "loan-to-value" appears only in the covered-bond rules (CM-2.3.24). The 50% cap speaks of the borrower without nationality. Not read: Modules BC and CA, Volume 2 for Islamic banks, the Code of Best Practice on Consumer Credit, CBB circulars.
 

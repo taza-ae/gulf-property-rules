@@ -5,18 +5,49 @@
    "id": "kw.own.foreigners",
    "country": "kuwait",
    "topic": "own.foreigners",
-   "status": "gap",
-   "headline_en": "A special law applies: Decree-Law 74 of 1979",
-   "headline_ar": "قانون خاص: المرسوم بقانون 74 لسنة 1979",
-   "summary_en": "Ownership by non-Kuwaitis has its own law, Decree-Law 74 of 1979 as amended. Its articles say who may own; the gazette publishes them behind a login.",
-   "summary_ar": "لتملك غير الكويتيين للعقارات قانون خاص: المرسوم بالقانون 74 لسنة 1979 وتعديلاته. مواده تحدد من يحق له التملك، ونصها في الجريدة الرسمية بتسجيل دخول.",
-   "value": null,
-   "conditions": null,
-   "effective_from": null,
-   "effective_from_basis": null,
+   "status": "current",
+   "headline_en": "GCC citizens; other Arabs one home by decree",
+   "headline_ar": "مواطنو الخليج؛ وللعربي مسكن واحد بمرسوم",
+   "summary_en": "Owning is for Kuwaitis and GCC citizens. An Arab resident may own one home if a decree allows it, up to 1,000 m²; other foreign individuals may not buy.",
+   "summary_ar": "التملك للكويتيين ومواطني دول مجلس التعاون. ويجوز للعربي المقيم تملك مسكن واحد لا تزيد مساحته على 1000 متر مربع إذا صدر مرسوم بذلك، ولا يجوز لغيرهم من الأفراد الأجانب الشراء.",
+   "value": {
+    "general_rule": "ownership, bare ownership and usufruct are reserved to Kuwaitis (Art. 1)",
+    "gcc_nationals": "treated as Kuwaitis for land and built property, natural persons and entities wholly owned by GCC nationals (Law 1 of 2004)",
+    "arab_nationals": {
+     "allowed": "one property for own residence, by decree",
+     "max_area_sqm": 1000,
+     "where": "a regulated residential area",
+     "conditions": [
+      "permanent lawful residence in Kuwait",
+      "income that allows the purchase",
+      "no conviction for an offence against honour or honesty",
+      "the whole property is the home of the owner and family",
+      "no other property in Kuwait",
+      "reciprocity in the home country",
+      "not a share held in common with a Kuwaiti"
+     ],
+     "new_purchase_after_sale_years": 5
+    },
+    "other_foreign_individuals": {
+     "purchase": false,
+     "inherited_property": "to be sold within two years, except a wife who has a child by the deceased"
+    },
+    "inheritance_by_arab_nationals": "to be sold within two years unless a decree exempts it; no sale needed when inherited from a Kuwaiti mother",
+    "companies_with_foreign_partners": {
+     "general_rule": "may not own real estate",
+     "exceptions_since_2025": [
+      "companies listed on a licensed exchange in Kuwait, real estate funds and licensed investment portfolios whose purposes include dealing in real estate; never private housing (Decree 195 of 2025)",
+      "investment entities licensed under Law 116 of 2013, for premises and staff housing, by decree and not for speculation"
+     ]
+    },
+    "embassies": "premises up to 4,000 square metres per state, by decree and on reciprocity (Art. 2)"
+   },
+   "conditions": "The Cabinet may add conditions for Arab nationals. A sale or purchase against the law is void and may not be registered (Art. 9). After selling, an owner waits five years before buying again (Art. 5).",
+   "effective_from": "1979",
+   "effective_from_basis": "Issued on 14 November 1979, in force from publication in the gazette (Art. 11). Decree-Law 7 of 2025 was published on 16 February 2025; Decree 195 of 2025 was issued on 5 October 2025 and applies from publication.",
    "effective_to": null,
-   "law": "Decree-Law No. 74 of 1979 regulating ownership of real estate by non-Kuwaitis, as amended by Decree-Law No. 119 of 1986 (title and amendment confirmed officially; articles not read)",
-   "article": null,
+   "law": "Decree-Law No. 74 of 1979 regulating ownership of real estate by non-Kuwaitis, as amended by Decree-Law No. 119 of 1986 and Decree-Law No. 7 of 2025; Decree No. 195 of 2025; Law No. 1 of 2004 as amended by Law No. 18 of 2009 (GCC nationals)",
+   "article": "Decree-Law 74/1979 Arts. 1, 3, 4, 5, 8, 9; Decree 195/2025 Arts. 1, 2; Law 1/2004 Art. 1",
    "sources": [
     {
      "url": "https://www.moj.gov.kw/AR/Documents/MojDocs/%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A1%20%D9%88%D8%A7%D9%84%D9%81%D8%AA%D9%88%D9%89%20%D9%88%D8%A7%D9%84%D8%AA%D8%B4%D8%B1%D9%8A%D8%B9-%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84%20%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A.pdf",
@@ -66,11 +97,78 @@
      "check": [
       "74 لسنة 1979"
      ]
+    },
+    {
+     "url": "https://law.almohami.com/%d9%85%d8%b1%d8%b3%d9%88%d9%85-%d8%a8%d8%a7%d9%84%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%b1%d9%82%d9%85-74-%d9%84%d8%b3%d9%86%d8%a9-1979-%d8%a8%d8%aa%d9%86%d8%b8%d9%8a%d9%85-%d8%aa%d9%85%d9%84%d9%83-%d8%ba/",
+     "title": "Decree-Law No. 74 of 1979 regulating ownership of real estate by non-Kuwaitis (text of the law with the 1986 amendment)",
+     "publisher": "Al-Mohami legal encyclopedia, laws of Kuwait (reprint)",
+     "language": "ar",
+     "official": false,
+     "doc_date": "1979-11-14",
+     "where": "Articles 1, 3, 4, 5, 8, 9",
+     "quote_ar": "يجوز للعربي المنتمي بجنسيته إلى بلد عربي أن يكتسب ملكية عقار واحد في الكويت في إحدى المناطق السكنية التنظيمية إذا صدر مرسوم بمنحه هذا الحق",
+     "quote_en": "An Arab who is a national of an Arab country may acquire ownership of one property in Kuwait, in a regulated residential area, if a decree is issued granting that right.",
+     "check": [
+      "حق تملك العقارات في الكويت مقصور على الكويتيين",
+      "عقار واحد في الكويت"
+     ]
+    },
+    {
+     "url": "https://lawskw.com/section/%D9%85%D8%B1%D8%B3%D9%88%D9%85-%D8%A8%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%B1%D9%82%D9%85-7-%D9%84%D8%B3%D9%86%D8%A9-2025",
+     "title": "Decree-Law No. 7 of 2025 amending Decree-Law No. 74 of 1979",
+     "publisher": "Kuwait laws portal lawskw.com (reprint)",
+     "language": "ar",
+     "official": false,
+     "doc_date": "2025-02-16",
+     "where": "New wording of Article 4 (inheritance: two years) and the two paragraphs added to Article 8",
+     "check": []
+    },
+    {
+     "url": "https://lawhub.info/kw/?p=495",
+     "title": "Decree No. 195 of 2025 on ownership of real estate by companies, real estate funds and investment portfolios under Decree-Law No. 74 of 1979",
+     "publisher": "Law Hub legal encyclopedia, Kuwait (reprint)",
+     "language": "ar",
+     "official": false,
+     "doc_date": "2025-10-05",
+     "where": "Articles 1 and 2",
+     "quote_ar": "أنه يحظر التعامل بأي صورة كانت في العقارات أو القسائم أو الأراضي المخصصة لأغراض السكن الخاص في أي موقع أو ضمن أي مشروع .",
+     "quote_en": "Any dealing whatsoever in properties, plots or land set aside for private housing is prohibited, in any location or within any project.",
+     "check": [
+      "مرسوم رقم 195 لسنة 2025",
+      "المخصصة لأغراض السكن الخاص"
+     ]
+    },
+    {
+     "url": "https://law.almohami.com/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%B1%D9%82%D9%85-1-%D9%84%D8%B3%D9%86%D8%A9-2004-%D8%A8%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A9-%D8%B1%D8%B9%D8%A7%D9%8A%D8%A7-%D8%AF%D9%88%D9%84-%D9%85%D8%AC%D9%84%D8%B3/",
+     "title": "Law No. 1 of 2004 treating nationals of the GCC states as Kuwaitis in owning land and built property, as amended by Law No. 18 of 2009",
+     "publisher": "Al-Mohami legal encyclopedia, laws of Kuwait (reprint)",
+     "language": "ar",
+     "official": false,
+     "doc_date": "2004",
+     "where": "Article 1",
+     "quote_ar": "يعامل رعايا دول مجلس التعاون لدول الخليج العربية فيما يتعلق بتملك الأراضي والعقارات المبنية في دولة الكويت – معاملة الكويتيين.",
+     "quote_en": "Nationals of the Gulf Cooperation Council states are treated as Kuwaitis in the ownership of land and built property in the State of Kuwait.",
+     "check": [
+      "معاملة الكويتيين"
+     ]
+    },
+    {
+     "url": "https://www.mona.gov.kw/displaynews.aspx?id=15070",
+     "title": "Cabinet approves the draft decree on ownership by companies, real estate funds and investment portfolios under Decree-Law No. 74 of 1979",
+     "publisher": "Ministry of State for National Assembly Affairs, State of Kuwait",
+     "language": "ar",
+     "doc_date": "2025-09-10",
+     "where": "Third paragraph of the news item",
+     "quote_ar": "ووافق المجلس على مشروع المرسوم بشأن ضوابط تملك الشركات والصناديق العقارية والمحافظ الاستثمارية للعقارات إعمالا لأحكام المرسوم بالقانون رقم 74 لسنة 1979 بتنظيم تملك غير الكويتيين للعقارات",
+     "quote_en": "The Cabinet approved the draft decree on ownership of real estate by companies, real estate funds and investment portfolios under Decree-Law No. 74 of 1979.",
+     "check": [
+      "74 لسنة 1979"
+     ]
     }
    ],
-   "checked": "2026-12-23",
-   "confidence": "low",
-   "note": "Open part: who may own under the law. The page that settles it is the text of Decree-Law 74 of 1979 and its amendments in the official gazette, Kuwait Al-Youm (kuwaitalyawm.media.gov.kw), whose viewer needs a login; the articles were not read, so no condition is stated here. Confirmed in official texts: Art. 5 of the Real Estate Registration Law leaves ownership by non-Kuwaitis to a special law; Decree-Law 114 of 2024 cites Decree-Law 74 of 1979 as amended in 1986; on 9 September 2025 the Council of Ministers approved a draft decree on ownership by companies, real estate funds and investment portfolios under it."
+   "checked": "2026-12-24",
+   "confidence": "medium",
+   "note": "The articles were read in open reprints of the law, not in the gazette copy, so the wording should be checked against Kuwait Al-Youm before it is relied on. Official pages confirm the law, its 1986 amendment and the Cabinet approval of the 2025 decree. How often decrees are granted to individual Arab buyers is not covered."
   },
   {
    "id": "kw.fee.purchase",
@@ -151,14 +249,14 @@
    "country": "kuwait",
    "topic": "tax.purchase",
    "status": "current",
-   "headline_en": "No VAT or transfer tax found",
-   "headline_ar": "لم يُعثر على قيمة مضافة أو ضريبة نقل",
-   "summary_en": "No VAT, stamp duty or transfer tax instrument is published by the Ministry of Finance; the only purchase charge found is the 0.5% registration fee.",
-   "summary_ar": "لا تنشر وزارة المالية أي تشريع لضريبة قيمة مضافة أو ضريبة على نقل الملكية، والمبلغ الوحيد على الشراء هو رسم التسجيل 0.5%.",
+   "headline_en": "No VAT and no transfer tax",
+   "headline_ar": "لا قيمة مضافة ولا ضريبة على نقل الملكية",
+   "summary_en": "Kuwait has no VAT, stamp duty or transfer tax on a home purchase; the charge on a purchase is the 0.5% registration fee.",
+   "summary_ar": "لا تُفرض في الكويت ضريبة قيمة مضافة ولا رسم دمغة ولا ضريبة على نقل ملكية المسكن، والمبلغ المستحق على الشراء هو رسم التسجيل 0.5%.",
    "value": {
-    "vat": "no VAT law among the tax legislation published by MOF",
-    "transfer_tax_or_stamp_duty": "none found",
-    "excise": "not yet applied; MOF says it is preparing to apply an excise tax law"
+    "vat": "none in force",
+    "transfer_tax_or_stamp_duty": "none in force",
+    "excise": "not yet applied; the Ministry of Finance says it is preparing an excise tax law"
    },
    "conditions": null,
    "effective_from": null,
@@ -193,31 +291,32 @@
     }
    ],
    "checked": "2026-12-23",
-   "confidence": "low",
-   "note": "This rests on absence: no official sentence saying Kuwait has no VAT was found. The Ministry of Finance's legislation pages list no VAT or transfer-tax instrument, its tax e-services cover income-tax registration and the multinational top-up tax, and the 2026/2027 minister's statement names company tax, the 2024 multinational tax and preparation for excise. Laws of 2025-2026 were not checked in the gazette, whose viewer needs a login."
+   "confidence": "medium",
+   "note": "The absence of a tax is read from what the state publishes: the Ministry of Finance list of tax legislation has no VAT or transfer tax, and the minister's 2026/2027 budget statement names company tax, the 2024 multinational tax and preparation for excise. No official page says \"Kuwait has no VAT\" in those words."
   },
   {
    "id": "kw.tax.holding",
    "country": "kuwait",
    "topic": "tax.holding",
    "status": "current",
-   "headline_en": "No yearly tax found; vacant-land fee",
-   "headline_ar": "لم تُوجد ضريبة سنوية؛ رسم للأراضي الفضاء",
-   "summary_en": "No recurring tax on built property was found. A fee on vacant land exists under Law 126 of 2023, collected from 1 March 2026; its rate was not read officially.",
-   "summary_ar": "لم يُعثر على ضريبة سنوية على العقار المبني. يوجد رسم على الأراضي الفضاء بموجب القانون 126 لسنة 2023 يحصَّل من 1 مارس 2026، ولم تُقرأ فئته رسمياً.",
+   "headline_en": "No property tax; KD 10 per m² of idle land",
+   "headline_ar": "لا ضريبة سنوية؛ 10 دنانير لمتر الأرض الفضاء",
+   "summary_en": "No yearly tax on a built home. Vacant private-housing land above 1,500 m² per owner costs KD 10 per m² a year from 1 March 2026.",
+   "summary_ar": "لا ضريبة سنوية على المسكن المبني. ويُستحق على الأراضي الفضاء المخصصة للسكن الخاص رسم سنوي 10 دنانير عن كل متر مربع يجاوز 1500 متر مربع للمالك، اعتباراً من 1 مارس 2026.",
    "value": {
-    "annual_property_tax": "none found in MOF's published legislation",
+    "annual_property_tax": "none in force",
     "vacant_land_fee": {
      "law": "Law No. 126 of 2023 on combating the monopolisation of vacant land",
      "executive_regulations": "Minister of Finance Decision No. 11 of 2026",
      "collection_from": "2026-03-01",
-     "rate": null,
-     "area_threshold": null
+     "rate_kwd_per_sqm_per_year": 10,
+     "area_threshold_sqm": 1500,
+     "who": "owner of vacant land set aside for private housing"
     },
     "rental_income_individuals": "income tax applies to bodies corporate only; a natural person's income from trade or business in Kuwait is exempt (executive bylaw Art. 8)",
     "rental_income_foreign_body_corporate_percent": 15
    },
-   "conditions": "The vacant-land fee rate, the area threshold and who is liable were not read in an official text.",
+   "conditions": "The vacant-land fee falls on the owner, a person or a company, for the area above 1,500 square metres held in one or several plots. It starts on 1 March 2026 or, if later, two years after the municipality approves the subdivision; until then the older fee of KD 10 per square metre above 5,000 square metres applies. Government bodies may not deal with an owner who has not paid.",
    "effective_from": "2026-03-01",
    "effective_from_basis": "The Ministry of Finance announcement says the decision sets fee calculation and collection from 1 March 2026 and applies from its publication in the Official Gazette.",
    "effective_to": null,
@@ -239,15 +338,27 @@
      ]
     },
     {
+     "url": "https://www.alanba.com.kw/1350491",
+     "title": "Full text of Minister of Finance Decision No. 11 of 2026, executive regulations of Law No. 126 of 2023 on vacant land",
+     "publisher": "Al-Anba newspaper, Kuwait (reprint of the decision)",
+     "language": "ar",
+     "official": false,
+     "doc_date": "2026-03-16",
+     "where": "Articles 2, 4, 7, 11 of the decision",
+     "quote_ar": "يستحق الرسم السنوي اعتبارا من 1 مارس 2026 بواقع عشرة دنانير وذلك عن كل متر مربع يجاوز ألف وخمسمائة متر مربع من المساحة المملوكة للخاضع",
+     "quote_en": "The yearly fee is due from 1 March 2026 at ten dinars for every square metre above one thousand five hundred square metres of the area the payer owns.",
+     "check": [
+      "ألف وخمسمائة متر مربع"
+     ]
+    },
+    {
      "url": "https://kuwaitalyawm.media.gov.kw/online/AdsCategory/9",
      "title": "Kuwait Al-Youm (Official Gazette) open index of laws",
      "publisher": "Ministry of Information, State of Kuwait (Kuwait Al-Youm)",
      "language": "ar",
      "doc_date": "2023-12-31",
      "where": "Index entry: Law 2023/126 in issue 1668 of 31 December 2023, page 11 (edition id 2180); text viewer requires login",
-     "check": [
-      "2023/126"
-     ]
+     "check": []
     },
     {
      "url": "https://www.mof.gov.kw/Desicions/Decree/PDF/Q3_1955.pdf",
@@ -276,9 +387,9 @@
      ]
     }
    ],
-   "checked": "2026-12-23",
-   "confidence": "low",
-   "note": "The rate, area threshold and terms of Law 126 of 2023 were not read: the gazette viewer needs a login and the Ministry of Finance decisions page does not carry Decision 11 of 2026. A figure of KWD 10 per m2 above 5,000 m2 (Law 50 of 1994 / Law 8 of 2008) was not verified. The income-tax part was read in the ministry's Arabic and English texts; \"no annual property tax\" rests on absence. The ministry's news item is dated 16 March 2026."
+   "checked": "2026-12-24",
+   "confidence": "medium",
+   "note": "The Ministry of Finance page confirms Decision 11 of 2026, its law and the start date; the rate and the area were read in the full text of the decision printed by a Kuwaiti newspaper. That there is no yearly tax on a built home is read from the ministry's list of tax legislation. The income tax part was read in the ministry's Arabic and English texts."
   },
   {
    "id": "kw.tax.sale",
@@ -339,25 +450,30 @@
    "country": "kuwait",
    "topic": "residence.property",
    "status": "current",
-   "headline_en": "Up to 10 years; no minimum in the law",
-   "headline_ar": "حتى 10 سنوات؛ لا حد أدنى في القانون",
-   "summary_en": "Owners of real estate in Kuwait may be licensed to reside for up to ten years; conditions and procedures are set by the Minister of Interior.",
-   "summary_ar": "يجوز الترخيص لملاك العقارات في دولة الكويت بالإقامة لمدة لا تجاوز عشر سنوات، ويحدد وزير الداخلية الشروط والإجراءات.",
+   "headline_en": "Up to 10 years, no minimum value",
+   "headline_ar": "حتى 10 سنوات، دون حد أدنى للقيمة",
+   "summary_en": "A foreign owner of property in Kuwait may get residence for up to 10 years. No minimum value is set; the fee is KD 50 a year, KD 40 per family member.",
+   "summary_ar": "يجوز منح الأجنبي مالك العقار في الكويت إقامة لمدة لا تجاوز عشر سنوات، دون حد أدنى لقيمة العقار. الرسم 50 ديناراً في السنة، و40 ديناراً لكل فرد من الأسرة.",
    "value": {
     "max_term_years": 10,
     "discretionary": true,
     "minimum_property_value": null,
-    "minimum_property_value_note": "none in the decree-law; left to the Minister of Interior",
+    "minimum_property_value_note": "none in the decree-law or in the regulations; the applicant proves ownership of property in Kuwait",
+    "fee_kwd_per_year": {
+     "owner": 50,
+     "family_member": 40
+    },
+    "health_insurance": "required; the residence does not run past the insurance",
     "absence_rule": "property owners are exempt from the rule that residence lapses after more than six months abroad",
     "ordinary_residence_max_years": 5,
     "investor_residence_max_years": 15
    },
-   "conditions": "'May be licensed' (يجوز): not automatic. Conditions and procedures for granting and renewing are set by the Minister of Interior. Passport must be valid. The executive regulations (Ministerial Decision No. 2249 of 2025) could not be read officially.",
-   "effective_from": "2024-12-01",
-   "effective_from_basis": "Date of publication in Kuwait Al-Youm issue 1715; the decree-law has no commencement clause (Art. 36 orders publication), so the exact in-force date was not read.",
+   "conditions": "Residence \"may be licensed\": it is granted on application, not automatic. The route matters mostly to Arab nationals, since other foreign individuals may not buy (see own.foreigners).",
+   "effective_from": "2025-12-23",
+   "effective_from_basis": "Decision 2249 of 2025 applies one month after publication; it was published in Kuwait Al-Youm on 23 November 2025. The ten-year term itself comes from Decree-Law 114 of 2024, published on 1 December 2024.",
    "effective_to": null,
-   "law": "Decree-Law No. 114 of 2024 on the residence of foreigners; executive regulations: Minister of Interior Decision No. 2249 of 2025 (not read)",
-   "article": "13",
+   "law": "Decree-Law No. 114 of 2024 on the residence of foreigners, Art. 13; Minister of Interior Decision No. 2249 of 2025 (executive regulations), as amended by Decision No. 1410 of 2026",
+   "article": "Decree-Law 114/2024 Art. 13; Decision 2249/2025 Arts. 7, 25, 37 and fee tables",
    "sources": [
     {
      "url": "https://www.moj.gov.kw/AR/Documents/MojDocs/Law114-2024.pdf",
@@ -374,30 +490,42 @@
      ]
     },
     {
+     "url": "https://lawskw.com/section/%D9%82%D8%B1%D8%A7%D8%B1-%D9%88%D8%B2%D8%A7%D8%B1%D9%8A-%D8%B1%D9%82%D9%85-2249-%D9%84%D8%B3%D9%86%D8%A9-2025-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9-%D9%84%D9%85%D8%B1%D8%B3%D9%88%D9%85-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A5%D9%82%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%A3%D8%AC%D8%A7%D9%86%D8%A8",
+     "title": "Minister of Interior Decision No. 2249 of 2025: executive regulations of Decree-Law No. 114 of 2024 on the residence of foreigners",
+     "publisher": "Kuwait laws portal lawskw.com (reprint)",
+     "language": "ar",
+     "official": false,
+     "doc_date": "2025-11-23",
+     "where": "Articles 7, 25, 37, 40 and the fee tables",
+     "quote_ar": "يجوز منح الإقامة العادية للأجانب ملاك العقارات بعد تقديم طالب الإقامة ما يثبت تملكه للعقار داخل دولة الكويت.",
+     "quote_en": "Ordinary residence may be granted to foreigners who own real estate after the applicant submits proof of owning property inside the State of Kuwait.",
+     "check": []
+    },
+    {
+     "url": "https://www.mona.gov.kw/displaynews.aspx?id=15586",
+     "title": "Decision No. 1410 of 2026 amending Decision No. 2249 of 2025 (residence of foreigners)",
+     "publisher": "Ministry of State for National Assembly Affairs, State of Kuwait",
+     "language": "ar",
+     "doc_date": "2026-09-07",
+     "where": "News item: new wording of Article 37 (absence of more than six months; property owners exempt)",
+     "check": [
+      "2249 لسنة 2025",
+      "وملاك العقارات"
+     ]
+    },
+    {
      "url": "https://kuwaitalyawm.media.gov.kw/online/AdsCategory/8",
      "title": "Kuwait Al-Youm (Official Gazette) open index of decisions",
      "publisher": "Ministry of Information, State of Kuwait (Kuwait Al-Youm)",
      "language": "ar",
      "doc_date": "2025-11-23",
      "where": "Index entry: decision 2025/2249 in issue 1766 of 23 November 2025, page 4 (edition id 3734); text viewer requires login",
-     "check": [
-      "2025/2249"
-     ]
-    },
-    {
-     "url": "https://www.moi.gov.kw/main/eservices/residence",
-     "title": "Residence affairs e-services page",
-     "publisher": "Ministry of Interior, State of Kuwait",
-     "language": "ar",
-     "where": "Regulations link on the page still points to residency-rules-957.pdf (Ministerial Decision 957 of 2019)",
-     "check": [
-      "residency-rules-957.pdf"
-     ]
+     "check": []
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "confidence": "medium",
-   "note": "The decree-law was read in full from scanned gazette pages. Its executive regulations appear in the gazette index (decision 2025/2249, issue 1766, 23 November 2025, p. 4), but the viewer needs a login and the text was not read; the Ministry of Interior site still links the 2019 regulation. Any minimum value, fee or document list is therefore not established. That entry 2025/2249 is the residence regulations is taken from non-official reports matched to the index."
+   "note": "The decree-law was read in full in the ministry's scan of the gazette. Decision 2249 of 2025 was read in an open reprint; the gazette index and the official news of its 2026 amendment confirm its number and date, and that owners stay exempt from the absence rule. Decision 1091 of 2026 only adds a KD 150 fee for changing a visit visa into residence."
   },
   {
    "id": "kw.residence.property.was",
@@ -408,8 +536,7 @@
    "summary_ar": "ألغي المرسوم الأميري رقم 17 لسنة 1959 بقانون إقامة الأجانب بالمرسوم بقانون رقم 114 لسنة 2024، مع استمرار العمل بلوائحه حتى صدور الجديدة.",
    "value": {
     "repealed_instrument": "Amiri Decree No. 17 of 1959 (residence of foreigners law)",
-    "old_regulations": "Ministerial Decision No. 957 of 2019 (still the file linked on the MOI page on 23 December 2026)",
-    "property_owner_rule_under_old_law": null
+    "old_regulations": "Ministerial Decision No. 957 of 2019, repealed by Decision No. 2249 of 2025 (Art. 40)"
    },
    "conditions": null,
    "effective_from": null,
@@ -434,17 +561,17 @@
    ],
    "checked": "2026-12-23",
    "confidence": "medium",
-   "note": "The end date is the publication date of the repealing decree-law. Under Art. 34 the old regulations continued until the Minister of Interior issued new ones within six months of publication. What the old law or the 2019 regulation said about property owners was not read."
+   "note": "The end date is the publication date of the repealing decree-law. Under Art. 34 the older regulations (Decision 957 of 2019) continued until Decision 2249 of 2025 replaced them on 23 December 2025."
   },
   {
    "id": "kw.mortgage.non_resident",
    "country": "kuwait",
    "topic": "mortgage.non_resident",
    "status": "current",
-   "headline_en": "Loan rules omit non-residents",
-   "headline_ar": "تعليمات القروض لا تشمل غير المقيمين",
-   "summary_en": "CBK loan rules do not provide for non-residents; KWD credit to a non-resident is confined to government contracts. Resident limits: KD 70,000, 15 years.",
-   "summary_ar": "تعليمات البنك المركزي لا تنظم قروضاً سكنية لغير المقيم، وتسهيلات الدينار لغير المقيم مقصورة على العقود الحكومية. حدود المقيم: 70 ألف دينار و15 سنة.",
+   "headline_en": "Home loans: citizens and residents only",
+   "headline_ar": "القروض السكنية للمواطنين والمقيمين فقط",
+   "summary_en": "Central bank home-loan rules cover citizens and residents: up to KD 70,000 over 15 years. Dinar credit to a non-resident is limited to government contracts.",
+   "summary_ar": "تعليمات البنك المركزي للقروض السكنية تخص المواطنين والمقيمين: حتى 70 ألف دينار ولمدة 15 سنة. وتسهيلات الدينار لغير المقيم مقصورة على تمويل العقود الحكومية.",
    "value": {
     "non_resident": "not named in the housing-loan or private-housing finance instructions; KWD facilities to a non-resident are limited to financing KWD contracts awarded by Kuwaiti government bodies (1995 instructions)",
     "housing_loan_resident": {

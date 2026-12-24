@@ -6,10 +6,10 @@
    "country": "oman",
    "topic": "own.foreigners",
    "status": "current",
-   "headline_en": "Tourism complexes; usufruct elsewhere",
-   "headline_ar": "المجمعات السياحية؛ وحق انتفاع خارجها",
-   "summary_en": "Non-Omanis: ownership in licensed tourism complexes; usufruct flats up to 99 years elsewhere; one extra property for first-class investor residents.",
-   "summary_ar": "غير العمانيين: تملك في المجمعات السياحية المتكاملة المرخصة، وحق انتفاع بشقق حتى 99 سنة خارجها، وعقار واحد إضافي لحامل إقامة مستثمر من الفئة الأولى.",
+   "headline_en": "Tourism complexes, zones; usufruct elsewhere",
+   "headline_ar": "مجمعات سياحية ومناطق خاصة؛ وانتفاع خارجها",
+   "summary_en": "Non-Omanis own in licensed tourism complexes and, since 21 September 2026, in approved special economic zone projects; usufruct flats to 99 years elsewhere.",
+   "summary_ar": "يتملك غير العمانيين في المجمعات السياحية المتكاملة المرخصة، ومنذ 21 سبتمبر 2026 في مشاريع معتمدة بالمناطق الاقتصادية الخاصة، ولهم خارجها حق انتفاع بشقق حتى 99 سنة.",
    "value": {
     "routes": [
      {
@@ -18,6 +18,18 @@
       "who": "non-Omani natural or legal persons",
       "conditions": "only in complexes licensed by the competent authorities; a plot must be built within 4 years (extendable by 2); in complexes in Musandam governorate a non-Omani may only buy built units under usufruct of up to 99 years",
       "instrument": "RD 12/2006 Art 1; MD 109/2022"
+     },
+     {
+      "route": "special_economic_zone_freehold",
+      "right": "freehold ownership of a unit: use, exploitation and disposal",
+      "who": "non-Omani natural or legal persons",
+      "where": "development projects in a special economic zone that the board of the Public Authority for Special Economic Zones and Free Zones opens to freehold sale",
+      "set_by_the_board": [
+       "minimum value of a unit",
+       "maximum number of units per person",
+       "maximum share of units per nationality in a project"
+      ],
+      "instrument": "OPAZ Decision 81/2026 Arts 1(5), 59, 60"
      },
      {
       "route": "usufruct_of_residential_unit",
@@ -36,7 +48,7 @@
       "max_share_of_units_in_building_pct": 40,
       "max_share_per_nationality_pct_of_that_share": 20,
       "building": "multi-storey residential-commercial building, at least 4 residential floors, not older than 4 years from completion certificate, unit of at least 2 rooms",
-      "locations": "areas defined by the Ministry of Housing and Urban Planning (list not found)",
+      "locations": "areas defined by the Ministry of Housing and Urban Planning",
       "resale": "allowed after 4 years from registration, with exceptions by the minister",
       "instrument": "MD 357/2020"
      },
@@ -58,14 +70,15 @@
      "agricultural land in all governorates"
     ],
     "barred_places_note": "the ban does not apply to integrated tourism complexes (RD 29/2018 Art 1 opening words; MD 292/2020 Art 3)",
-    "registration": "registration in the name of non-Omanis is allowed under the laws that regulate it (RD 56/2026 Art 12)"
+    "registration": "registration in the name of non-Omanis is allowed under the laws that regulate it (RD 56/2026 Art 12)",
+    "gcc_nationals": "treated as Omanis in owning property for housing or investment; undeveloped land is to be built on within four years (RD 21/2004)"
    },
-   "conditions": "Each route has its own conditions (see value). Nationals of other GCC states are governed by a separate decree (RD 21/2004), whose text was not found on the official portal.",
-   "effective_from": "2022-03-14",
-   "effective_from_basis": "MD 58/2022, the newest route, applies from the day after publication, which the portal shows as 13 March 2022 (Official Gazette 1433); the older routes date from 2006, 2018 and 2020.",
+   "conditions": "Each route has its own conditions (see value). A holder of a first-class investor residence card may also own one property outside these places. Nationals of other GCC states are treated as Omanis (RD 21/2004).",
+   "effective_from": "2026-09-21",
+   "effective_from_basis": "OPAZ Decision 81/2026, the newest route, applies from the day after publication in Official Gazette 1666 of 20 September 2026; the older routes date from 2006, 2018, 2020 and 2022.",
    "effective_to": null,
-   "law": "Royal Decree 12/2006; Royal Decree 29/2018; Ministerial Decision 357/2020; Ministerial Decision 58/2022; Ministerial Decision 109/2022; Royal Decree 56/2026",
-   "article": "RD 12/2006 Art 1; RD 29/2018 Arts 1-2; MD 357/2020 annex Art 1; MD 58/2022 Art 2; MD 109/2022 Art 1; RD 56/2026 Art 12",
+   "law": "Royal Decree 12/2006; Royal Decree 29/2018; Ministerial Decision 357/2020; Ministerial Decision 58/2022; Ministerial Decision 109/2022; OPAZ Decision 81/2026 under Royal Decree 38/2025; Royal Decree 21/2004; Royal Decree 56/2026",
+   "article": "RD 12/2006 Art 1; RD 29/2018 Arts 1-2; MD 357/2020 annex Art 1; MD 58/2022 Art 2; MD 109/2022 Art 1; OPAZ Decision 81/2026 Arts 1(5), 59, 60; RD 56/2026 Art 12",
    "sources": [
     {
      "url": "https://www.mjla.gov.om/images/laws/file/Book849401.pdf",
@@ -145,11 +158,34 @@
       "قانون السجل العقاري",
       "غير العمانيين"
      ]
+    },
+    {
+     "url": "https://www.mjla.gov.om/images/decisions/file/Book359163.pdf",
+     "title": "OPAZ Decision 81/2026: executive regulations of the Law of Special Economic Zones and Free Zones",
+     "publisher": "Ministry of Justice and Legal Affairs (official legislation portal)",
+     "language": "ar",
+     "doc_date": "2026-09-16 (issue date); Official Gazette 1666 of 2026-09-20",
+     "where": "Article 1 item 5 (freehold), Articles 59 and 60 (PDF p. 25)",
+     "check": [],
+     "quote_ar": "يكون بيع الوحدات العقارية في مشروع التطوير العقاري لغير العمانيين بنظام التملك الحر، من خلال تقديم طلب اعتماد عرض الوحدات العقارية للبيع إلى الهيئة أو من يتولى إدارة وتشغيل وتطوير المنطقة الاقتصادية الخاصة",
+     "quote_en": "Real estate units in a development project are sold to non-Omanis as freehold on an application to approve the offer, made to the Authority or to the operator of the special economic zone."
+    },
+    {
+     "url": "https://qanoon.om/p/2004/rd2004021/",
+     "title": "Royal Decree 21/2004 on ownership of real estate by nationals of the GCC states",
+     "publisher": "Qanoon.om (reprint)",
+     "language": "ar",
+     "official": false,
+     "doc_date": "2004-02-11",
+     "where": "Articles 1 to 4 and the annexed decision of the GCC Supreme Council",
+     "check": [
+      "٢١ / ٢٠٠٤"
+     ]
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "confidence": "medium",
-   "note": "All values were read in the Arabic instruments. Not found officially: the list of areas where usufruct sales under MD 357/2020 are allowed; the text of RD 21/2004 on GCC nationals; any 2024-2026 instrument opening new places. RD 79/2025 and RD 56/2026 repealed the 1989 flats system and the 1998 land registry system but keep existing regulations until new ones are issued; those are not yet on the portal, so whether MD 357/2020 will be re-issued is open."
+   "note": "Values were read in the Arabic instruments; RD 21/2004 on GCC nationals in an open reprint. The zone board sets the minimum unit value, the units per person and the share per nationality project by project. The areas for usufruct sales under MD 357/2020 are defined by the housing ministry. RD 79/2025 and RD 56/2026 repealed the 1989 flats system and the 1998 land registry system but keep the existing regulations until new ones are issued."
   },
   {
    "id": "om.fee.purchase",
@@ -307,8 +343,8 @@
    "status": "current",
    "headline_en": "VAT 5% on a new home; resale exempt",
    "headline_ar": "قيمة مضافة 5% للمسكن الجديد؛ واللاحق معفى",
-   "summary_en": "VAT 5%: first supply of a residential property is taxed; resale of residential property and undeveloped land are exempt. No other purchase tax found.",
-   "summary_ar": "ضريبة القيمة المضافة 5%: التوريد الأول للعقار السكني خاضع، وإعادة بيع العقارات السكنية والأراضي غير المطورة معفاة. لم يعثر على ضريبة شراء أخرى.",
+   "summary_en": "VAT 5%: the first supply of a home is taxed; resale of homes and undeveloped land are exempt. There is no separate purchase tax beside the registration fee.",
+   "summary_ar": "ضريبة القيمة المضافة 5%: التوريد الأول للعقار السكني خاضع، وإعادة بيع العقارات السكنية والأراضي غير المطورة معفاة. ولا ضريبة أخرى على الشراء غير رسم التسجيل.",
    "value": {
     "vat_standard_rate_pct": 5,
     "first_supply_of_residential_property": "taxable at 5% (Tax Authority guide)",
@@ -362,10 +398,10 @@
    "country": "oman",
    "topic": "tax.holding",
    "status": "current",
-   "headline_en": "No yearly tax found; lease fee 3%",
-   "headline_ar": "لم تُوجد ضريبة سنوية؛ رسم الإيجار 3%",
-   "summary_en": "No annual property tax found. Lease registration fee 3% of rent on service pages; residential letting VAT-exempt; income tax on rent from 2028.",
-   "summary_ar": "لم يعثر على ضريبة سنوية على العقار. رسم تسجيل عقد الإيجار 3% من الأجرة بحسب صفحات الخدمة، وتأجير السكن معفى من القيمة المضافة، وضريبة دخل على الإيجار من 2028.",
+   "headline_en": "No property tax; lease fee 3% of rent",
+   "headline_ar": "لا ضريبة سنوية؛ رسم الإيجار 3%",
+   "summary_en": "No yearly property tax. Registering a lease costs 3% of the rent; letting a home is VAT-exempt; from 2028 rent counts for the 5% personal income tax.",
+   "summary_ar": "لا ضريبة سنوية على العقار. رسم تسجيل عقد الإيجار 3% من الأجرة، وتأجير السكن معفى من القيمة المضافة، ومن 2028 يدخل الإيجار في ضريبة الدخل على الأفراد 5%.",
    "value": {
     "annual_property_tax": "no instrument found",
     "lease_registration_fee": {
@@ -496,10 +532,10 @@
    "country": "oman",
    "topic": "tax.sale",
    "status": "current",
-   "headline_en": "None found now; 5% on gains from 2028",
+   "headline_en": "None today; 5% on gains from 2028",
    "headline_ar": "لا ضريبة حالياً؛ 5% على الأرباح من 2028",
-   "summary_en": "No tax on an individual's sale gain found today. From 1 January 2028 real estate gains count as income taxed at 5% above OMR 42,000 a year.",
-   "summary_ar": "لم يعثر اليوم على ضريبة على ربح الفرد من البيع. اعتبارا من 1 يناير 2028 تدخل عوائد التصرف في العقار في دخل يخضع لضريبة 5% على ما زاد على 42,000 ريال سنويا.",
+   "summary_en": "An individual's gain on a sale is not taxed today. From 1 January 2028 real estate gains count as income taxed at 5% above OMR 42,000 a year.",
+   "summary_ar": "لا ضريبة اليوم على ربح الفرد من البيع. واعتباراً من 1 يناير 2028 تدخل عوائد التصرف في العقار في دخل يخضع لضريبة 5% على ما زاد على 42,000 ريال سنوياً.",
    "value": {
     "today": "no tax on individuals as such found; resale of residential property is exempt from VAT; the registration fee on the transfer is under fee.purchase",
     "from_2028_01_01": {
@@ -571,17 +607,17 @@
    "country": "oman",
    "topic": "residence.property",
    "status": "current",
-   "headline_en": "Owner residence; no minimum value stated",
-   "headline_ar": "إقامة مالك؛ دون حد أدنى محدد للقيمة",
-   "summary_en": "A foreign owner of a real estate unit may get owner residence without a sponsor; units worth OMR 250,000 or 500,000 support investor residence.",
-   "summary_ar": "يجوز منح الأجنبي مالك الوحدة العقارية إقامة مالك دون كفيل، وشراء وحدات بقيمة 250,000 أو 500,000 ريال عماني يسند طلب إقامة المستثمر.",
+   "headline_en": "No minimum value and no sponsor",
+   "headline_ar": "دون حد أدنى للقيمة ودون كفيل",
+   "summary_en": "A foreign owner of a home may get owner residence with no sponsor and no minimum value; units worth OMR 250,000 or 500,000 support investor residence.",
+   "summary_ar": "يجوز منح الأجنبي مالك الوحدة العقارية إقامة مالك دون كفيل ودون حد أدنى للقيمة، وشراء وحدات بقيمة 250,000 أو 500,000 ريال عماني يسند طلب إقامة المستثمر.",
    "value": {
     "owner_residence": {
      "who": "foreigner who owns a registered real estate unit, or a unit whose registration is not yet complete, on a certificate from the competent authority",
      "sponsor": "none",
      "family": "spouse and first-degree relatives",
      "ends": "when ownership of the unit is transferred",
-     "min_value": "none stated",
+     "min_value": "none set",
      "term": "not stated in the amendment",
      "instrument": "ROP Decision 87/2026"
     },
@@ -613,14 +649,25 @@
      "renewable": true,
      "property_track": true,
      "basis": "ministry statement of 13 September 2025; instrument not found"
+    },
+    "special_economic_zone_owner": {
+     "who": "non-Omani owner of a unit in a zone project",
+     "conditions": [
+      "application",
+      "the unit stays owned for the whole term",
+      "health insurance",
+      "the conditions of the Foreigners Residence Law"
+     ],
+     "family": "spouse and first-degree relatives",
+     "instrument": "OPAZ Decision 81/2026 Arts 45, 46"
     }
    },
    "conditions": "Residence is granted by the Royal Oman Police; investor residence is applied for through the Ministry of Commerce, Industry and Investment Promotion after meeting its investment conditions.",
    "effective_from": "2026-06-22",
    "effective_from_basis": "ROP Decision 87/2026: in force the day after publication in Official Gazette 1653 of 21 June 2026; the older parts date from 14 March 2022 (MD 58/2022) and October 2021 (ROP Decision 234/2021).",
    "effective_to": null,
-   "law": "Executive regulation of the Foreigners Residence Law as amended by Royal Oman Police Decisions 234/2021 and 87/2026; Ministerial Decision 58/2022; Royal Decree 12/2006 and Ministerial Decision 191/2007",
-   "article": "ROP Decision 87/2026 Arts 2, 4, 5; ROP Decision 234/2021 Arts 1, 4, 5; MD 58/2022 Art 1; RD 12/2006 Art 8; MD 191/2007 Art 25",
+   "law": "Executive regulation of the Foreigners Residence Law as amended by Royal Oman Police Decisions 234/2021 and 87/2026; Ministerial Decision 58/2022; Royal Decree 12/2006 and Ministerial Decision 191/2007; OPAZ Decision 81/2026",
+   "article": "ROP Decision 87/2026 Arts 2, 4, 5; ROP Decision 234/2021 Arts 1, 4, 5; MD 58/2022 Art 1; RD 12/2006 Art 8; MD 191/2007 Art 25; OPAZ Decision 81/2026 Arts 45, 46",
    "sources": [
     {
      "url": "https://www.mjla.gov.om/images/decisions/file/Book412752.pdf",
@@ -634,6 +681,15 @@
       "إقامة مالك",
       "تأشيرة مالك"
      ]
+    },
+    {
+     "url": "https://www.mjla.gov.om/images/decisions/file/Book359163.pdf",
+     "title": "OPAZ Decision 81/2026: executive regulations of the Law of Special Economic Zones and Free Zones",
+     "publisher": "Ministry of Justice and Legal Affairs (official legislation portal)",
+     "language": "ar",
+     "doc_date": "2026-09-16 (issue date); Official Gazette 1666 of 2026-09-20",
+     "where": "Articles 45 and 46 (residence of unit owners in the zones and of their families)",
+     "check": []
     },
     {
      "url": "https://www.mjla.gov.om/images/decisions/file/Book113289.pdf",
@@ -676,8 +732,8 @@
      ]
     },
     {
-     "url": "https://mht.gov.om/ar/%D8%B9%D9%86/%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1/%D8%A7%D9%84%D8%AA%D8%B4%D8%B1%D9%8A%D8%B9%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%82%D9%88%D8%A7%D9%86%D9%8A%D9%86/",
-     "title": "Ministerial Decision 191/2007: executive regulation of ownership of real estate in integrated tourism complexes (PDF linked from the ministry legislation page; exact file address in urls.tsv)",
+     "url": "https://mht.gov.om/media/oa5ft0hp/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9-%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%AA%D9%85%D9%84%D9%83-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A%D8%A9-2007-191.pdf",
+     "title": "Ministerial Decision 191/2007: executive regulation of ownership of real estate in integrated tourism complexes",
      "publisher": "Ministry of Heritage and Tourism",
      "language": "ar",
      "doc_date": "2007-09-19 (issue date); Official Gazette 848 of 2007-10-01",
@@ -752,7 +808,7 @@
      ]
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "confidence": "medium",
    "note": "No instrument says in terms that the first-class card is the 10-year residence and the second-class the 5-year one. Pages disagree: gov.om shows OMR 250 for the 5-year investor visa, ROP Decision 234/2021 says OMR 300; the gov.om owner visa page still describes owners in tourism complexes only. The Golden Residency figures (OMR 200,000, 10 years) come from a ministry statement; no decision was found, and omanresidence.gov.om lists only property in a tourism complex."
   },

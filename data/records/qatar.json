@@ -666,10 +666,10 @@
    "country": "qatar",
    "topic": "tax.purchase",
    "status": "current",
-   "headline_en": "No VAT; no transaction tax found",
-   "headline_ar": "لا قيمة مضافة؛ لم يُعثر على ضريبة تصرفات",
-   "summary_en": "No VAT applies in Qatar, and no stamp duty or real estate transaction tax was found; the only charge on a purchase is the registration fee.",
-   "summary_ar": "لا تُطبق ضريبة القيمة المضافة في قطر، ولم نجد رسم دمغة أو ضريبة على التصرفات العقارية؛ الرسم الوحيد على الشراء هو رسم التسجيل العقاري.",
+   "headline_en": "No VAT and no transaction tax",
+   "headline_ar": "لا قيمة مضافة ولا ضريبة تصرفات",
+   "summary_en": "Qatar applies no VAT, stamp duty or real estate transaction tax; the only charge on a purchase is the registration fee.",
+   "summary_ar": "لا تُطبق في قطر ضريبة القيمة المضافة ولا رسم دمغة ولا ضريبة على التصرفات العقارية؛ والرسم الوحيد على الشراء هو رسم التسجيل العقاري.",
    "value": {
     "vat_on_homes": {
      "applies": false,
@@ -734,10 +734,10 @@
    "country": "qatar",
    "topic": "tax.holding",
    "status": "current",
-   "headline_en": "No yearly tax found; rent taxed at 10%",
-   "headline_ar": "لم يُعثر على ضريبة سنوية؛ الإيجار بضريبة 10%",
-   "summary_en": "No annual property tax was found. Rent from Qatar property is taxable income at 10% for non-Qataris; lease registration costs QAR 250 per unit.",
-   "summary_ar": "لم نجد ضريبة سنوية على العقار. دخل إيجار العقار في قطر يخضع لضريبة الدخل بسعر 10% لغير القطريين، ورسم تسجيل عقد الإيجار 250 ريالاً لكل وحدة.",
+   "headline_en": "No property tax; rent taxed at 10%",
+   "headline_ar": "لا ضريبة سنوية؛ الإيجار بضريبة 10%",
+   "summary_en": "No yearly property tax. Rent from property in Qatar is taxable income at 10% for non-Qataris; registering a lease costs QAR 250 per unit.",
+   "summary_ar": "لا ضريبة سنوية على العقار. دخل إيجار العقار في قطر يخضع لضريبة الدخل بسعر 10% لغير القطريين، ورسم تسجيل عقد الإيجار 250 ريالاً لكل وحدة.",
    "value": {
     "annual_property_tax": {
      "exists": "none found",

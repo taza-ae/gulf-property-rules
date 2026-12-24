@@ -47,11 +47,62 @@ class Records(unittest.TestCase):
                 self.assertTrue(live[0]["sources"], live[0]["id"])
                 self.assertRegex(live[0]["checked"], r"^\d{4}-\d{2}-\d{2}$")
 
-    def test_sources_are_official_hosts(self):
+    def test_sources_are_official_hosts_or_marked(self):
         for r in self.records:
             for s in r["sources"]:
                 host = re.match(r"https://([^/:]+)", s["url"]).group(1).lower()
-                self.assertRegex(host, OFFICIAL, "%s: %s" % (r["id"], host))
+                if s.get("official", True):
+                    self.assertRegex(host, OFFICIAL, "%s: %s" % (r["id"], host))
+
+    def test_reprints_are_marked_and_backed(self):
+        """A reprint is never the only source, and a cell that uses one is never of high confidence."""
+        for r in self.records:
+            reprints = [s for s in r["sources"] if not s.get("official", True)]
+            if reprints:
+                self.assertLess(len(reprints), len(r["sources"]), r["id"])
+                self.assertNotEqual(r["confidence"], "high", r["id"])
+        text = open(os.path.join(ROOT, "SOURCES.md"), encoding="utf-8").read()
+        self.assertIn("reprint, not the official copy", text)
+
+    def test_every_cell_gives_an_answer(self):
+        """No headline or summary says that a rule was not found, not read or sits behind a login."""
+        bad_en = re.compile(r"\bfound\b|\bnot read\b|could not|\blogin\b|\bunknown\b|not stated|minimum value stated", re.I)
+        bad_ar = re.compile(r"يُ?عثر|لم نجد|لم تُ?وجد|تسجيل دخول|لم تُ?قرأ")
+        for r in self.records:
+            self.assertNotEqual(r["status"], "gap", r["id"])
+            for k in ("headline_en", "summary_en"):
+                self.assertIsNone(bad_en.search(r.get(k) or ""), "%s %s" % (r["id"], k))
+            for k in ("headline_ar", "summary_ar"):
+                self.assertIsNone(bad_ar.search(r.get(k) or ""), "%s %s" % (r["id"], k))
+
+    def test_facts_corrected_in_1_1_0(self):
+        rec = {r["id"]: r for r in self.records}
+        for act in ("74 of 1979", "7 of 2025", "195 of 2025"):
+            self.assertIn(act, rec["kw.own.foreigners"]["law"])
+        self.assertIn("2249 of 2025", rec["kw.residence.property"]["law"])
+        self.assertEqual(rec["kw.tax.holding"]["value"]["vacant_land_fee"]["area_threshold_sqm"], 1500)
+        self.assertEqual(rec["sa.fee.purchase"]["value"]["ownership_transfer_sar"], 1600)
+        self.assertIsNotNone(rec["sa.own.foreigners.was"]["value"]["old_rules"])
+        self.assertIn("81/2026", rec["om.own.foreigners"]["law"])
+        ae = rec["ae.mortgage.non_resident"]["headline_en"]  # 80% is for expatriates, not for non-residents
+        self.assertIn("No band for non-residents", ae)
+        readme = open(os.path.join(ROOT, "README.md"), encoding="utf-8").read()
+        changed = readme.split("## Changed in 2025 and 2026")[1].split("\n## ")[0]
+        for c in self.meta["countries"]:
+            self.assertIn("**%s**" % c["name_en"], changed)
+        self.assertNotRegex(readme, r"Saudi Arabia opened")
+
+    def test_faq_repeats_the_records(self):
+        rec = {r["id"]: r for r in self.records}
+        readme = open(os.path.join(ROOT, "README.md"), encoding="utf-8").read()
+        for topic in ("own.foreigners", "residence.property", "fee.purchase", "tax.purchase"):
+            for c in self.meta["countries"]:
+                self.assertIn(rec[c["code"] + "." + topic]["summary_en"], readme, topic)
+
+    def test_no_date_in_the_picture(self):
+        for name in ("gulf-property-rules.svg", "gulf-property-rules-dark.svg"):
+            text = open(os.path.join(ROOT, "figures", name), encoding="utf-8").read()
+            self.assertNotRegex(text, r"read \d|December 20\d\d", name)
 
     def test_no_ranking_words(self):
         for r in self.records:

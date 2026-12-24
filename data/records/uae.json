@@ -777,10 +777,10 @@
    "country": "uae",
    "topic": "residence.property",
    "status": "current",
-   "headline_en": "10 years from AED 2,000,000",
-   "headline_ar": "10 سنوات ابتداءً من 2,000,000 درهم",
-   "summary_en": "10-year Golden Residency for property worth AED 2,000,000 or more (federal). Two-year owner residence has no minimum value in the federal rule.",
-   "summary_ar": "إقامة ذهبية لمدة 10 سنوات لمن يملك عقاراً بقيمة لا تقل عن 2,000,000 درهم (اتحادي). إقامة مالك العقار لمدة سنتين بلا حد أدنى للقيمة في النص الاتحادي.",
+   "headline_en": "AED 2 million: 10 years; any value: 2 years",
+   "headline_ar": "مليونا درهم: 10 سنوات؛ وأي قيمة: سنتان",
+   "summary_en": "10-year Golden Residency for property worth AED 2,000,000 or more (federal). Two-year owner residence has no minimum value, in Dubai too since April 2026.",
+   "summary_ar": "إقامة ذهبية لمدة 10 سنوات لمن يملك عقاراً بقيمة لا تقل عن 2,000,000 درهم (اتحادي). وإقامة مالك العقار لمدة سنتين بلا حد أدنى للقيمة، وفي دبي أيضاً منذ أبريل 2026.",
    "value": {
     "golden_residency": {
      "level": "federal (ICP); applications in Dubai go through the Dubai Land Department and GDRFA, in Abu Dhabi through the Abu Dhabi Residents Office",
@@ -809,7 +809,8 @@
      "dubai_taskeen": {
       "sole_owner": "regardless of the property value",
       "co_owner_minimum_share_aed": 400000,
-      "investor_visa_2_years_fee_aed": 10212.5
+      "investor_visa_2_years_fee_aed": 10212.5,
+      "minimum_before_april_2026_aed": 750000
      },
      "abu_dhabi": "two years on the same conditions; nominations for this category are currently not available through the Abu Dhabi Residents Office"
     },
@@ -969,21 +970,32 @@
      "language": "en",
      "where": "questions on real estate residency (text that contradicts the Taskeen and Golden Visa service pages)",
      "quote_en": "There are two types of real estate residencies: a three-year residency on a property whose value is AED 750,000 or more and a five-year residency on a property whose value exceeds AED 2 million."
+    },
+    {
+     "url": "https://www.lexisnexis.com/blogs/ae-legal/b/insights/posts/dubai-removes-property-value-threshold-for-investor-visa",
+     "title": "Dubai: Land Department Removes Property Value Threshold for Investor Visa (gives the month of the change)",
+     "publisher": "Legal news service (secondary)",
+     "language": "en",
+     "official": false,
+     "doc_date": "2026",
+     "where": "First paragraph",
+     "quote_en": "The reform, introduced in April 2026 via the Dubai Land Department's Cube platform, eliminates the previous AED 750,000 ($204,184) threshold for sole ownership.",
+     "check": []
     }
    ],
-   "checked": "2026-12-23",
+   "checked": "2026-12-24",
    "confidence": "medium",
-   "note": "Golden Residency figures are from the federal authority's guide; the annex to the Cabinet Resolution was not read. Official pages disagree: u.ae still shows 5 years while ICP, Dubai and Abu Dhabi say 10; an ICP service card says \"fully owned\" while its guide allows a bank loan; the Dubai Land Department FAQ still describes three years from AED 750,000. The two-year term comes from Article 38(1). The same figures are in taza-ae/uae-emirates-property-rules."
+   "note": "Golden Residency figures are from the federal authority's guide; the annex to the Cabinet Resolution was not read. Official pages disagree: u.ae still shows 5 years while ICP, Dubai and Abu Dhabi say 10; an ICP service card says \"fully owned\" while its guide allows a bank loan; the Dubai Land Department FAQ still describes three years from AED 750,000. Dubai Land Department's service page sets no minimum for a sole owner; the month of that change, April 2026, is from a legal news service. The two-year term comes from Article 38(1). The same figures are in taza-ae/uae-emirates-property-rules."
   },
   {
    "id": "ae.mortgage.non_resident",
    "country": "uae",
    "topic": "mortgage.non_resident",
    "status": "current",
-   "headline_en": "Expatriates: up to 80% of value",
-   "headline_ar": "الوافدون: حتى 80% من القيمة",
-   "summary_en": "Central Bank rule (federal): expatriates may borrow up to 80% of a first home under AED 5 million; the text has no band for non-residents.",
-   "summary_ar": "قاعدة المصرف المركزي (اتحادية): تمويل الوافدين حتى 80% من قيمة المسكن الأول دون 5 ملايين درهم؛ لا يتضمن النص فئة لغير المقيمين.",
+   "headline_en": "No band for non-residents; expatriates 80%",
+   "headline_ar": "لا فئة لغير المقيمين؛ الوافدون حتى 80%",
+   "summary_en": "Central Bank caps name nationals and expatriates only: expatriates up to 80% of a first home under AED 5 million. For non-residents each bank sets its terms.",
+   "summary_ar": "سقوف المصرف المركزي تذكر المواطنين والوافدين فقط: للوافد حتى 80% من قيمة المسكن الأول دون 5 ملايين درهم. أما غير المقيم فيحدد كل بنك شروطه.",
    "value": {
     "level": "federal (Central Bank of the UAE); banks set their own terms for non-residents within these limits",
     "non_resident_band": null,
