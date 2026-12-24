@@ -1,12 +1,13 @@
 # Once a month: opens every official source and lists pages that moved or no longer show the phrase we read.
-# Findings become one GitHub issue for a person to read; the run itself stays green. Nothing is changed automatically.
+# Findings become one GitHub issue for a person to read; no rule is changed automatically.
+# The day and the outcome are committed to data/last_check.json, so a reader can see how fresh the check is.
 name: check sources
 on:
   schedule:
     - cron: "0 6 3 * *"
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
   issues: write
 jobs:
   check:
@@ -16,7 +17,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python3 tools/check_sources.py --report report.md
+      - run: python3 tools/check_sources.py --report report.md --record
       - name: Open or update the issue
         if: hashFiles('report.md') != ''
         env:
@@ -30,3 +31,13 @@ jobs:
           else
             gh issue create --title "$title" --body-file report.md
           fi
+      - name: Record the day of the check
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "Taza"
+          git config user.email "info@taza.ae"
+          git add data/last_check.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Record the monthly source check"
+          git pull --rebase origin main
+          git push

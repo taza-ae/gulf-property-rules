@@ -4,6 +4,7 @@
     python3 tools/check_sources.py            all sources
     python3 tools/check_sources.py sa. qa.fee   only the records whose id starts so
     python3 tools/check_sources.py --report out.md   also write the findings as Markdown (used by the monthly workflow)
+    python3 tools/check_sources.py --record          also write the day and the outcome to data/last_check.json
 
 For each source of data/records/*.json it fetches the page (or PDF) and looks for the phrases in its "check" list.
 A missing phrase does not prove the rule changed, only that a person should read the source again.
@@ -12,6 +13,7 @@ PDF, Word and script-drawn pages are only checked for an answer: a person has to
 Standard library only. It always exits 0 (a site that refuses scripts is not a failure); the monthly workflow turns the
 report into a GitHub issue for a person to read.
 """
+import datetime
 import glob
 import html
 import json
@@ -28,7 +30,7 @@ UA = "gulf-property-rules source check (+https://github.com/taza-ae/gulf-propert
 
 
 def norm(s):
-    s = unicodedata.normalize("NFKC", s)
+    s = unicodedata.normalize("NFKC", s).replace("\u2019", "'")  # one apostrophe
     s = re.sub(r"[ً-ْـ]", "", s)  # Arabic short vowels and tatweel
     return re.sub(r"\s+", " ", s).strip().lower()
 
@@ -43,6 +45,8 @@ def text_of(raw, ctype):
 
 def main():
     args = sys.argv[1:]
+    record = "--record" in args
+    args = [a for a in args if a != "--record"]
     report = None
     if "--report" in args:
         i = args.index("--report")
@@ -90,14 +94,26 @@ def main():
             print(f"ok {sid}")
     print(f"{len(want) - len(gone) - len(unreachable)} of {len(want)} sources answered as before; "
           f"{len(gone)} changed, {len(unreachable)} could not be fetched")
+    last = os.path.join(ROOT, "data", "last_check.json")
+    before = json.load(open(last, encoding="utf-8"))["could_not_be_fetched"] if os.path.exists(last) else []
+    refused = [u for u in unreachable if u[0] in before]  # the same sites refuse scripts every month: said once
+    unreachable_now = [u for u in unreachable if u[0] not in before]
+    if record:
+        out = {"date": datetime.date.today().isoformat(), "sources": len(want),
+               "answered": len(want) - len(gone) - len(unreachable), "phrase_gone": [u for u, _, _ in gone],
+               "could_not_be_fetched": [u for u, _, _ in unreachable]}
+        with open(last, "w", encoding="utf-8") as f:
+            f.write(json.dumps(out, ensure_ascii=False, indent=1) + "\n")
     if report:
         lines = []
         if gone:
             lines += ["### Pages where a phrase we read is gone", "",
                       *[f"- [ ] `{sid}` {url}: {', '.join(repr(m) for m in miss)}" for sid, url, miss in gone], ""]
-        if unreachable:
+        if unreachable_now:
             lines += ["### Could not fetch (often a site that refuses scripts; open it in a browser)", "",
-                      *[f"- [ ] `{sid}` {url} ({err})" for sid, url, err in unreachable], ""]
+                      *[f"- [ ] `{sid}` {url} ({err})" for sid, url, err in unreachable_now], ""]
+        if lines and refused:
+            lines += ["%d more sources refuse scripts, as the month before; they are in data/last_check.json." % len(refused), ""]
         if lines:
             lines += ["A missing phrase does not prove the rule changed: read the source, update the record and "
                       "`checked`, then close this issue."]
