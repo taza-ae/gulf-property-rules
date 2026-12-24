@@ -7,6 +7,8 @@
 
 # Gulf property rules for a foreign buyer
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25594609.svg)](https://doi.org/10.5281/zenodo.25594609)
+
 Bahrain, Kuwait, Oman, Qatar, Saudi Arabia and the United Arab Emirates side by side, for a person who is not a citizen
 and wants to buy a home: who may own and where, what is paid on purchase, each year and on sale, residence through
 property, and what the central bank's rules say about home loans.
@@ -139,6 +141,7 @@ choice depends on the home, the price, and your own tax and residence position.
 
 ## Also on
 
+[Zenodo](https://doi.org/10.5281/zenodo.25594609) ·
 [Hugging Face](https://huggingface.co/datasets/taza-ae/gulf-property-rules) ·
 [Kaggle](https://www.kaggle.com/datasets/tazaae/gulf-property-rules)
 
@@ -182,7 +185,7 @@ one emirate) to another, and do not rank the countries from this table. Say when
 ## How to cite
 
 > Taza, "Gulf property rules for a foreign buyer: six countries side by side with their official sources", December
-> 2026, https://github.com/taza-ae/gulf-property-rules.
+> 2026, https://github.com/taza-ae/gulf-property-rules, https://doi.org/10.5281/zenodo.25594609.
 
 GitHub's **Cite this repository** button gives APA and BibTeX from [`CITATION.cff`](CITATION.cff).
 
@@ -192,7 +195,8 @@ GitHub's **Cite this repository** button gives APA and BibTeX from [`CITATION.cf
   title        = {Gulf property rules for a foreign buyer: six countries side by side with their official sources},
   year         = {2026},
   month        = dec,
-  howpublished = {\url{https://github.com/taza-ae/gulf-property-rules}}
+  howpublished = {\url{https://github.com/taza-ae/gulf-property-rules}},
+  doi          = {10.5281/zenodo.25594609},
 }
 ```
 

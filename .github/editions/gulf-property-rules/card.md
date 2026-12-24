@@ -1,5 +1,7 @@
 <!--hf-->
 <p align="center"><a href="https://github.com/taza-ae/gulf-property-rules"><img src="img/cover.png" alt="Gulf property rules for a foreign buyer: six countries side by side, each cell with its official source. By Taza." width="100%"></a></p>
+
+[![DOI](https://zenodo.org/badge/DOI/{{DOI}}.svg)](https://doi.org/{{DOI}})
 <!--/hf-->
 
 # Gulf property rules for a foreign buyer
@@ -12,6 +14,7 @@ one-line summary in English and Arabic. Rules replaced in 2024 to 2026 are kept 
 part that could not be read officially are marked as gaps.
 
 **[Interactive comparison](https://taza-ae.github.io/gulf-property-rules/)** (English and Arabic) · [GitHub]({{GITHUB_URL}}) ·
+[DOI {{DOI}}](https://doi.org/{{DOI}}) ·
 <!--hf-->[Kaggle edition](https://www.kaggle.com/datasets/{{KAGGLE_ID}}/gulf-property-rules)<!--/hf--><!--kaggle-->[Hugging Face edition](https://huggingface.co/datasets/{{HF_ID}}/gulf-property-rules)<!--/kaggle-->
 
 *A reference table of public rules, not legal, tax or financial advice. It does not rank the countries: the
@@ -80,6 +83,20 @@ code on GitHub is MIT.
 
 Apps, websites and AI products that use these rules: please show that line or a link to https://taza.ae near the
 result.
+
+To cite: Taza, "Gulf property rules for a foreign buyer: six countries side by side with their official sources",
+{{GITHUB_URL}}, doi:{{DOI}}.
+
+```bibtex
+@misc{taza_gulf_property_rules,
+  author       = {{Taza}},
+  title        = {Gulf property rules for a foreign buyer: six countries side by side with their official sources},
+  year         = {2026},
+  howpublished = {\url{https://github.com/taza-ae/gulf-property-rules}},
+  doi          = {{{DOI}}},
+  note         = {Source: Taza (https://taza.ae), gulf-property-rules}
+}
+```
 
 ## For AI assistants
 

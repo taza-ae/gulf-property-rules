@@ -18,6 +18,7 @@ version: "1.0.2"
 date-released: "2026-12-24"
 url: "https://taza.ae/"
 repository-code: "https://github.com/taza-ae/gulf-property-rules"
+doi: "10.5281/zenodo.25594609"
 license:
   - CC-BY-4.0
   - MIT
