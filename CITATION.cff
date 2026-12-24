@@ -8,13 +8,13 @@ abstract: >-
   and fees, taxes on sale, residence through property, and what the central bank's rules say about home loans for
   non-residents. Each of the 42 cells is a record that cites the law, gazette or official page, the article, the
   date the rule applies from and the day it was read, with a one-line summary in English and Arabic. Replaced
-  rules are kept apart; cells without a readable official source are marked as gaps. A reference table, not
+  rules are kept apart; cells with an open part are marked as gaps. A reference table, not
   advice, and not a ranking.
 authors:
   - name: "Taza"
     website: "https://taza.ae/"
     email: "info@taza.ae"
-version: "1.0.1"
+version: "1.0.2"
 date-released: "2026-12-24"
 url: "https://taza.ae/"
 repository-code: "https://github.com/taza-ae/gulf-property-rules"

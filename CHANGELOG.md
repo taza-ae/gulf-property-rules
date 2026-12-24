@@ -1,5 +1,12 @@
 # Changes
 
+## 1.0.2
+
+- `CITATION.cff` and `.zenodo.json`: the description now says "cells with an open part are marked as gaps", as the
+  tables and `GAPS.md` do since 1.0.1.
+- No change to the records, the tables or the code. This is the release that is archived on Zenodo, so that this work
+  can be cited by DOI.
+
 ## 1.0.1
 
 Headlines state the established rule; what is still open is named in the note and in `GAPS.md`.
