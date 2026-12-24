@@ -10,7 +10,7 @@ Every one of the 42 cells now has an answer.
 - **Kuwait, residence** (`kw.residence.property`): Decision 2249 of 2025: up to ten years, no minimum value, KD 50 a year.
 - **Kuwait, yearly fees** (`kw.tax.holding`): the vacant-land fee has its rate (KD 10 per m² a year) and area (above
   1,500 m²).
-- **Saudi Arabia**: the registry fee has its amount (`sa.fee.purchase`, SAR 1,600); the law of 2000 has its rules and dates
+- **Saudi Arabia**: the registry fee has its amount (`sa.fee.purchase`, SAR 1,600, from REGA's own portal); the law of 2000 has its rules and dates
   (`sa.own.foreigners.was`).
 - **Oman** (`om.own.foreigners`, `om.residence.property`): Decision 81/2026: freehold for non-Omanis in approved projects of
   the special economic zones since 21 September 2026, with residence for the owner; the rule on GCC nationals.

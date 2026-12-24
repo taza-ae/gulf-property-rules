@@ -224,7 +224,7 @@
    "country": "saudi_arabia",
    "topic": "own.foreigners",
    "status": "replaced",
-   "summary_en": "Until 21 January 2026 (2000 law, M/15): a legal resident could own the home they lived in, by permit; investors, business property. Not in Makkah or Madinah.",
+   "summary_en": "Until 21 January 2026 (2000 law): a resident could own their own home by permit, investors business property; in Makkah and Madinah only by inheritance.",
    "summary_ar": "حتى 21 يناير 2026 (نظام عام 1421هـ، م/15): كان للمقيم نظامياً تملك مسكنه الخاص بترخيص، وللمستثمر المرخص له تملك ما يلزم نشاطه، ولم يكن التملك جائزاً في مكة المكرمة والمدينة المنورة إلا بالميراث.",
    "value": {
     "instrument": "نظام تملك غير السعوديين للعقار واستثماره",
@@ -234,7 +234,7 @@
      "resident_individual": "one home for own residence, with a permit of the Ministry of Interior (Art. 2)",
      "licensed_investor": "property needed for the licensed activity and staff housing; property development projects of at least SAR 30,000,000, invested within five years (Art. 1)",
      "others": "with the approval of the Prime Minister (Art. 4)",
-     "makkah_and_madinah": "ownership only by inheritance; a Muslim could rent for up to two years, renewable (Art. 5)"
+     "makkah_and_madinah": "ownership only by inheritance, or when the property was endowed as a waqf to a Saudi body; a Muslim could rent for up to two years, renewable (Art. 5)"
     }
    },
    "conditions": "Everyone else needed the approval of the Prime Minister (Art. 4). The rules on GCC nationals and Premium Residency were separate.",
@@ -314,7 +314,7 @@
     "basis": "fixed amount",
     "who_pays": "the seller (REGA portal)"
    },
-   "conditions": "For property already in the Real Estate Registry. The 5% transaction tax is separate and is paid before the transfer (see tax.purchase).",
+   "conditions": "For property already in the Real Estate Registry. REGA's portal says the amount may change by decision of the authorities; it does not say whether VAT is included. The 5% transaction tax is separate and is paid before the transfer (see tax.purchase).",
    "effective_from": null,
    "effective_from_basis": "No dated instrument setting the fee was found.",
    "effective_to": null,
@@ -323,13 +323,14 @@
    "sources": [
     {
      "url": "https://saudiproperties.rega.gov.sa/assets/i18n/ar.json",
-     "title": "Saudi Properties portal: interface texts of the cost calculator (Arabic)",
+     "title": "Saudi Properties portal: texts of the ownership transfer service and of the cost calculator (Arabic)",
      "publisher": "Real Estate General Authority (REGA), Saudi Properties portal",
      "language": "ar",
-     "where": "JSON key propertyCalculator.costInfo.description; the amount itself is in propertyCalculator.service.terms.item4 as the placeholder {{fee}}",
+     "where": "JSON key transferOwnership.sidebar.serviceCostValue (service cost: 1600); who pays: propertyCalculator.costInfo.description; fixed amount: propertyCalculator.service.terms.item4",
      "quote_ar": "تختلف مسؤولية سداد التكاليف وفقًا للأنظمة المعمول بها والاتفاق بين الأطراف، مع تحمّل البائع رسوم نقل الملكية للسجل العقاري.",
      "quote_en": "Responsibility for paying the costs varies according to the applicable regulations and the agreement between the parties, with the seller bearing the Real Estate Registry ownership transfer fee.",
      "check": [
+      "\"serviceCostValue\": \"1600\"",
       "رسوم نقل الملكية للسجل العقاري",
       "بمبلغ ثابت قدره {{fee}} ريال سعودي"
      ]
@@ -347,25 +348,11 @@
       "متغير بحسب نوع الخدمة",
       "دفع المقابل المالي"
      ]
-    },
-    {
-     "url": "https://alrossais.com/%d9%86%d9%82%d9%84-%d9%85%d9%84%d9%83%d9%8a%d8%a9-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1-%d9%81%d9%8a-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d8%a9/",
-     "title": "نقل ملكية العقار في السعودية: الإجراءات والرسوم (guide that quotes the cost shown on the national platform)",
-     "publisher": "Saudi property guide quoting the national platform my.gov.sa (secondary)",
-     "language": "ar",
-     "official": false,
-     "doc_date": "2026",
-     "where": "Section on costs: ownership transfer in the Real Estate Registry",
-     "quote_ar": "تبلغ تكلفة خدمة نقل ملكية العقار المسجل في السجل العقاري 1,600 ريال.",
-     "quote_en": "The service of transferring ownership of property registered in the Real Estate Registry costs SAR 1,600.",
-     "check": [
-      "1,600"
-     ]
     }
    ],
    "checked": "2026-12-24",
-   "confidence": "medium",
-   "note": "REGA's own pages say that the fee is fixed and that the seller bears it. The amount is quoted from the service card of the national platform (my.gov.sa) by a secondary guide, not read on the platform itself; confirm it in the registry's calculator. Whether the amount includes VAT differs between publications."
+   "confidence": "high",
+   "note": "The amount, the fixed basis and the payer are all on REGA's Saudi Properties portal. No dated instrument that sets the fee was found."
   },
   {
    "id": "sa.tax.purchase",

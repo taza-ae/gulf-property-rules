@@ -91,8 +91,8 @@ sale · residence through property · home loans for non-residents. Six countrie
    authority's own service page.
 2. Where the gazette does not show a text openly, the articles were read in an open reprint of the law. Such a source is
    marked `"official": false`, an official page that confirms the instrument stands beside it, and the cell's confidence
-   is `medium`. This concerns Kuwait's ownership, residence and vacant-land texts, the Saudi law of 2000, the amount of
-   the Saudi registry fee, Oman's decree on GCC nationals and the month of the Dubai visa change.
+   is `medium`. This concerns Kuwait's ownership, residence and vacant-land texts, the Saudi law of 2000, Oman's decree
+   on GCC nationals and the month of the Dubai visa change.
 3. Each record keeps the article, the date the rule applies from and how that date is known, one sentence quoted from
    the source, and short check phrases.
 4. A cell with a doubt says so (`confidence` and `note`). [GAPS.md](GAPS.md) lists them all.

@@ -82,7 +82,10 @@ class Records(unittest.TestCase):
         self.assertIn("2249 of 2025", rec["kw.residence.property"]["law"])
         self.assertEqual(rec["kw.tax.holding"]["value"]["vacant_land_fee"]["area_threshold_sqm"], 1500)
         self.assertEqual(rec["sa.fee.purchase"]["value"]["ownership_transfer_sar"], 1600)
+        self.assertTrue(all(s.get("official", True) for s in rec["sa.fee.purchase"]["sources"]))  # REGA's own portal
         self.assertIsNotNone(rec["sa.own.foreigners.was"]["value"]["old_rules"])
+        self.assertIn("by inheritance", rec["sa.own.foreigners.was"]["summary_en"])  # Article 5, as in the Arabic
+        self.assertIn("بالميراث", rec["sa.own.foreigners.was"]["summary_ar"])
         self.assertIn("81/2026", rec["om.own.foreigners"]["law"])
         ae = rec["ae.mortgage.non_resident"]["headline_en"]  # 80% is for expatriates, not for non-residents
         self.assertIn("No band for non-residents", ae)
