@@ -1,5 +1,32 @@
 # Changes
 
+## 1.1.0
+
+Every one of the 42 cells now has an answer.
+
+- **Kuwait, who may own** (`kw.own.foreigners`): the rule of Decree-Law 74 of 1979 with its 2025 amendment, Decree 195 of
+  2025 and the law on GCC nationals: Kuwaitis and GCC citizens; one home by decree for an Arab resident; no purchase for
+  other foreign individuals; conditions for companies and funds.
+- **Kuwait, residence** (`kw.residence.property`): Decision 2249 of 2025: up to ten years, no minimum value, KD 50 a year.
+- **Kuwait, yearly fees** (`kw.tax.holding`): the vacant-land fee has its rate (KD 10 per m² a year) and area (above
+  1,500 m²).
+- **Saudi Arabia**: the registry fee has its amount (`sa.fee.purchase`, SAR 1,600); the law of 2000 has its rules and dates
+  (`sa.own.foreigners.was`).
+- **Oman** (`om.own.foreigners`, `om.residence.property`): Decision 81/2026: freehold for non-Omanis in approved projects of
+  the special economic zones since 21 September 2026, with residence for the owner; the rule on GCC nationals.
+- **United Arab Emirates**: the home-loan headline says that the Central Bank's caps have no band for non-residents (80%
+  is the cap for expatriates); the residence headline shows both routes; the README lists what changed.
+- Headlines and summaries that said a tax "was not found" now give the answer; what it rests on is in `note` and in
+  `GAPS.md`. In Arabic too. The confidence of `bh.tax.purchase` is now `medium`, and of two Kuwaiti tax cells `medium`
+  instead of `low`.
+- New source field `official`: `false` marks an open reprint. It is shown in `SOURCES.md` and on the comparison page, and
+  needs an official page beside it.
+- `status` is `current` for every live record; the value `gap` stays in the schema.
+- Figures: no date in the picture, more room for the question column. Monthly source check: no phrases for index pages
+  that change every week, so it stops reporting them by mistake; it writes the
+  day and the outcome to `data/last_check.json`, and names a site that refuses scripts once, not every month.
+- README: the first lines answer the question people ask; one more question in the FAQ.
+
 ## 1.0.2
 
 - `CITATION.cff` and `.zenodo.json`: the description now says "cells with an open part are marked as gaps", as the
