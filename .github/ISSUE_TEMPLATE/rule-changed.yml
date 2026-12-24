@@ -1,5 +1,5 @@
 name: A rule changed or looks wrong
-description: A fee, tax, threshold or ownership rule that differs from the official source, a source page that moved, or a gap you can fill.
+description: A fee, tax, threshold or ownership rule that differs from the official source, a source page that moved, or a firmer source than ours.
 title: "[rule] "
 labels: ["rule"]
 body:
