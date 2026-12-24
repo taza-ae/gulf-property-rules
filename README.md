@@ -139,7 +139,8 @@ choice depends on the home, the price, and your own tax and residence position.
 
 ## Also on
 
-The data is ready for Hugging Face and Kaggle editions (`.github/editions/`), synced from each release.
+[Hugging Face](https://huggingface.co/datasets/taza-ae/gulf-property-rules) ·
+[Kaggle](https://www.kaggle.com/datasets/tazaae/gulf-property-rules)
 
 ## More open data from Taza
 
