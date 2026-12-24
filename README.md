@@ -171,11 +171,11 @@ choice depends on the home, the price, and your own tax and residence position.
   hold, let and sell in Dubai and eight other places, with a calculator
 - [EIBOR and home loans](https://github.com/taza-ae/uae-eibor): the UAE Base Rate and EIBOR as tables, and what a
   rate move does to a monthly payment, with a calculator
-- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
+- [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=gulf-property-rules&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
 
 Taza is a Dubai company that makes a free map of Dubai homes. Buying in Dubai in plain words:
-[taza.ae/buy](https://taza.ae/buy/) · homes and areas on the map: [taza.ae](https://taza.ae/) · what each area
-is like: [taza.ae/dubai](https://taza.ae/dubai/).
+[taza.ae/buy](https://taza.ae/buy/?utm_source=github&utm_medium=referral&utm_campaign=gulf-property-rules&utm_content=readme) · homes and areas on the map: [taza.ae](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=gulf-property-rules&utm_content=readme) · what each area
+is like: [taza.ae/dubai](https://taza.ae/dubai/?utm_source=github&utm_medium=referral&utm_campaign=gulf-property-rules&utm_content=readme).
 
 ## ملخص بالعربية
 
