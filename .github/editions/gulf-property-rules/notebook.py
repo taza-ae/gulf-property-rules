@@ -27,7 +27,7 @@ def find(name):
 
 rules = pd.read_csv(find("rules.csv"))
 live = rules[rules.status != "replaced"]
-print(len(rules), "records;", len(live), "cells;", (live.status == "gap").sum(), "with an open part")
+print(len(rules), "records;", len(live), "cells;", (live.confidence == "high").sum(), "read in a clear official text")
 
 # %% [markdown]
 # ## The whole table at a glance
@@ -67,9 +67,9 @@ print(row.source_urls.split()[0])
 rules[rules.status == "replaced"][["country", "topic", "summary_en", "effective_to"]].sort_values("effective_to")
 
 # %% [markdown]
-# ## Where the official record is silent
+# ## How sure each answer is
 #
-# Gaps and doubts are data too: `GAPS.md` in the dataset explains each.
+# `confidence` says how firm the basis is and `note` gives the reason; `GAPS.md` lists them all.
 
 # %%
-live[live.confidence != "high"][["country", "topic", "status", "confidence", "note"]]
+live[live.confidence != "high"][["country", "topic", "confidence", "note"]]

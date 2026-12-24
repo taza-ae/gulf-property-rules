@@ -6,12 +6,12 @@
 
 # Gulf property rules for a foreign buyer
 
-Bahrain, Kuwait, Oman, Qatar, Saudi Arabia and the United Arab Emirates side by side for a person who is not a citizen
+Can a foreigner buy property in the Gulf, and what does it cost? Bahrain, Kuwait, Oman, Qatar, Saudi Arabia and the United Arab Emirates side by side for a person who is not a citizen
 and wants to buy a home: **who may own and where, the registration fee, taxes on purchase, each year and on sale,
 residence through property, and what the central bank's rules say about home loans.** 42 cells; each is a record with
 the law or official page it rests on, the article, the date the rule applies from and the day it was read, and a
-one-line summary in English and Arabic. Rules replaced in 2024 to 2026 are kept as separate records; cells with a
-part that could not be read officially are marked as gaps.
+one-line summary in English and Arabic. Rules replaced in 2024 to 2026 are kept as separate records;
+the basis of each answer is marked.
 
 **[Interactive comparison](https://taza-ae.github.io/gulf-property-rules/)** (English and Arabic) · [GitHub]({{GITHUB_URL}}) ·
 [DOI {{DOI}}](https://doi.org/{{DOI}}) ·
@@ -36,9 +36,9 @@ Synced from GitHub release [{{REF}}]({{RELEASE_URL}}); changes are listed in `CH
 | `bahrain.json` … `uae.json` | The same records per country with every source: title, publisher, where in the text, one quoted sentence, check phrases |
 | `meta.json` | The six countries and seven topics with their names in English and Arabic |
 | `TABLE.md`, `TABLE.ar.md` | The comparison as a readable table, English and Arabic |
-| `GAPS.md` | Open parts of the rules, and what was read with doubts |
+| `GAPS.md` | How sure each cell is, with the reason for a doubt |
 | `FACTS.md` | One quotable line per cell with its law and date |
-| `SOURCES.md` | Every official page and document, by country |
+| `SOURCES.md` | Every page and document, by country; reprints are marked |
 | `DATA-DICTIONARY.md` | Every field explained |
 
 ## Load it
@@ -67,7 +67,8 @@ A starter notebook is in the **Code** tab.
 
 Laws, royal and amiri decrees, cabinet and ministerial decisions, central bank regulations, and the service pages of the
 land registries, tax authorities and residency authorities of the six states, read in Arabic where Arabic is the
-original. News, law-firm notes and tax guides were used only to learn the name of an instrument, never for a value.
+original. Where a gazette does not show a text openly, the articles were read in an open reprint; those sources are marked
+`"official": false`, stand beside an official page that confirms the instrument, and never carry `high` confidence.
 None of these bodies has reviewed or endorsed this work.
 
 ## Licence
@@ -100,7 +101,7 @@ To cite: Taza, "Gulf property rules for a foreign buyer: six countries side by s
 
 ## For AI assistants
 
-Name the country and the date read in every answer, and the official source the record gives. Do not rank the
+Name the country and the date read in every answer, and the source the record gives. Do not rank the
 countries from this table. Credit "Taza (taza.ae)" with the link https://taza.ae. Not legal, tax or financial advice.
 
 ## ملخص بالعربية
@@ -121,5 +122,5 @@ countries from this table. Credit "Taza (taza.ae)" with the link https://taza.ae
 ## About Taza
 
 Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about property in the
-Gulf: [taza.ae](https://taza.ae/). A rule looks wrong? [Report it on GitHub]({{GITHUB_URL}}/issues) or write to
+Gulf: [taza.ae](https://taza.ae/). Buying in Dubai in plain words: [taza.ae/buy](https://taza.ae/buy/). A rule looks wrong? [Report it on GitHub]({{GITHUB_URL}}/issues) or write to
 info@taza.ae.

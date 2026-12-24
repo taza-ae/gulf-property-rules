@@ -5,7 +5,7 @@
    "id": "Record id: country code, topic, and .was for a replaced rule (for example sa.own.foreigners)",
    "country": "bahrain, kuwait, oman, qatar, saudi_arabia or uae",
    "topic": "One of seven topics: own.foreigners, fee.purchase, tax.purchase, tax.holding, tax.sale, residence.property, mortgage.non_resident",
-   "status": "current (in force when read), gap (one part of the rule could not be read in an official source; the established part is stated) or replaced (an earlier rule)",
+   "status": "current (in force when read), replaced (an earlier rule) or gap (one part of the rule is open; no cell now)",
    "headline_en": "The cell in at most 44 characters; empty for replaced rules",
    "summary_en": "The rule in one line, our own words",
    "summary_ar": "The same line in Arabic (not yet reviewed by a native speaker)",
@@ -16,27 +16,63 @@
    "law": "Name and number of the instrument, or the authority's page",
    "article": "Article, item or section",
    "confidence": "high, medium or low; the reason for a doubt is in note",
-   "source_urls": "Official sources, separated by spaces",
+   "source_urls": "Addresses of the sources, separated by spaces; SOURCES.md says which are official and which are reprints",
    "checked": "Day the sources were read",
-   "note": "Doubts, disagreements between official pages, what was not found"
+   "note": "What the answer rests on, doubts, disagreements between official pages"
   }
  },
- "bahrain.json": {"description": "Bahrain's records with every source: title, publisher, where in the text, one quoted sentence and check phrases."},
- "kuwait.json": {"description": "Kuwait's records with every source."},
- "oman.json": {"description": "Oman's records with every source."},
- "qatar.json": {"description": "Qatar's records with every source."},
- "saudi_arabia.json": {"description": "Saudi Arabia's records with every source."},
- "uae.json": {"description": "The United Arab Emirates' records with every source."},
- "meta.json": {"description": "The six countries and seven topics, with names in English and Arabic."},
- "TABLE.md": {"description": "The comparison as a readable table with source links."},
- "TABLE.ar.md": {"description": "The comparison table in Arabic."},
- "GAPS.md": {"description": "Cells with an open part, and cells read with doubts."},
- "SOURCES.md": {"description": "Every official page and document the records rest on, by country."},
- "FACTS.md": {"description": "One quotable line per cell with its law and the day it was read."},
- "DATA-DICTIONARY.md": {"description": "Every field explained."},
- "LICENSE.md": {"description": "Licence: records and documentation CC BY 4.0, code MIT."},
- "NOTICE": {"description": "Credit line and notices."},
- "CHANGELOG.md": {"description": "What changed in each release."},
- "CITATION.cff": {"description": "How to cite this dataset."},
- "llms.txt": {"description": "A short summary for language models, with the credit line."}
+ "bahrain.json": {
+  "description": "Bahrain's records with every source: title, publisher, where in the text, one quoted sentence and check phrases."
+ },
+ "kuwait.json": {
+  "description": "Kuwait's records with every source."
+ },
+ "oman.json": {
+  "description": "Oman's records with every source."
+ },
+ "qatar.json": {
+  "description": "Qatar's records with every source."
+ },
+ "saudi_arabia.json": {
+  "description": "Saudi Arabia's records with every source."
+ },
+ "uae.json": {
+  "description": "The United Arab Emirates' records with every source."
+ },
+ "meta.json": {
+  "description": "The six countries and seven topics, with names in English and Arabic."
+ },
+ "TABLE.md": {
+  "description": "The comparison as a readable table with source links."
+ },
+ "TABLE.ar.md": {
+  "description": "The comparison table in Arabic."
+ },
+ "GAPS.md": {
+  "description": "How sure each cell is: answers whose basis is less than a clear official text, with the reason."
+ },
+ "SOURCES.md": {
+  "description": "Every page and document the records rest on, by country; reprints are marked."
+ },
+ "FACTS.md": {
+  "description": "One quotable line per cell with its law and the day it was read."
+ },
+ "DATA-DICTIONARY.md": {
+  "description": "Every field explained."
+ },
+ "LICENSE.md": {
+  "description": "Licence: records and documentation CC BY 4.0, code MIT."
+ },
+ "NOTICE": {
+  "description": "Credit line and notices."
+ },
+ "CHANGELOG.md": {
+  "description": "What changed in each release."
+ },
+ "CITATION.cff": {
+  "description": "How to cite this dataset."
+ },
+ "llms.txt": {
+  "description": "A short summary for language models, with the credit line."
+ }
 }
