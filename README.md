@@ -143,11 +143,15 @@ The data is ready for Hugging Face and Kaggle editions (`.github/editions/`), sy
 
 ## More open data from Taza
 
-- [uae-emirates-property-rules](https://github.com/taza-ae/uae-emirates-property-rules): the seven emirates in the same format
-- [dubai-property-rules](https://github.com/taza-ae/dubai-property-rules): Dubai purchase, mortgage and rent rules in detail, with libraries
-- [uae-eibor](https://github.com/taza-ae/uae-eibor): EIBOR, the UAE Base Rate and what a rate move does to a payment
-- [dubai-property-law-timeline](https://github.com/taza-ae/dubai-property-law-timeline): Dubai property laws and fee changes by date
-- The whole library: [github.com/taza-ae](https://github.com/taza-ae)
+- [Property rules of the seven emirates](https://github.com/taza-ae/uae-emirates-property-rules): ownership, fees,
+  rent rises and notice side by side, each with its source
+- [Dubai property rules](https://github.com/taza-ae/dubai-property-rules): purchase fees, mortgage caps, rent
+  increases, Ejari and the Golden Visa as data, each with its official source
+- [Buying a home in Dubai, compared](https://github.com/taza-ae/buying-in-dubai-compared): taxes and fees to buy,
+  hold, let and sell in Dubai and eight other places, with a calculator
+- [EIBOR and home loans](https://github.com/taza-ae/uae-eibor): the UAE Base Rate and EIBOR as tables, and what a
+  rate move does to a monthly payment, with a calculator
+- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
 
 Taza is a Dubai company that makes a free map of Dubai homes. Buying in Dubai in plain words:
 [taza.ae/buy](https://taza.ae/buy/) · the map: [taza.ae](https://taza.ae/).
