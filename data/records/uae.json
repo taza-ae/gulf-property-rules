@@ -889,11 +889,12 @@
      ]
     },
     {
-     "url": "https://dubailand.gov.ae/en/eservices/request-for-golden-visa-investor/",
-     "title": "Golden Visa Application - Investor (e-service)",
+     "url": "https://web.archive.org/web/20261223071449/https://dubailand.gov.ae/en/eservices/request-for-golden-visa-investor/",
+     "title": "Golden Visa Application - Investor (e-service), archived copy of 23 December 2026",
      "publisher": "Dubai Land Department",
      "language": "en",
-     "where": "Description; Fees",
+     "official": false,
+     "where": "Description; Fees. On 25 December 2026 the page was no longer on dubailand.gov.ae; this is the Internet Archive's copy of 23 December 2026",
      "quote_en": "This request allows the real estate investor owning a property the purchase value of which is equal to or more than 2 million AED at the time of purchase, to apply for a 10-years renewable residence permit.",
      "check": [
       "9,884.75"
@@ -908,11 +909,12 @@
      "quote_en": "The residence permit is valid for 10 years and can be extended if the same conditions are met."
     },
     {
-     "url": "https://dubailand.gov.ae/en/eservices/request-for-investor-visa/",
-     "title": "Investor Residence Application (Taskeen) (e-service)",
+     "url": "https://web.archive.org/web/20261120170053/https://dubailand.gov.ae/en/eservices/request-for-investor-visa/",
+     "title": "Investor Residence Application (Taskeen) (e-service), archived copy of 20 November 2026",
      "publisher": "Dubai Land Department",
      "language": "en",
-     "where": "Terms: Eligibility Criteria; Fees",
+     "official": false,
+     "where": "Terms: Eligibility Criteria; Fees. On 25 December 2026 the page was no longer on dubailand.gov.ae; this is the Internet Archive's copy of 20 November 2026",
      "quote_en": "1- Individual Ownership: The property owner is allowed to apply for the issuance of a license and residency visa, regardless of the property value.",
      "check": [
       "provided that their share value is not less than AED 400,000",
@@ -983,9 +985,9 @@
      "check": []
     }
    ],
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "confidence": "medium",
-   "note": "Golden Residency figures are from the federal authority's guide; the annex to the Cabinet Resolution was not read. Official pages disagree: u.ae still shows 5 years while ICP, Dubai and Abu Dhabi say 10; an ICP service card says \"fully owned\" while its guide allows a bank loan; the Dubai Land Department FAQ still describes three years from AED 750,000. Dubai Land Department's service page sets no minimum for a sole owner; the month of that change, April 2026, is from a legal news service. The two-year term comes from Article 38(1). The same figures are in taza-ae/uae-emirates-property-rules."
+   "note": "Golden Residency figures are from the federal authority's guide; the annex to the Cabinet Resolution was not read. Official pages disagree: u.ae still shows 5 years while ICP, Dubai and Abu Dhabi say 10; an ICP service card says \"fully owned\" while its guide allows a bank loan; the Dubai Land Department FAQ still describes three years from AED 750,000. Dubai Land Department's service page sets no minimum for a sole owner; the month of that change, April 2026, is from a legal news service. The two-year term comes from Article 38(1). On 25 December 2026 the Dubai Land Department's two service pages (Golden Visa and Taskeen) were no longer on its site; the Dubai figures here are as those pages showed them in the Internet Archive's copies of 23 December and 20 November 2026, and GDRFA Dubai's live page states the AED 2 million total. The same figures are in taza-ae/uae-emirates-property-rules."
   },
   {
    "id": "ae.mortgage.non_resident",

@@ -1,6 +1,6 @@
 # Gulf property rules for a foreign buyer: the table
 
-Six countries, seven topics, 42 cells, 186 official sources and 10 open reprints of law texts. Every cell names its source and the day it was read; last check 24 December 2026. [Arabic](TABLE.ar.md) · [interactive page](https://taza-ae.github.io/gulf-property-rules/) · [CSV](rules.csv)
+Six countries, seven topics, 42 cells, 184 official sources and 12 open reprints of law texts. Every cell names its source and the day it was read; last check 24 December 2026. [Arabic](TABLE.ar.md) · [interactive page](https://taza-ae.github.io/gulf-property-rules/) · [CSV](rules.csv)
 
 *A reference table of public rules, read on the dates given. It is not legal, tax or financial advice, and it does not rank the countries: the order is alphabetical. The official text prevails.*
 

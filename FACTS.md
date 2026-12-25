@@ -2,7 +2,7 @@
 
 Each line is one cell of the table in our own words, with its law and the day the official source was read. Credit: Taza (https://taza.ae), gulf-property-rules. A reference table of public rules, read on the dates given. It is not legal, tax or financial advice, and it does not rank the countries: the order is alphabetical. The official text prevails.
 
-- The table has 42 cells (6 countries, 7 topics), 42 of them answered. It rests on 186 official pages and documents and 10 open reprints of law texts, and keeps 11 replaced rules.
+- The table has 42 cells (6 countries, 7 topics), 42 of them answered. It rests on 184 official pages and documents and 12 open reprints of law texts, and keeps 11 replaced rules.
 
 ## Who may own, and where
 
@@ -56,7 +56,7 @@ Each line is one cell of the table in our own words, with its law and the day th
 - **Oman.** A foreign owner of a home may get owner residence with no sponsor and no minimum value; units worth OMR 250,000 or 500,000 support investor residence. Basis: Executive regulation of the Foreigners Residence Law as amended by Royal Oman Police Decisions 234/2021 and 87/2026; Ministerial Decision 58/2022; Royal Decree 12/2006 and Ministerial Decision 191/2007; OPAZ Decision 81/2026. Read 24 December 2026.
 - **Qatar.** Owning or holding usufruct worth QAR 730,000+ gives 5-year sponsor-free residence; QAR 3,650,000+ adds permanent-residency benefits. Basis: Cabinet Decision No. (28) of 2020, Art. 7; Law No. (21) of 2015 on entry, exit and residence of expatriates, Arts. 30-33 as amended by Decree-Law No. (23) of 2019. Read 23 December 2026.
 - **Saudi Arabia.** Premium Residency "Real Estate Owner": residential property worth at least SAR 4,000,000, not mortgaged; residency lasts while the property is held. Basis: نظام الإقامة المميزة (Premium Residency Law), Royal Decree M/106 of 10/9/1440 AH, as amended (amendment published 10 January 2024): products and their fees are proposed by the Center's board and issued by decision of the Council of Economic and Development Affairs. Read 23 December 2026.
-- **United Arab Emirates.** 10-year Golden Residency for property worth AED 2,000,000 or more (federal). Two-year owner residence has no minimum value, in Dubai too since April 2026. Basis: Federal Decree-Law No. (29) of 2021 on the Entry and Residence of Foreigners; Cabinet Resolution No. (65) of 2022 issuing its Executive Regulation, as amended, with its annex on the Golden Residence. Read 24 December 2026.
+- **United Arab Emirates.** 10-year Golden Residency for property worth AED 2,000,000 or more (federal). Two-year owner residence has no minimum value, in Dubai too since April 2026. Basis: Federal Decree-Law No. (29) of 2021 on the Entry and Residence of Foreigners; Cabinet Resolution No. (65) of 2022 issuing its Executive Regulation, as amended, with its annex on the Golden Residence. Read 25 December 2026.
 
 ## Home loans for non-residents
 

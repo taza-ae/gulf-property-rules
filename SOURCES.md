@@ -4,7 +4,7 @@ Every page and document a cell rests on, by country. Laws, decrees and regulatio
 
 Where a gazette does not show a text openly, the articles were read in an open reprint. Those lines say *reprint, not the official copy*; the record then also cites an official page that confirms the instrument, and its `confidence` is never `high`.
 
-Read on 23 December 2026 to 24 December 2026. `tools/check_sources.py` opens each address again and looks for the phrases noted when it was read; sites that refuse scripts are listed for a person to open, never worked around.
+Read on 23 December 2026 to 25 December 2026. `tools/check_sources.py` opens each address again and looks for the phrases noted when it was read; sites that refuse scripts are listed for a person to open, never worked around.
 
 ## Bahrain (31)
 
@@ -183,8 +183,8 @@ Read on 23 December 2026 to 24 December 2026. `tools/check_sources.py` opens eac
 - Dari (ADREC, Abu Dhabi). [Registration of Sale and Purchase of Land and Real Estate](https://services.dari.ae/consumer-services/registration-of-sale-and-purchase-of-land-and-real-estate/) (en). Used by `ae.fee.purchase`.
 - Dubai Department of Economy and Tourism (investindubai.gov.ae), Government of Dubai. [Family Businesses in the Emirate of Dubai: A Guidebook (2025)](https://www.investindubai.gov.ae/en/-/media/Files/2025/family-businesses-in-the-emirate-of-dubai-guidebook-2025-en.pdf) (en, 2025). Used by `ae.tax.sale`.
 - Dubai Land Department. [Frequently asked questions](https://dubailand.gov.ae/en/frequently-asked-questions/) (en). Used by `ae.residence.property`.
-- Dubai Land Department. [Golden Visa Application - Investor (e-service)](https://dubailand.gov.ae/en/eservices/request-for-golden-visa-investor/) (en). Used by `ae.residence.property`.
-- Dubai Land Department. [Investor Residence Application (Taskeen) (e-service)](https://dubailand.gov.ae/en/eservices/request-for-investor-visa/) (en). Used by `ae.residence.property`.
+- Dubai Land Department. [Golden Visa Application - Investor (e-service), archived copy of 23 December 2026](https://web.archive.org/web/20261223071449/https://dubailand.gov.ae/en/eservices/request-for-golden-visa-investor/) (en; *reprint, not the official copy*). Used by `ae.residence.property`.
+- Dubai Land Department. [Investor Residence Application (Taskeen) (e-service), archived copy of 20 November 2026](https://web.archive.org/web/20261120170053/https://dubailand.gov.ae/en/eservices/request-for-investor-visa/) (en; *reprint, not the official copy*). Used by `ae.residence.property`.
 - Dubai Land Department. [Property Sale Registration (e-service)](https://dubailand.gov.ae/en/eservices/request-for-sale-registration) (en). Used by `ae.fee.purchase`.
 - Dubai Legislation Portal (Supreme Legislation Committee). [Executive Council Resolution No. (30) of 2013 Approving Fees of the Land Department](https://dlp.dubai.gov.ae/Legislation%20Reference/2013/ECR%2030%20of%202013.html) (en (translation; the Arabic prevails), 2013-09-18). Used by `ae.fee.purchase`, `ae.tax.sale`.
 - Dubai Legislation Portal (Supreme Legislation Committee). [قانون رقم (7) لسنة 2006 بشأن التسجيل العقاري في إمارة دبي](https://dlp.dubai.gov.ae/Legislation%20Ar%20Reference/2006/%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%20(7)%20%D9%84%D8%B3%D9%86%D8%A9%202006.html) (ar, 2006-03-13). Used by `ae.own.foreigners`.

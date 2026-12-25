@@ -1,5 +1,14 @@
 # Changes
 
+## 1.1.1
+
+No rule changed.
+
+- **United Arab Emirates, residence through property** (`ae.residence.property`): on 25 December 2026 the Dubai Land
+  Department's two service pages, Golden Visa and Taskeen, were no longer on dubailand.gov.ae. The record now links the
+  Internet Archive's copies of 23 December and 20 November 2026, says so in its note, and carries the new date of
+  reading. The federal guide and GDRFA Dubai's page, both live, state the AED 2 million rule.
+
 ## 1.1.0
 
 Every one of the 42 cells now has an answer.
