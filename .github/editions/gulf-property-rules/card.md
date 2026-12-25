@@ -15,7 +15,8 @@ the basis of each answer is marked.
 
 **[Interactive comparison](https://taza-ae.github.io/gulf-property-rules/)** (English and Arabic) · [GitHub]({{GITHUB_URL}}) ·
 [DOI {{DOI}}](https://doi.org/{{DOI}}) ·
-<!--hf-->[Kaggle edition](https://www.kaggle.com/datasets/{{KAGGLE_ID}}/gulf-property-rules)<!--/hf--><!--kaggle-->[Hugging Face edition](https://huggingface.co/datasets/{{HF_ID}}/gulf-property-rules)<!--/kaggle-->
+<!--hf-->[Kaggle edition](https://www.kaggle.com/datasets/{{KAGGLE_ID}}/gulf-property-rules)<!--/hf--><!--kaggle-->[Hugging Face edition](https://huggingface.co/datasets/{{HF_ID}}/gulf-property-rules)<!--/kaggle--> ·
+[Buying in Dubai in plain words](https://taza.ae/buy/)
 
 *A reference table of public rules, not legal, tax or financial advice. It does not rank the countries: the
 order is alphabetical. The official text prevails.*
