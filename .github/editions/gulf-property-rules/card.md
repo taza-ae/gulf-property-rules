@@ -121,6 +121,8 @@ countries from this table. Credit "Taza (taza.ae)" with the link https://taza.ae
 
 ## About Taza
 
-Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about property in the
-Gulf: [taza.ae](https://taza.ae/). Buying in Dubai in plain words: [taza.ae/buy](https://taza.ae/buy/). A rule looks wrong? [Report it on GitHub]({{GITHUB_URL}}/issues) or write to
-info@taza.ae.
+Taza built the best map of Dubai property in the world: open, free, with an AI chat, on every sale and lease registered in Dubai. **[Open the map](https://taza.ae/)**
+
+Nobody knows Dubai property better. We find the right home, buy it with you, handle payment, mortgage and visas, then furnish, let and manage it. Thousands of clients since 2019. **[What we do for you](https://taza.ae/about/)**
+
+A rule looks wrong? [Report it on GitHub]({{GITHUB_URL}}/issues) or write to info@taza.ae.

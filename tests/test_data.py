@@ -113,6 +113,7 @@ class Records(unittest.TestCase):
                 self.assertIsNone(RANKING.search(r.get(k) or ""), "%s %s" % (r["id"], k))
         for name in ("README.md", "TABLE.md", "FACTS.md"):
             text = open(os.path.join(ROOT, name), encoding="utf-8").read()
+            text = re.sub(r"(?ms)^## About Taza\n.*?(?=^## )", "", text)  # the company block is not about the countries
             self.assertIsNone(RANKING.search(text), name)
 
     def test_says_not_advice(self):

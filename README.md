@@ -161,6 +161,12 @@ choice depends on the home, the price, and your own tax and residence position.
 [Hugging Face](https://huggingface.co/datasets/taza-ae/gulf-property-rules) ·
 [Kaggle](https://www.kaggle.com/datasets/tazaae/gulf-property-rules)
 
+## About Taza
+
+Taza built the best map of Dubai property in the world: open, free, with an AI chat, on every sale and lease registered in Dubai. **[Open the map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=gulf-property-rules&utm_content=about)**
+
+Nobody knows Dubai property better. We find the right home, buy it with you, handle payment, mortgage and visas, then furnish, let and manage it. Thousands of clients since 2019. **[What we do for you](https://taza.ae/about/?utm_source=github&utm_medium=referral&utm_campaign=gulf-property-rules&utm_content=about)**
+
 ## More open data from Taza
 
 - [Property rules of the seven emirates](https://github.com/taza-ae/uae-emirates-property-rules): ownership, fees,
@@ -173,7 +179,7 @@ choice depends on the home, the price, and your own tax and residence position.
   rate move does to a monthly payment, with a calculator
 - [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=gulf-property-rules&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
 
-Taza is a Dubai company that makes a free map of Dubai homes. Buying in Dubai in plain words:
+Buying in Dubai in plain words:
 [taza.ae/buy](https://taza.ae/buy/?utm_source=github&utm_medium=referral&utm_campaign=gulf-property-rules&utm_content=readme) · homes and areas on the map: [taza.ae](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=gulf-property-rules&utm_content=readme) · what each area
 is like: [taza.ae/dubai](https://taza.ae/dubai/?utm_source=github&utm_medium=referral&utm_campaign=gulf-property-rules&utm_content=readme).
 
